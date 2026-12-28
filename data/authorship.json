@@ -1,0 +1,4294 @@
+{
+  "Conway’s Game of Life": {
+    "age": "32",
+    "ageSource": "https://en.wikipedia.org/wiki/John_Horton_Conway",
+    "team": "At least 3: Conway and early computer implementers Michael Guy and Stephen Bourne",
+    "teamSource": "https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life",
+    "pick": "3+ contributors · Simulation",
+    "model": "Individual",
+    "criterion": "Technology",
+    "credits": [
+      {
+        "person": "Michael Guy",
+        "role": "Early computer implementation"
+      },
+      {
+        "person": "Stephen Bourne",
+        "role": "Early computer implementation"
+      }
+    ]
+  },
+  "The Oregon Trail": {
+    "age": "21",
+    "ageSource": "https://www.the74million.org/article/oregon-trail-at-50-how-three-teachers-created-the-computer-game-that-inspired-and-diverted-generations-of-students/",
+    "team": "3 original creators",
+    "teamSource": "https://en.wikipedia.org/wiki/The_Oregon_Trail_(1971_video_game)",
+    "pick": "3 creators · 1990 DOS port",
+    "model": "Small team",
+    "criterion": "Influence",
+    "credits": [
+      {
+        "person": "Bill Heinemann",
+        "role": "Co-creator and programmer",
+        "source": "https://en.wikipedia.org/wiki/The_Oregon_Trail_(1971_video_game)"
+      },
+      {
+        "person": "Paul Dillenberger",
+        "role": "Co-creator and programmer",
+        "source": "https://en.wikipedia.org/wiki/The_Oregon_Trail_(1971_video_game)"
+      }
+    ]
+  },
+  "Computer Space": {
+    "age": "28",
+    "ageSource": "https://en.wikipedia.org/wiki/Nolan_Bushnell",
+    "team": "2 original creators",
+    "teamSource": "https://en.wikipedia.org/wiki/Computer_Space",
+    "model": "Partnership",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Ted Dabney",
+        "role": "Co-creator",
+        "source": "https://en.wikipedia.org/wiki/Computer_Space"
+      }
+    ]
+  },
+  "Pong": {
+    "age": "24",
+    "ageSource": "https://en.wikipedia.org/wiki/Allan_Alcorn",
+    "team": "At least 2 prototype contributors: game engineering and cabinet construction",
+    "teamSource": "https://www.ataricompendium.com/archives/interviews/al_alcorn/interview_al_alcorn.html",
+    "pick": "2+ on prototype · HTML5 edition",
+    "model": "Small team",
+    "criterion": "Influence"
+  },
+  "Hunt the Wumpus": {
+    "age": "27",
+    "ageSource": "https://en.wikipedia.org/wiki/Gregory_Yob",
+    "team": "1 original designer and programmer",
+    "teamSource": "https://en.wikipedia.org/wiki/Hunt_the_Wumpus",
+    "pick": "Solo · BASIC port",
+    "model": "Individual",
+    "criterion": "Authorship"
+  },
+  "Maze War": {
+    "team": "3 original 1973 developers",
+    "teamSource": "https://en.wikipedia.org/wiki/Maze_War",
+    "model": "Small team",
+    "criterion": "Technology",
+    "credits": [
+      {
+        "person": "Greg Thompson",
+        "role": "Programmer"
+      },
+      {
+        "person": "Howard Palmer",
+        "role": "Programmer"
+      }
+    ]
+  },
+  "Empire": {
+    "team": "1 original PLATO developer identified; full team unknown",
+    "teamSource": "https://computerhistory.org/profile/john-daleske/",
+    "model": "Unknown",
+    "criterion": "Design"
+  },
+  "Speed Race": {
+    "age": "30",
+    "ageSource": "https://en.wikipedia.org/wiki/Tomohiro_Nishikado",
+    "team": "1 identified principal creator; full team unknown",
+    "teamSource": "https://shmuplations.com/nishikado/",
+    "pick": "Team unknown · Fan remake",
+    "model": "Unknown",
+    "criterion": "Design"
+  },
+  "dnd": {
+    "team": "2 original programmers",
+    "teamSource": "https://en.wikipedia.org/wiki/Dnd_(1975_video_game)",
+    "model": "Partnership",
+    "criterion": "Technology",
+    "credits": [
+      {
+        "person": "Ray Wood",
+        "role": "Co-creator and programmer",
+        "source": "https://en.wikipedia.org/wiki/Dnd_(1975_video_game)"
+      }
+    ]
+  },
+  "Western Gun": {
+    "age": "31",
+    "ageSource": "https://en.wikipedia.org/wiki/Tomohiro_Nishikado",
+    "team": "1 identified principal creator; full team unknown",
+    "teamSource": "https://gamesbeat.com/how-tomohiro-nishikado-created-space-invaders-46-years-ago-exclusive-interview/",
+    "pick": "Team unknown · Gun Fight port",
+    "model": "Unknown",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Dave Nutting",
+        "role": "Gun Fight arcade conversion design"
+      },
+      {
+        "person": "Tom McHugh",
+        "role": "Gun Fight arcade conversion programming"
+      }
+    ]
+  },
+  "Breakout": {
+    "age": "25",
+    "ageSource": "https://en.wikipedia.org/wiki/Steve_Wozniak",
+    "team": "At least 4 designers and prototype developers",
+    "teamSource": "https://en.wikipedia.org/wiki/Breakout_(video_game)",
+    "pick": "4+ on prototype · HTML5 edition",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Nolan Bushnell",
+        "role": "Co-designer"
+      },
+      {
+        "person": "Steve Bristow",
+        "role": "Co-designer"
+      },
+      {
+        "person": "Steve Jobs",
+        "role": "Prototype development"
+      },
+      {
+        "person": "Brad Stewart",
+        "role": "Atari 2600 conversion programmer"
+      }
+    ]
+  },
+  "Colossal Cave Adventure": {
+    "age": "39–40",
+    "ageSource": "https://en.wikipedia.org/wiki/Will_Crowther",
+    "team": "1 original 1976 creator; later expanded by another programmer",
+    "teamSource": "https://en.wikipedia.org/wiki/Colossal_Cave_Adventure",
+    "model": "Individual",
+    "criterion": "Authorship",
+    "credits": [
+      {
+        "person": "Don Woods",
+        "role": "Expanded version programmer",
+        "source": "https://mitmuseum.mit.edu/collections/subject/4648",
+        "city": "Palo Alto",
+        "country": "United States",
+        "lat": 37.4419,
+        "lon": -122.143,
+        "basis": "Woods expanded Crowther’s original game at the Stanford AI Lab near Palo Alto in 1977."
+      }
+    ]
+  },
+  "Zork": {
+    "age": "27–28",
+    "ageSource": "https://en.wikipedia.org/wiki/Dave_Lebling",
+    "team": "4 original mainframe developers",
+    "teamSource": "https://en.wikipedia.org/wiki/Zork",
+    "pick": "4 developers · Zork I edition",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Tim Anderson",
+        "role": "Designer"
+      },
+      {
+        "person": "Marc Blank",
+        "role": "Designer"
+      },
+      {
+        "person": "Bruce Daniels",
+        "role": "Designer"
+      }
+    ]
+  },
+  "MUD1": {
+    "team": "2 original creators: Roy Trubshaw and Richard Bartle",
+    "teamSource": "https://en.wikipedia.org/wiki/MUD1",
+    "model": "Partnership",
+    "criterion": "Technology",
+    "credits": [
+      {
+        "person": "Richard Bartle",
+        "role": "Co-creator and programmer"
+      }
+    ]
+  },
+  "Space Invaders": {
+    "age": "34",
+    "ageSource": "https://en.wikipedia.org/wiki/Tomohiro_Nishikado",
+    "team": "1 principal developer for programming, graphics and sound; wider hardware support uncertain",
+    "teamSource": "https://shmuplations.com/nishikado/",
+    "pick": "1 lead developer · Arcade",
+    "model": "Individual",
+    "criterion": "Technology",
+    "credits": [
+      {
+        "person": "Michiyuki Kamei",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Color TV-Game Racing 112": {
+    "age": "36–37",
+    "ageSource": "https://en.wikipedia.org/wiki/Gunpei_Yokoi",
+    "team": "At least 2 hardware contributors: programming and industrial design",
+    "teamSource": "https://kyoto-report.wikidot.com/color-tv-game-racing-112",
+    "model": "Small team",
+    "criterion": "Design"
+  },
+  "Asteroids": {
+    "age": "30–31",
+    "ageSource": "https://en.wikipedia.org/wiki/Ed_Logg",
+    "team": "At least 4 contributors, including hardware engineering",
+    "teamSource": "https://en.wikipedia.org/wiki/Asteroids_(video_game)",
+    "pick": "4+ contributors · HTML5 edition",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Lyle Rains",
+        "role": "Designer"
+      }
+    ]
+  },
+  "Galaxian": {
+    "team": "At least 5: two designers, a programmer, an artist and a composer",
+    "teamSource": "https://en.wikipedia.org/wiki/Galaxian",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Shigeichi Ishimura",
+        "role": "Designer"
+      },
+      {
+        "person": "Kōichi Tashiro",
+        "role": "Programmer"
+      },
+      {
+        "person": "Hiroshi Ono",
+        "role": "Artist"
+      },
+      {
+        "person": "Toshio Kai",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Rogue": {
+    "team": "2 original developers at UC Santa Cruz",
+    "teamSource": "https://en.wikipedia.org/wiki/Rogue_(video_game)",
+    "model": "Partnership",
+    "criterion": "Technology",
+    "credits": [
+      {
+        "person": "Glenn Wichman",
+        "role": "Co-designer and programmer"
+      },
+      {
+        "person": "Ken Arnold",
+        "role": "Later development"
+      }
+    ]
+  },
+  "Mystery House": {
+    "age": "27",
+    "ageSource": "https://en.wikipedia.org/wiki/Roberta_Williams",
+    "team": "2 original creators: designer-illustrator and programmer",
+    "teamSource": "https://en.wikipedia.org/wiki/Mystery_House",
+    "model": "Partnership",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Ken Williams",
+        "role": "Programmer"
+      }
+    ]
+  },
+  "Adventure": {
+    "age": "28",
+    "ageSource": "https://en.wikipedia.org/wiki/Warren_Robinett",
+    "team": "1 designer-programmer on the Atari original",
+    "teamSource": "https://en.wikipedia.org/wiki/Adventure_(1980_video_game)",
+    "model": "Individual",
+    "criterion": "Authorship"
+  },
+  "Missile Command": {
+    "team": "2 arcade programmers",
+    "teamSource": "https://en.wikipedia.org/wiki/Missile_Command",
+    "model": "Partnership",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Rich Adam",
+        "role": "Programmer and Composer"
+      }
+    ]
+  },
+  "Berzerk": {
+    "team": "1 developer handled arcade artwork, graphics design, and programming",
+    "teamSource": "https://en.wikipedia.org/wiki/Berzerk_(video_game)",
+    "model": "Individual",
+    "criterion": "Design"
+  },
+  "Pac-Man": {
+    "age": "25",
+    "ageSource": "https://en.wikipedia.org/wiki/T%C5%8Dru_Iwatani",
+    "team": "3 core developers; about 10 including cabinet and hardware staff",
+    "teamSource": "https://www.onlinespiele-sammlung.de/pacman/interview3.html",
+    "pick": "3 core developers · Google Doodle",
+    "model": "Small team",
+    "criterion": "Influence",
+    "credits": [
+      {
+        "person": "Shigeo Funaki",
+        "role": "Programmer"
+      },
+      {
+        "person": "Shigeichi Ishimura",
+        "role": "Programmer and Composer"
+      },
+      {
+        "person": "Hiroshi Ono",
+        "role": "Artist"
+      },
+      {
+        "person": "Toshio Kai",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Defender": {
+    "age": "26",
+    "ageSource": "https://en.wikipedia.org/wiki/Eugene_Jarvis",
+    "team": "At least 4 arcade programmers",
+    "teamSource": "https://en.wikipedia.org/wiki/Defender_(1981_video_game)",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Larry DeMar",
+        "role": "Designer and Programmer"
+      },
+      {
+        "person": "Sam Dicker",
+        "role": "Programmer"
+      },
+      {
+        "person": "Paul Dussault",
+        "role": "Programmer"
+      }
+    ]
+  },
+  "Centipede": {
+    "age": "25–26",
+    "ageSource": "https://en.wikipedia.org/wiki/Dona_Bailey",
+    "team": "2 designers and developers",
+    "teamSource": "https://en.wikipedia.org/wiki/Centipede_(video_game)",
+    "pick": "2 designers · HTML5 edition",
+    "model": "Partnership",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Ed Logg",
+        "role": "Co-designer and programmer"
+      },
+      {
+        "person": "Dave Getreu",
+        "role": "Atari 8-bit conversion programmer"
+      }
+    ]
+  },
+  "Tempest": {
+    "team": "1 credited designer-programmer; full team unknown",
+    "teamSource": "https://en.wikipedia.org/wiki/Tempest_(video_game)",
+    "model": "Unknown",
+    "criterion": "Design"
+  },
+  "Donkey Kong": {
+    "age": "28–29",
+    "ageSource": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+    "team": "At least 4 arcade developers, including Nintendo design and audio staff and Ikegami programming",
+    "teamSource": "https://gamearchiveproject.org/article/donkey-kong-1981",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Gunpei Yokoi",
+        "role": "Producer and chief engineer",
+        "source": "https://gamearchiveproject.org/article/donkey-kong-1981"
+      },
+      {
+        "person": "Yukio Kaneoka",
+        "role": "Composer and sound programmer",
+        "source": "https://gamearchiveproject.org/article/donkey-kong-1981"
+      }
+    ]
+  },
+  "Castle Wolfenstein": {
+    "team": "At least 4: three programmers and an artist",
+    "teamSource": "https://en.wikipedia.org/wiki/Castle_Wolfenstein",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Dale Gray",
+        "role": "Programmer"
+      },
+      {
+        "person": "George Varndell",
+        "role": "Programmer"
+      },
+      {
+        "person": "John Benson",
+        "role": "Artist"
+      }
+    ]
+  },
+  "Joust": {
+    "team": "6 named development contributors, including cabinet art",
+    "teamSource": "https://en.wikipedia.org/wiki/Joust_(video_game)",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Bill Pfutzenreuter",
+        "role": "Programmer"
+      },
+      {
+        "person": "Jan Hendricks",
+        "role": "Artist"
+      },
+      {
+        "person": "Python Anghelo",
+        "role": "Artist"
+      }
+    ]
+  },
+  "Q*bert": {
+    "team": "3 core creators: Warren Davis, Jeff Lee and David Thiel",
+    "teamSource": "https://arcarc.xmission.com/Web%20Archives/ionpool.net%20(Dec-31-2020)/arcade/gottlieb/interviews/WarrenDavis_interview.html",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Jeff Lee",
+        "role": "Designer and Artist"
+      },
+      {
+        "person": "David Thiel",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Pitfall!": {
+    "age": "27–28",
+    "ageSource": "https://en.wikipedia.org/wiki/David_Crane_(programmer)",
+    "team": "1 designer-programmer on the Atari 2600 original",
+    "teamSource": "https://www.gamedeveloper.com/design/the-replay-interviews-david-crane",
+    "pick": "Solo · Intellivision port",
+    "model": "Individual",
+    "criterion": "Authorship"
+  },
+  "Yars' Revenge": {
+    "age": "24",
+    "ageSource": "https://en.wikipedia.org/wiki/Howard_Scott_Warshaw",
+    "team": "1 credited designer; full team unknown",
+    "teamSource": "https://en.wikipedia.org/wiki/Yars%27_Revenge",
+    "model": "Individual",
+    "criterion": "Authorship"
+  },
+  "Pinball Construction Set": {
+    "age": "27–28",
+    "ageSource": "https://en.wikipedia.org/wiki/Bill_Budge",
+    "team": "1 original designer; full team unknown",
+    "teamSource": "https://en.wikipedia.org/wiki/Pinball_Construction_Set",
+    "model": "Individual",
+    "criterion": "Design"
+  },
+  "Choplifter!": {
+    "team": "1 original Apple II developer",
+    "teamSource": "https://en.wikipedia.org/wiki/Choplifter",
+    "model": "Individual",
+    "criterion": "Design"
+  },
+  "The Hobbit": {
+    "age": "22",
+    "ageSource": "https://en.wikipedia.org/wiki/Veronika_Megler",
+    "team": "2 programmers and 1 artist identified; full team size unknown",
+    "teamSource": "https://www.theguardian.com/games/2022/sep/22/i-saw-the-possibility-of-what-could-be-done-so-i-did-it-revolutionary-video-game-the-hobbit-turns-40",
+    "model": "Small team",
+    "criterion": "Regional",
+    "credits": [
+      {
+        "person": "Philip Mitchell",
+        "role": "Parser programming and graphics implementation"
+      },
+      {
+        "person": "Kent Rees",
+        "role": "Artist"
+      }
+    ]
+  },
+  "M.U.L.E.": {
+    "age": "34",
+    "ageSource": "https://en.wikipedia.org/wiki/Danielle_Bunten_Berry",
+    "team": "4 original creators",
+    "teamSource": "https://www.mocagh.org/ea/mule.pdf",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Alan Watson",
+        "role": "Original development team",
+        "source": "https://www.mocagh.org/ea/mule.pdf"
+      },
+      {
+        "person": "Jim Rushing",
+        "role": "Original development team",
+        "source": "https://www.mocagh.org/ea/mule.pdf"
+      },
+      {
+        "person": "Bill Bunten",
+        "role": "Original development team",
+        "source": "https://www.mocagh.org/ea/mule.pdf"
+      }
+    ]
+  },
+  "Jetpac": {
+    "team": "2 credited creators: programmer Chris Stamper and artist Tim Stamper",
+    "teamSource": "https://en.wikipedia.org/wiki/Jetpac",
+    "model": "Partnership",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Tim Stamper",
+        "role": "Graphics and co-creation",
+        "source": "https://en.wikipedia.org/wiki/Jetpac"
+      }
+    ]
+  },
+  "Manic Miner": {
+    "age": "16–17",
+    "ageSource": "https://en.wikipedia.org/wiki/Matthew_Smith_(games_programmer)",
+    "team": "1 original designer and programmer: Matthew Smith; Alan Maton suggested the concept and name",
+    "teamSource": "https://rk.nvg.ntnu.no/sinclair/industry/programmers/matsmith_su1284.htm",
+    "pick": "1 programmer · JavaScript port",
+    "model": "Individual",
+    "criterion": "Authorship"
+  },
+  "Xevious": {
+    "age": "23–24",
+    "ageSource": "https://en.wikipedia.org/wiki/Masanobu_End%C5%8D",
+    "team": "At least 12 original contributors: 9 in the team photo, plus design, art and music contributors",
+    "teamSource": "https://arcadeblogger.com/2022/12/30/the-development-of-xevious/",
+    "model": "Studio",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Shigeki Toyama",
+        "role": "Designer"
+      },
+      {
+        "person": "Hiroshi Ono",
+        "role": "Artist"
+      },
+      {
+        "person": "Yuriko Keino",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Mario Bros.": {
+    "age": "41",
+    "ageSource": "https://en.wikipedia.org/wiki/Gunpei_Yokoi",
+    "team": "2 designers, Shigeru Miyamoto and Gunpei Yokoi; other roles not included",
+    "teamSource": "https://en.wikipedia.org/wiki/Mario_Bros.",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Shigeru Miyamoto",
+        "role": "Director and Designer"
+      },
+      {
+        "person": "Yukio Kaneoka",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Lode Runner": {
+    "age": "22",
+    "ageSource": "https://en.wikipedia.org/wiki/Douglas_E._Smith",
+    "team": "At least 3 people contributed to the Apple II game: Doug Smith and multiple paid level designers",
+    "teamSource": "https://www.filfre.net/2020/12/lode-runner/",
+    "model": "Small team",
+    "criterion": "Authorship"
+  },
+  "Ultima III: Exodus": {
+    "age": "22",
+    "ageSource": "https://en.wikipedia.org/wiki/Richard_Garriott",
+    "team": "At least 2: Richard Garriott and composer Kenneth Arnold",
+    "teamSource": "https://en.wikipedia.org/wiki/Ultima_III:_Exodus",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Kenneth W. Arnold",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Aventuras na Selva": {
+    "team": "1 credited developer for the first text version",
+    "teamSource": "https://en.wikipedia.org/wiki/Amaz%C3%B4nia_(video_game)#History",
+    "model": "Small team",
+    "criterion": "Regional"
+  },
+  "Boulder Dash": {
+    "team": "2 original creators",
+    "teamSource": "https://en.wikipedia.org/wiki/Boulder_Dash_(video_game)",
+    "model": "Partnership",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Chris Gray",
+        "role": "Co-creator and programmer",
+        "source": "https://en.wikipedia.org/wiki/Boulder_Dash_(video_game)"
+      }
+    ]
+  },
+  "The Hitchhiker's Guide to the Galaxy": {
+    "age": "27",
+    "ageSource": "https://en.wikipedia.org/wiki/Steve_Meretzky",
+    "team": "2 designers; full team size unknown",
+    "teamSource": "https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy_(video_game)",
+    "model": "Partnership",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Douglas Adams",
+        "role": "Co-designer and writer",
+        "city": "Huntsham",
+        "country": "United Kingdom",
+        "lat": 50.9748,
+        "lon": -3.418985,
+        "basis": "Steve Meretzky recalls spending four days designing the game with Adams at Huntsham Court in Devon."
+      }
+    ]
+  },
+  "King's Quest": {
+    "age": "30–31",
+    "ageSource": "https://en.wikipedia.org/wiki/Roberta_Williams",
+    "team": "7: designer plus 6 programmers and artists",
+    "teamSource": "https://en.wikipedia.org/wiki/King%27s_Quest_I",
+    "model": "Small team",
+    "criterion": "Design"
+  },
+  "Marble Madness": {
+    "age": "20",
+    "ageSource": "https://en.wikipedia.org/wiki/Mark_Cerny",
+    "team": "At least 5 arcade contributors: programmers, artist, and composers",
+    "teamSource": "https://en.wikipedia.org/wiki/Marble_Madness",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Bob Flanagan",
+        "role": "Programmer"
+      },
+      {
+        "person": "Sam Comstock",
+        "role": "Artist"
+      },
+      {
+        "person": "Brad Fuller",
+        "role": "Composer"
+      },
+      {
+        "person": "Hal Canon",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Elite": {
+    "age": "20",
+    "ageSource": "https://en.wikipedia.org/wiki/David_Braben",
+    "team": "2 original developers: David Braben and Ian Bell",
+    "teamSource": "https://en.wikipedia.org/wiki/Elite_(video_game)",
+    "pick": "2 developers · BBC Micro",
+    "model": "Partnership",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Ian Bell",
+        "role": "Co-designer and programmer",
+        "source": "https://en.wikipedia.org/wiki/Elite_(video_game)"
+      }
+    ]
+  },
+  "Knight Lore": {
+    "team": "2 original creators: Chris and Tim Stamper",
+    "teamSource": "https://en.wikipedia.org/wiki/Knight_Lore",
+    "model": "Partnership",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Tim Stamper",
+        "role": "Co-creator and artist"
+      }
+    ]
+  },
+  "Tetris": {
+    "age": "28–29",
+    "ageSource": "https://en.wikipedia.org/wiki/Alexey_Pajitnov",
+    "team": "1 creator of the original Electronika 60 game: Alexey Pajitnov",
+    "teamSource": "https://www.theguardian.com/culture/2014/jun/02/how-we-made-tetris",
+    "model": "Individual",
+    "criterion": "Influence"
+  },
+  "The Tower of Druaga": {
+    "age": "25",
+    "ageSource": "https://en.wikipedia.org/wiki/Masanobu_End%C5%8D",
+    "team": "At least 4 original arcade developers: design, programming, sound and hardware",
+    "teamSource": "https://kopenguin.com/post-1232/",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Satoshi Naito",
+        "role": "Programmer"
+      },
+      {
+        "person": "Yuichiro Shinozaki",
+        "role": "Artist"
+      },
+      {
+        "person": "Junko Ozawa",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Punch-Out!!": {
+    "age": "34",
+    "ageSource": "https://en.wikipedia.org/wiki/Genyo_Takeda",
+    "team": "At least 3: design, art and music",
+    "teamSource": "https://en.wikipedia.org/wiki/Punch-Out!!_(1984_video_game)",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Shigeru Miyamoto",
+        "role": "Artist"
+      },
+      {
+        "person": "Koji Kondo",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Karateka": {
+    "age": "20",
+    "ageSource": "https://en.wikipedia.org/wiki/Jordan_Mechner",
+    "team": "At least 3 credited Apple II creators: Jordan Mechner, Gene Portwood and Lauren Elliott (additional graphics and animation)",
+    "teamSource": "https://www.pixelatedarcade.com/games/karateka",
+    "model": "Individual",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Gene Portwood",
+        "role": "Additional graphics and animation",
+        "source": "https://www.pixelatedarcade.com/games/karateka"
+      },
+      {
+        "person": "Lauren Elliott",
+        "role": "Additional graphics and animation",
+        "source": "https://www.pixelatedarcade.com/games/karateka"
+      }
+    ]
+  },
+  "Impossible Mission": {
+    "team": "1 principal Commodore 64 developer, Dennis Caswell, plus an external speech team of unknown size",
+    "teamSource": "https://code198x.com/vault/games/impossible-mission",
+    "model": "Unknown",
+    "criterion": "Design"
+  },
+  "Raid on Bungeling Bay": {
+    "age": "24",
+    "ageSource": "https://en.wikipedia.org/wiki/Will_Wright_(game_designer)",
+    "team": "1 designer-programmer on the Commodore 64 original",
+    "teamSource": "https://en.wikipedia.org/wiki/Raid_on_Bungeling_Bay",
+    "model": "Individual",
+    "criterion": "Design"
+  },
+  "Below the Root": {
+    "team": "3 core creators: Dale DeSharone, Zilpha Keatley Snyder and artist William Groetzinger; additional programmers handled conversions",
+    "teamSource": "https://www.timeextension.com/features/the-making-of-below-the-root-the-1984-metroidvania-masterpiece-that-predates-metroid-and-castlevania",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Zilpha Keatley Snyder",
+        "role": "Writer and co-creator"
+      },
+      {
+        "person": "William Groetzinger",
+        "role": "Artist"
+      }
+    ]
+  },
+  "Space Taxi": {
+    "team": "At least 2: programmer John Kutcher and composer Silas Warner",
+    "teamSource": "https://en.wikipedia.org/wiki/Space_Taxi",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Silas S. Warner",
+        "role": "Composer",
+        "source": "https://en.wikipedia.org/wiki/Space_Taxi"
+      }
+    ]
+  },
+  "Dinky Kong": {
+    "team": "1 programmer who also made the cassette cover",
+    "teamSource": "https://ourdigitalheritage.org/hostedArchives/playitagain/games/dinky-kong/index.html",
+    "model": "Small team",
+    "criterion": "Regional"
+  },
+  "Where in the World Is Carmen Sandiego?": {
+    "team": "At least 4 creators: programmer, 2 artists, and scriptwriter",
+    "teamSource": "https://www.museumofplay.org/games/where-in-the-world-is-carmen-sandiego/",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Gene Portwood",
+        "role": "Creative development"
+      },
+      {
+        "person": "Lauren Elliott",
+        "role": "Creative development"
+      },
+      {
+        "person": "David Siefkin",
+        "role": "Early scriptwriter",
+        "city": "Berkeley",
+        "country": "United States",
+        "lat": 37.8716,
+        "lon": -122.2727
+      }
+    ]
+  },
+  "A Mind Forever Voyaging": {
+    "age": "28",
+    "ageSource": "https://en.wikipedia.org/wiki/Steve_Meretzky",
+    "team": "1 writer-designer; other roles not included",
+    "teamSource": "https://en.wikipedia.org/wiki/A_Mind_Forever_Voyaging",
+    "model": "Small team",
+    "criterion": "Design"
+  },
+  "Super Mario Bros.": {
+    "age": "32",
+    "ageSource": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+    "team": "At least 5 developers: 2 designers, 2 programmers and composer",
+    "teamSource": "https://gamearchiveproject.org/article/super-mario-bros-1985",
+    "model": "Small team",
+    "criterion": "Influence",
+    "credits": [
+      {
+        "person": "Takashi Tezuka",
+        "role": "Designer and Artist"
+      },
+      {
+        "person": "Toshihiko Nakago",
+        "role": "Programmer"
+      },
+      {
+        "person": "Kazuaki Morita",
+        "role": "Programmer"
+      },
+      {
+        "person": "Koji Kondo",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Gradius": {
+    "team": "5 core developers; sound and hardware staff separate",
+    "teamSource": "https://shmuplations.com/gpg-gradius/",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Miki Higashino",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Ghosts 'n Goblins": {
+    "age": "24",
+    "ageSource": "https://en.wikipedia.org/wiki/Tokuro_Fujiwara",
+    "team": "At least 4: director, second artist, programmer and composer",
+    "teamSource": "https://en.wikipedia.org/wiki/Ghosts_%27n_Goblins_(video_game)",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Toshio Arima",
+        "role": "Programmer"
+      },
+      {
+        "person": "Masayoshi Kurokawa",
+        "role": "Artist"
+      },
+      {
+        "person": "Ayako Mori",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Hang-On": {
+    "age": "27",
+    "ageSource": "https://en.wikipedia.org/wiki/Yu_Suzuki",
+    "team": "About 8 game developers, including programmers, designers and sound",
+    "teamSource": "https://itsfantastic.moe/sega-arcade-history-yu-suzuki-interview/",
+    "pick": "About 8 developers · Arcade",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Yoji Ishii",
+        "role": "Designer"
+      },
+      {
+        "person": "Hiroshi Hamagaki",
+        "role": "Artist"
+      },
+      {
+        "person": "Hiroshi Kawaguchi",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Space Harrier": {
+    "age": "27",
+    "ageSource": "https://en.wikipedia.org/wiki/Yu_Suzuki",
+    "team": "8 developers",
+    "teamSource": "https://shmuplations.com/spaceharrier/",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Satoshi Mifune",
+        "role": "Programmer"
+      },
+      {
+        "person": "Hiroshi Kawaguchi",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Paradroid": {
+    "age": "24–25",
+    "ageSource": "https://en.wikipedia.org/wiki/Andrew_Braybrook",
+    "team": "At least 2 contributors to the Commodore 64 game: Andrew Braybrook (design and programming) and Steve Turner (gameplay ideas)",
+    "teamSource": "https://code198x.com/vault/games/paradroid",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Steve Turner",
+        "role": "Gameplay ideas"
+      }
+    ]
+  },
+  "Balance of Power": {
+    "age": "35",
+    "ageSource": "https://en.wikipedia.org/wiki/Chris_Crawford_(game_designer)",
+    "team": "1 original creator credited; full team unknown",
+    "teamSource": "https://en.wikipedia.org/wiki/Balance_of_Power_(video_game)",
+    "model": "Individual",
+    "criterion": "Design"
+  },
+  "The Way of the Exploding Fist": {
+    "team": "5 credited Commodore 64 design, programming, graphics and music contributors",
+    "teamSource": "https://www.c64.com/games/no-frame.php?showid=76",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Bruce Bayley",
+        "role": "Additional programming",
+        "source": "https://www.c64.com/games/no-frame.php?showid=76"
+      },
+      {
+        "person": "David Johnston",
+        "role": "Additional programming",
+        "source": "https://www.c64.com/games/no-frame.php?showid=76"
+      },
+      {
+        "person": "Greg Holland",
+        "role": "Graphics",
+        "source": "https://www.c64.com/games/no-frame.php?showid=76"
+      },
+      {
+        "person": "Neil Brennan",
+        "role": "Music",
+        "source": "https://www.c64.com/games/no-frame.php?showid=76"
+      }
+    ]
+  },
+  "The Legend of Zelda": {
+    "age": "25",
+    "ageSource": "https://en.wikipedia.org/wiki/Takashi_Tezuka",
+    "team": "At least 6 original developers: 2 directors, 3 programmers and composer",
+    "teamSource": "https://kyoto-report.wikidot.com/the-legend-of-zelda",
+    "model": "Small team",
+    "criterion": "Influence",
+    "credits": [
+      {
+        "person": "Shigeru Miyamoto",
+        "role": "Director and Designer"
+      },
+      {
+        "person": "Toshihiko Nakago",
+        "role": "Programmer"
+      },
+      {
+        "person": "Yasunari Soejima",
+        "role": "Programmer"
+      },
+      {
+        "person": "I. Marui",
+        "role": "Programmer"
+      },
+      {
+        "person": "Keiji Terui",
+        "role": "Writer"
+      },
+      {
+        "person": "Koji Kondo",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Metroid": {
+    "age": "27",
+    "ageSource": "https://en.wikipedia.org/wiki/Yoshio_Sakamoto",
+    "team": "At least 12 original developers across Nintendo and Iwasaki; excludes NES conversion",
+    "teamSource": "https://kyoto-report.wikidot.com/metroid",
+    "model": "Studio",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Satoru Okada",
+        "role": "Director"
+      },
+      {
+        "person": "Hiroyuki Yukami",
+        "role": "Programmer"
+      },
+      {
+        "person": "Yase Sobajima",
+        "role": "Programmer"
+      },
+      {
+        "person": "Toshio Sengoku",
+        "role": "Programmer"
+      },
+      {
+        "person": "Kenji Imai",
+        "role": "Programmer"
+      },
+      {
+        "person": "Hiroji Kiyotake",
+        "role": "Artist"
+      },
+      {
+        "person": "Hirofumi Matsuoka",
+        "role": "Artist"
+      },
+      {
+        "person": "Makoto Kano",
+        "role": "Writer"
+      },
+      {
+        "person": "Hirokazu Tanaka",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Castlevania": {
+    "team": "At least 4 original developers: director and 3 music contributors",
+    "teamSource": "https://code198x.com/vault/games/castlevania/",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Kinuyo Yamashita",
+        "role": "Composer"
+      },
+      {
+        "person": "Satoe Terashima",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Out Run": {
+    "age": "28",
+    "ageSource": "https://en.wikipedia.org/wiki/Yu_Suzuki",
+    "team": "10 game developers; separate arcade cabinet team",
+    "teamSource": "https://www.coinopstuff.com/manuals/retro-gamer-book-of-arcade-classics.pdf",
+    "pick": "10 game developers · Arcade",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Satoshi Mifune",
+        "role": "Programmer"
+      },
+      {
+        "person": "Hiroshi Kawaguchi",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Bubble Bobble": {
+    "age": "25",
+    "ageSource": "https://en.wikipedia.org/wiki/Fukio_Mitsuji",
+    "team": "At least 4 arcade developers: designer, 2 programmers and composer",
+    "teamSource": "https://www.nerdhavenarcade.com/bubblebobble",
+    "model": "Small team",
+    "criterion": "Design"
+  },
+  "Dragon Quest": {
+    "age": "21",
+    "ageSource": "https://en.wikipedia.org/wiki/Koichi_Nakamura",
+    "team": "At least 4 creators: 2 designers, artist and composer",
+    "teamSource": "https://mysterydungeonwiki.com/wiki/Meta%3AKoichi_Nakamura_Interview%3A_On_the_Birth_of_the_Console_RPG",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Yuji Horii",
+        "role": "Designer and Writer"
+      },
+      {
+        "person": "Akira Toriyama",
+        "role": "Artist"
+      },
+      {
+        "person": "Koichi Sugiyama",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Maniac Mansion": {
+    "age": "23",
+    "ageSource": "https://en.wikipedia.org/wiki/Ron_Gilbert",
+    "team": "At least 6 home-computer contributors across design, programming, art, and audio",
+    "teamSource": "https://en.wikipedia.org/wiki/Maniac_Mansion",
+    "pick": "6+ contributors · C64 demo",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Gary Winnick",
+        "role": "Co-designer and artist"
+      },
+      {
+        "person": "David Fox",
+        "role": "Programmer"
+      },
+      {
+        "person": "Carl Mey",
+        "role": "Programmer"
+      },
+      {
+        "person": "Chris Grigg",
+        "role": "Composer"
+      },
+      {
+        "person": "David Lawrence",
+        "role": "Composer"
+      }
+    ]
+  },
+  "La Abadía del Crimen": {
+    "age": "21–22",
+    "ageSource": "https://en.wikipedia.org/wiki/Paco_Men%C3%A9ndez",
+    "team": "2 credited creators: programmer Paco Menéndez and artist Juan Delcán",
+    "teamSource": "https://en.wikipedia.org/wiki/La_Abad%C3%ADa_del_Crimen",
+    "model": "Partnership",
+    "criterion": "Regional",
+    "credits": [
+      {
+        "person": "Juan Delcán",
+        "role": "Artist"
+      }
+    ]
+  },
+  "Final Fantasy": {
+    "age": "25",
+    "ageSource": "https://en.wikipedia.org/wiki/Hironobu_Sakaguchi",
+    "team": "At least 3 documented roles: director, graphics artist and composer",
+    "teamSource": "https://code198x.com/vault/games/final-fantasy/",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Hiromichi Tanaka",
+        "role": "Designer"
+      },
+      {
+        "person": "Akitoshi Kawazu",
+        "role": "Designer"
+      },
+      {
+        "person": "Koichi Ishii",
+        "role": "Designer"
+      },
+      {
+        "person": "Nasir Gebelli",
+        "role": "Programmer"
+      },
+      {
+        "person": "Yoshitaka Amano",
+        "role": "Artist"
+      },
+      {
+        "person": "Kazuko Shibuya",
+        "role": "Artist"
+      },
+      {
+        "person": "Kenji Terada",
+        "role": "Writer"
+      },
+      {
+        "person": "Nobuo Uematsu",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Phantasy Star": {
+    "age": "24",
+    "ageSource": "https://en.wikipedia.org/wiki/Rieko_Kodama",
+    "team": "About 7 or 8 developers, including assistants",
+    "teamSource": "https://www.smspower.org/uploads/Translations/PhantasyStar-SMS-EN-videofenky-interview-translation/",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Kotaro Hayashida",
+        "role": "Designer and Writer"
+      },
+      {
+        "person": "Yuji Naka",
+        "role": "Programmer"
+      },
+      {
+        "person": "Chieko Aoki",
+        "role": "Writer"
+      },
+      {
+        "person": "Tokuhiko Uwabo",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Metal Gear": {
+    "age": "23",
+    "ageSource": "https://en.wikipedia.org/wiki/Hideo_Kojima",
+    "team": "9 credited MSX2 developers across design, programming, graphics and sound",
+    "teamSource": "https://msxrepository.file-hunter.com/Metal_Gear/Metal_Gear.html",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Hiroyuki Fukui",
+        "role": "Programmer"
+      },
+      {
+        "person": "Tomonori Otsuka",
+        "role": "Programmer"
+      },
+      {
+        "person": "Koji Toyohara",
+        "role": "Programmer"
+      },
+      {
+        "person": "Masami Tabata",
+        "role": "Artist"
+      },
+      {
+        "person": "Azusa Fujimoto",
+        "role": "Artist"
+      },
+      {
+        "person": "Iku Mizutani",
+        "role": "Composer"
+      },
+      {
+        "person": "Shigehiro Takenouchi",
+        "role": "Composer"
+      },
+      {
+        "person": "Motoaki Furukawa",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Contra": {
+    "team": "At least 2 on the arcade game: director and composer",
+    "teamSource": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Kazuki Muraoka",
+        "role": "Arcade composer"
+      },
+      {
+        "person": "Hidenori Maezawa",
+        "role": "NES conversion composer"
+      },
+      {
+        "person": "Kiyohiro Sada",
+        "role": "NES conversion composer"
+      }
+    ]
+  },
+  "Mega Man": {
+    "age": "22–23",
+    "ageSource": "https://en.wikipedia.org/wiki/Akira_Kitamura",
+    "team": "At least 4 original developers: director, artist, programmer and composer",
+    "teamSource": "https://code198x.com/vault/games/mega-man/",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Nobuyuki Matsushima",
+        "role": "Programmer"
+      },
+      {
+        "person": "Yasuaki Kishimoto",
+        "role": "Artist"
+      },
+      {
+        "person": "Naoya Tomita",
+        "role": "Artist"
+      },
+      {
+        "person": "Keiji Inafune",
+        "role": "Artist"
+      },
+      {
+        "person": "Manami Matsumae",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Shinobi": {
+    "team": "At least 2 credited arcade developers: designer and composer",
+    "teamSource": "https://gamefaqs.gamespot.com/arcade/564027-shinobi/credit",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Yasuhiro Kawakami",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Ys I: Ancient Ys Vanished": {
+    "team": "8 credited PC-8801 developers across scenario, programming, graphics, music and maps",
+    "teamSource": "https://w.atwiki.jp/falcom_staff/pages/110.html",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Tomoyoshi Miyazaki",
+        "role": "Writer"
+      },
+      {
+        "person": "Yuzo Koshiro",
+        "role": "Composer"
+      },
+      {
+        "person": "Mieko Ishikawa",
+        "role": "Composer"
+      }
+    ],
+    "age": "25–26",
+    "ageSource": "https://www.mobygames.com/person/25595/masaya-hashimoto"
+  },
+  "Wizball": {
+    "team": "3 principal Commodore 64 creators: Chris Yates, Jon Hare and composer Martin Galway",
+    "teamSource": "https://code198x.com/vault/games/wizball",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Jon Hare",
+        "role": "Artist and co-designer"
+      },
+      {
+        "person": "Martin Galway",
+        "role": "Composer"
+      }
+    ]
+  },
+  "International Karate+": {
+    "age": "25",
+    "ageSource": "https://en.wikipedia.org/wiki/Archer_Maclean",
+    "team": "At least 2 Commodore 64 contributors: programmer Archer Maclean and music creator Rob Hubbard",
+    "teamSource": "https://code198x.com/vault/games/international-karate-plus",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Rob Hubbard",
+        "role": "Commodore 64 music"
+      }
+    ]
+  },
+  "The Fool’s Errand": {
+    "age": "33–34",
+    "ageSource": "https://en.wikipedia.org/wiki/Cliff_Johnson_(game_designer)",
+    "team": "1 original Macintosh developer",
+    "teamSource": "https://en.wikipedia.org/wiki/The_Fool%27s_Errand",
+    "model": "Individual",
+    "criterion": "Design"
+  },
+  "Crystal Quest": {
+    "age": "23–24",
+    "ageSource": "https://en.wikipedia.org/wiki/Patrick_Buckland",
+    "team": "1 original Macintosh programmer",
+    "teamSource": "https://en.wikipedia.org/wiki/Crystal_Quest",
+    "model": "Individual",
+    "criterion": "Design"
+  },
+  "Wings of Fury": {
+    "team": "At least 2 Apple II contributors: Steve Waldo and additional graphics artist Greg Hammond",
+    "teamSource": "https://www.pixelatedarcade.com/games/wings-of-fury",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Greg Hammond",
+        "role": "Additional graphics",
+        "source": "https://www.pixelatedarcade.com/games/wings-of-fury"
+      }
+    ]
+  },
+  "Cavern Cobra": {
+    "team": "At least 4 Apple IIGS contributors across programming, graphics and sound",
+    "teamSource": "https://www.arcade-history.com/game/49749/cavern-cobra",
+    "model": "Small team",
+    "criterion": "Design"
+  },
+  "Dangerous Dave": {
+    "age": "20–21",
+    "ageSource": "https://en.wikipedia.org/wiki/John_Romero",
+    "team": "1 developer for the Apple II original",
+    "teamSource": "https://www.dangerousdave.com/saga",
+    "pick": "Solo · 1990 DOS port",
+    "model": "Individual",
+    "criterion": "Authorship"
+  },
+  "The Adventures of Captain Comic": {
+    "team": "1 DOS designer-programmer and music creator; full team size unknown",
+    "teamSource": "https://www.dosgamesarchive.com/profile/michael-a-denio",
+    "model": "Individual",
+    "criterion": "Design"
+  },
+  "Super Mario Bros. 3": {
+    "age": "27",
+    "ageSource": "https://en.wikipedia.org/wiki/Takashi_Tezuka",
+    "team": "11 developers: 6 designers, 4 programmers and composer",
+    "teamSource": "https://kotaku.com/the-making-and-legacy-of-super-mario-bros-3-1773499946",
+    "model": "Studio",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Shigeru Miyamoto",
+        "role": "Director and Designer"
+      },
+      {
+        "person": "Katsuya Eguchi",
+        "role": "Designer"
+      },
+      {
+        "person": "Hideki Konno",
+        "role": "Designer and Artist"
+      },
+      {
+        "person": "Kensuke Tanabe",
+        "role": "Designer"
+      },
+      {
+        "person": "Toshihiko Nakago",
+        "role": "Programmer"
+      },
+      {
+        "person": "Hiroyuki Kimura",
+        "role": "Artist"
+      },
+      {
+        "person": "Yōichi Kotabe",
+        "role": "Artist"
+      },
+      {
+        "person": "Koji Kondo",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Mega Man 2": {
+    "age": "23–24",
+    "ageSource": "https://en.wikipedia.org/wiki/Akira_Kitamura",
+    "team": "At least 3 developers: director, artist and composer",
+    "teamSource": "https://code198x.com/vault/games/mega-man-2/",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Nobuyuki Matsushima",
+        "role": "Programmer"
+      },
+      {
+        "person": "Yasuaki Kishimoto",
+        "role": "Artist"
+      },
+      {
+        "person": "Naoya Tomita",
+        "role": "Artist"
+      },
+      {
+        "person": "Keiji Inafune",
+        "role": "Artist"
+      },
+      {
+        "person": "Takashi Tateishi",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Populous": {
+    "age": "29",
+    "ageSource": "https://en.wikipedia.org/wiki/Peter_Molyneux",
+    "team": "At least 5 credited designers",
+    "teamSource": "https://en.wikipedia.org/wiki/Populous_(video_game)",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Glenn Corpes",
+        "role": "Designer"
+      },
+      {
+        "person": "Adrian Moore",
+        "role": "Designer"
+      },
+      {
+        "person": "Kevin Donkin",
+        "role": "Designer"
+      },
+      {
+        "person": "Les Edgar",
+        "role": "Designer"
+      },
+      {
+        "person": "David Hanlon",
+        "role": "Composer"
+      },
+      {
+        "person": "Rob Hubbard",
+        "role": "Composer"
+      }
+    ]
+  },
+  "SimCity": {
+    "age": "29",
+    "ageSource": "https://en.wikipedia.org/wiki/Will_Wright_(game_designer)",
+    "team": "1 original designer and prototype developer; full release team unknown",
+    "teamSource": "https://en.wikipedia.org/wiki/SimCity_(1989_video_game)",
+    "model": "Unknown",
+    "criterion": "Influence"
+  },
+  "Prince of Persia": {
+    "age": "25",
+    "ageSource": "https://en.wikipedia.org/wiki/Jordan_Mechner",
+    "team": "At least 2: Jordan Mechner made the game and his father Francis wrote the music.",
+    "teamSource": "https://www.pixelatedarcade.com/games/prince-of-persia",
+    "pick": "2+ contributors · DOS demo",
+    "model": "Individual",
+    "criterion": "Authorship",
+    "credits": [
+      {
+        "person": "Francis Mechner",
+        "role": "Composer",
+        "source": "https://www.pixelatedarcade.com/games/prince-of-persia"
+      }
+    ]
+  },
+  "Stunt Car Racer": {
+    "age": "35–36",
+    "ageSource": "https://en.wikipedia.org/wiki/Geoff_Crammond",
+    "team": "1 credited game designer and developer; full team unknown",
+    "teamSource": "https://en.wikipedia.org/wiki/Stunt_Car_Racer",
+    "model": "Individual",
+    "criterion": "Design"
+  },
+  "The Secret of Monkey Island": {
+    "age": "26",
+    "ageSource": "https://en.wikipedia.org/wiki/Ron_Gilbert",
+    "team": "About 7 core team members, excluding testers",
+    "teamSource": "https://adventuregamers.com/article/ron-gilbert-dave-grossman-return-to-monkey-island",
+    "pick": "About 7 core staff · DOS demo",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Dave Grossman",
+        "role": "Programming and writing",
+        "source": "https://scummbar.com/game/the-secret-of-monkey-island/credits"
+      },
+      {
+        "person": "Tim Schafer",
+        "role": "Programming and writing",
+        "source": "https://scummbar.com/game/the-secret-of-monkey-island/credits"
+      },
+      {
+        "person": "Steve Purcell",
+        "role": "Background art and animation",
+        "source": "https://scummbar.com/game/the-secret-of-monkey-island/credits"
+      },
+      {
+        "person": "Mark Ferrari",
+        "role": "Background art",
+        "source": "https://scummbar.com/game/the-secret-of-monkey-island/credits"
+      },
+      {
+        "person": "Mike Ebert",
+        "role": "Background art and animation",
+        "source": "https://scummbar.com/game/the-secret-of-monkey-island/credits"
+      },
+      {
+        "person": "Martin Cameron",
+        "role": "Animation",
+        "source": "https://scummbar.com/game/the-secret-of-monkey-island/credits"
+      },
+      {
+        "person": "Michael Land",
+        "role": "Original music",
+        "source": "https://scummbar.com/game/the-secret-of-monkey-island/credits"
+      },
+      {
+        "person": "Barney Jones",
+        "role": "Original music",
+        "source": "https://scummbar.com/game/the-secret-of-monkey-island/credits"
+      },
+      {
+        "person": "Patric Mundy",
+        "role": "Original music",
+        "source": "https://scummbar.com/game/the-secret-of-monkey-island/credits"
+      },
+      {
+        "person": "Andy Newell",
+        "role": "Original music",
+        "source": "https://scummbar.com/game/the-secret-of-monkey-island/credits"
+      },
+      {
+        "person": "Edward Kilham",
+        "role": "Amiga system conversion",
+        "source": "https://scummbar.com/game/the-secret-of-monkey-island/credits"
+      },
+      {
+        "person": "Scott Nelson",
+        "role": "Amiga system conversion",
+        "source": "https://scummbar.com/game/the-secret-of-monkey-island/credits"
+      },
+      {
+        "person": "Vince Lee",
+        "role": "Amiga system conversion",
+        "source": "https://scummbar.com/game/the-secret-of-monkey-island/credits"
+      },
+      {
+        "person": "Chris Hülsbeck",
+        "role": "Amiga sound effects and music",
+        "source": "https://scummbar.com/game/the-secret-of-monkey-island/credits"
+      },
+      {
+        "person": "Rudolf Stember",
+        "role": "Amiga sound effects and music",
+        "source": "https://scummbar.com/game/the-secret-of-monkey-island/credits"
+      }
+    ]
+  },
+  "Speedball 2: Brutal Deluxe": {
+    "team": "At least 3 credited development contributors: designer, programmer and artist",
+    "teamSource": "https://en.wikipedia.org/wiki/Speedball_2:_Brutal_Deluxe",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Robert Trevellyan",
+        "role": "Programmer"
+      },
+      {
+        "person": "Dan Malone",
+        "role": "Artist"
+      }
+    ],
+    "age": "27–28",
+    "ageSource": "https://www.abandonware-france.org/personnalites/eric-matthews-903"
+  },
+  "Turrican": {
+    "age": "24–25",
+    "ageSource": "https://de.wikipedia.org/wiki/Manfred_Trenz",
+    "team": "At least 5 original contributors across development, music and sound",
+    "teamSource": "https://www.c64.com/games/643",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Chris Hülsbeck",
+        "role": "Commodore 64 music"
+      },
+      {
+        "person": "Jochen Hippel",
+        "role": "Atari ST music"
+      }
+    ]
+  },
+  "Xuan-Yuan Sword": {
+    "team": "At least 4 named original-game design, programming, art and music contributors",
+    "teamSource": "https://bangumi.tv/subject/22894",
+    "model": "Small team",
+    "criterion": "Regional"
+  },
+  "Civilization": {
+    "age": "37",
+    "ageSource": "https://en.wikipedia.org/wiki/Sid_Meier",
+    "team": "2 designers; full team larger",
+    "teamSource": "https://en.wikipedia.org/wiki/Civilization_(video_game)",
+    "model": "Small team",
+    "criterion": "Influence",
+    "credits": [
+      {
+        "person": "Bruce Shelley",
+        "role": "Designer and Writer"
+      },
+      {
+        "person": "B. C. Milligan",
+        "role": "Writer"
+      },
+      {
+        "person": "Jeffery L. Briggs",
+        "role": "Writer and Composer"
+      }
+    ]
+  },
+  "Battle Isle": {
+    "team": "At least 5 credited programming, art and music contributors",
+    "teamSource": "https://en.wikipedia.org/wiki/Battle_Isle_(video_game)",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Bernhard Ewers",
+        "role": "Programmer",
+        "source": "https://en.wikipedia.org/wiki/Battle_Isle_(video_game)"
+      },
+      {
+        "person": "Thorsten Knop",
+        "role": "Artist",
+        "source": "https://en.wikipedia.org/wiki/Battle_Isle_(video_game)"
+      },
+      {
+        "person": "Volker Struebing",
+        "role": "Composer",
+        "source": "https://en.wikipedia.org/wiki/Battle_Isle_(video_game)"
+      },
+      {
+        "person": "Haiko Ruttmann",
+        "role": "Composer",
+        "source": "https://en.wikipedia.org/wiki/Battle_Isle_(video_game)"
+      },
+      {
+        "person": "Chris Hülsbeck",
+        "role": "Composer",
+        "source": "https://en.wikipedia.org/wiki/Battle_Isle_(video_game)"
+      }
+    ]
+  },
+  "Lemmings": {
+    "age": "20",
+    "ageSource": "https://en.wikipedia.org/wiki/Mike_Dailly_(game_designer)",
+    "team": "At least 7 credited programming, art and music contributors",
+    "teamSource": "https://en.wikipedia.org/wiki/Lemmings_(video_game)",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "David Jones",
+        "role": "Designer and Programmer"
+      },
+      {
+        "person": "Russell Kay",
+        "role": "Programmer"
+      },
+      {
+        "person": "Gary Timmons",
+        "role": "Artist"
+      },
+      {
+        "person": "Scott Johnston",
+        "role": "Artist"
+      },
+      {
+        "person": "Tim Wright",
+        "role": "Composer"
+      },
+      {
+        "person": "Brian Johnston",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Sonic the Hedgehog": {
+    "age": "25",
+    "ageSource": "https://en.wikipedia.org/wiki/Yuji_Naka",
+    "team": "At least 3 core developers: programmer, character designer and game planner",
+    "teamSource": "https://shmuplations.com/sonic/",
+    "model": "Small team",
+    "criterion": "Art & sound",
+    "credits": [
+      {
+        "person": "Hirokazu Yasuhara",
+        "role": "Designer"
+      },
+      {
+        "person": "Naoto Ohshima",
+        "role": "Artist"
+      },
+      {
+        "person": "Jina Ishiwatari",
+        "role": "Artist"
+      },
+      {
+        "person": "Rieko Kodama",
+        "role": "Artist"
+      },
+      {
+        "person": "Masato Nakamura",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Street Fighter II": {
+    "age": "23",
+    "ageSource": "https://en.wikipedia.org/wiki/Akira_Nishitani",
+    "team": "At least 10 named developers in design, programming, art and music",
+    "teamSource": "https://en.wikipedia.org/wiki/Street_Fighter_II",
+    "model": "Small team",
+    "criterion": "Influence",
+    "credits": [
+      {
+        "person": "Akira Yasuda",
+        "role": "Designer"
+      },
+      {
+        "person": "Shinichi Ueyama",
+        "role": "Programmer"
+      },
+      {
+        "person": "Seiji Okada",
+        "role": "Programmer"
+      },
+      {
+        "person": "Yoshihiro Matsui",
+        "role": "Programmer"
+      },
+      {
+        "person": "Motohide Eshiro",
+        "role": "Programmer"
+      },
+      {
+        "person": "Eri Nakamura",
+        "role": "Artist"
+      },
+      {
+        "person": "Satoru Yamashita",
+        "role": "Artist"
+      },
+      {
+        "person": "Yoko Shimomura",
+        "role": "Composer"
+      },
+      {
+        "person": "Isao Abe",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Fatal Fury: King of Fighters": {
+    "age": "34–35",
+    "ageSource": "https://en.wikipedia.org/wiki/Takashi_Nishiyama",
+    "team": "8 credited arcade character designers; full team larger",
+    "teamSource": "https://www.arcadeescapezone.com/arcadegames/fatal-fury---king-of-fighters-1991-snk",
+    "model": "Studio",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Seigo Ito",
+        "role": "Designer"
+      },
+      {
+        "person": "Takashi Tsukamoto",
+        "role": "Designer"
+      },
+      {
+        "person": "Hiroshi Matsumoto",
+        "role": "Composer"
+      },
+      {
+        "person": "Kazuhiro Nishida",
+        "role": "Composer"
+      },
+      {
+        "person": "Toshikazu Tanaka",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Another World": {
+    "age": "24",
+    "ageSource": "https://fr.wikipedia.org/wiki/%C3%89ric_Chahi",
+    "team": "2 principal Amiga creators: Éric Chahi and composer Jean-François Freitas",
+    "teamSource": "https://code198x.com/vault/games/another-world",
+    "pick": "2 main creators · DOS demo",
+    "model": "Partnership",
+    "criterion": "Authorship",
+    "credits": [
+      {
+        "person": "Jean-François Freitas",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Mortal Kombat": {
+    "age": "28",
+    "ageSource": "https://en.wikipedia.org/wiki/Ed_Boon",
+    "team": "4 initial development team members",
+    "teamSource": "https://en.wikipedia.org/wiki/Mortal_Kombat_(1992_video_game)",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "John Tobias",
+        "role": "Designer and Artist"
+      },
+      {
+        "person": "John Vogel",
+        "role": "Artist"
+      },
+      {
+        "person": "Dan Forden",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Wolfenstein 3D": {
+    "age": "21",
+    "ageSource": "https://en.wikipedia.org/wiki/John_Carmack",
+    "team": "At least 5 developers: programming, design and art",
+    "teamSource": "https://en.wikipedia.org/wiki/Wolfenstein_3D",
+    "pick": "5+ developers · DOS shareware",
+    "model": "Small team",
+    "criterion": "Technology",
+    "credits": [
+      {
+        "person": "Tom Hall",
+        "role": "Director and designer"
+      },
+      {
+        "person": "John Romero",
+        "role": "Designer and programmer"
+      },
+      {
+        "person": "Adrian Carmack",
+        "role": "Artist"
+      },
+      {
+        "person": "Robert Prince",
+        "role": "MS-DOS music"
+      }
+    ]
+  },
+  "Dune II": {
+    "team": "At least 2 programmers, including co-designer Joe Bostic",
+    "teamSource": "https://en.wikipedia.org/wiki/Dune_II",
+    "model": "Small team",
+    "criterion": "Influence",
+    "credits": [
+      {
+        "person": "Aaron E. Powell",
+        "role": "Director and Designer"
+      },
+      {
+        "person": "Lyle J. Hall",
+        "role": "Director"
+      },
+      {
+        "person": "Marc Cram",
+        "role": "Designer and Writer"
+      },
+      {
+        "person": "Scott K. Bowen",
+        "role": "Programmer"
+      },
+      {
+        "person": "Rick Gush",
+        "role": "Writer"
+      },
+      {
+        "person": "Donna J. Bundy",
+        "role": "Writer"
+      },
+      {
+        "person": "Frank Klepacki",
+        "role": "Composer"
+      },
+      {
+        "person": "Dwight Okahara",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Alone in the Dark": {
+    "age": "25–26",
+    "ageSource": "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9rick_Raynal",
+    "team": "At least 8 credited programming, art, writing and music contributors",
+    "teamSource": "https://en.wikipedia.org/wiki/Alone_in_the_Dark_(1992_video_game)",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Franck De Girolami",
+        "role": "Programmer",
+        "source": "https://en.wikipedia.org/wiki/Alone_in_the_Dark_(1992_video_game)"
+      },
+      {
+        "person": "Didier Chanfray",
+        "role": "Artist",
+        "source": "https://en.wikipedia.org/wiki/Alone_in_the_Dark_(1992_video_game)"
+      },
+      {
+        "person": "Yaël Barroz",
+        "role": "Artist",
+        "source": "https://en.wikipedia.org/wiki/Alone_in_the_Dark_(1992_video_game)"
+      },
+      {
+        "person": "Jean-Marc Torroella",
+        "role": "Artist",
+        "source": "https://en.wikipedia.org/wiki/Alone_in_the_Dark_(1992_video_game)"
+      },
+      {
+        "person": "Hubert Chardot",
+        "role": "Writer",
+        "source": "https://en.wikipedia.org/wiki/Alone_in_the_Dark_(1992_video_game)"
+      },
+      {
+        "person": "Franck Manzetti",
+        "role": "Writer",
+        "source": "https://en.wikipedia.org/wiki/Alone_in_the_Dark_(1992_video_game)"
+      },
+      {
+        "person": "Philippe Vachey",
+        "role": "Composer",
+        "source": "https://en.wikipedia.org/wiki/Alone_in_the_Dark_(1992_video_game)"
+      }
+    ]
+  },
+  "Dune": {
+    "team": "At least 7 credited programming, art and music contributors",
+    "teamSource": "https://en.wikipedia.org/wiki/Dune_(video_game)",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Patrick Dublanchet",
+        "role": "Programmer",
+        "source": "https://en.wikipedia.org/wiki/Dune_(video_game)"
+      },
+      {
+        "person": "Jean-Jacques Chaubin",
+        "role": "Artist",
+        "source": "https://en.wikipedia.org/wiki/Dune_(video_game)"
+      },
+      {
+        "person": "Didier Bouchon",
+        "role": "Artist",
+        "source": "https://en.wikipedia.org/wiki/Dune_(video_game)"
+      },
+      {
+        "person": "Sohor Ty",
+        "role": "Artist",
+        "source": "https://en.wikipedia.org/wiki/Dune_(video_game)"
+      },
+      {
+        "person": "Stéphane Picq",
+        "role": "Composer",
+        "source": "https://en.wikipedia.org/wiki/Dune_(video_game)"
+      },
+      {
+        "person": "Philippe Ulrich",
+        "role": "Composer",
+        "source": "https://en.wikipedia.org/wiki/Dune_(video_game)"
+      }
+    ],
+    "age": "35–36",
+    "ageSource": "https://fr.wikipedia.org/wiki/R%C3%A9mi_Herbulot"
+  },
+  "Flashback": {
+    "age": "27–28",
+    "ageSource": "https://en.wikipedia.org/wiki/Paul_Cuisset",
+    "team": "At least 2 credited original contributors: director Paul Cuisset and composer Jean Baudlot",
+    "teamSource": "https://en.wikipedia.org/wiki/Flashback_(1992_video_game)",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Jean Baudlot",
+        "role": "Composer"
+      },
+      {
+        "person": "Raphaël Gesqua",
+        "role": "Composer"
+      },
+      {
+        "person": "Fabrice Visserot",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Pinball Dreams": {
+    "team": "At least 3 credited Amiga creators: Andreas Axelsson, Markus Nyström and Olof Gustafsson",
+    "teamSource": "https://en.wikipedia.org/wiki/Pinball_Dreams",
+    "model": "Small team",
+    "criterion": "Art & sound",
+    "credits": [
+      {
+        "person": "Markus Nyström",
+        "role": "Artist",
+        "source": "https://en.wikipedia.org/wiki/Pinball_Dreams"
+      },
+      {
+        "person": "Olof Gustafsson",
+        "role": "Composer",
+        "source": "https://en.wikipedia.org/wiki/Pinball_Dreams"
+      }
+    ]
+  },
+  "Sensible Soccer": {
+    "age": "25–26",
+    "ageSource": "https://en.wikipedia.org/wiki/Jon_Hare",
+    "team": "2 credited creators: Jon Hare and Chris Yates",
+    "teamSource": "https://en.wikipedia.org/wiki/Sensible_Soccer",
+    "model": "Partnership",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Chris Yates",
+        "role": "Co-designer and programmer"
+      }
+    ]
+  },
+  "Nightshade": {
+    "team": "At least 3: two writers and a composer",
+    "teamSource": "https://en.wikipedia.org/wiki/Nightshade_(1992_video_game)",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Jef Kamenek",
+        "role": "Writer"
+      },
+      {
+        "person": "Marshall Parker",
+        "role": "Composer"
+      }
+    ]
+  },
+  "DOOM": {
+    "age": "26",
+    "ageSource": "https://en.wikipedia.org/wiki/John_Romero",
+    "team": "5 initial developers; the team changed during production",
+    "teamSource": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)",
+    "pick": "5 initial developers · DOS shareware",
+    "model": "Small team",
+    "criterion": "Technology",
+    "credits": [
+      {
+        "person": "Tom Hall",
+        "role": "Designer"
+      },
+      {
+        "person": "Sandy Petersen",
+        "role": "Designer"
+      },
+      {
+        "person": "John Carmack",
+        "role": "Programmer"
+      },
+      {
+        "person": "Dave Taylor",
+        "role": "Programmer"
+      },
+      {
+        "person": "Adrian Carmack",
+        "role": "Artist"
+      },
+      {
+        "person": "Kevin Cloud",
+        "role": "Artist"
+      },
+      {
+        "person": "Robert Prince",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Myst": {
+    "age": "27",
+    "ageSource": "https://en.wikipedia.org/wiki/Robyn_Miller",
+    "team": "7 creative team members",
+    "teamSource": "https://en.wikipedia.org/wiki/Myst",
+    "model": "Small team",
+    "criterion": "Influence",
+    "credits": [
+      {
+        "person": "Rand Miller",
+        "role": "Director and Designer"
+      },
+      {
+        "person": "Chuck Carter",
+        "role": "Artist"
+      }
+    ]
+  },
+  "The Settlers": {
+    "team": "At least 3 credited Amiga contributors: designer-programmer, artist and composer",
+    "teamSource": "https://en.wikipedia.org/wiki/The_Settlers_(1993_video_game)",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Christoph Werner",
+        "role": "Artist"
+      },
+      {
+        "person": "Haiko Ruttmann",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Virtua Fighter": {
+    "age": "35",
+    "ageSource": "https://en.wikipedia.org/wiki/Yu_Suzuki",
+    "team": "23 credited arcade development staff, including programming and planning support",
+    "teamSource": "https://virtuafighter.wiki.gg/wiki/Virtua_Fighter/Credits",
+    "model": "Studio",
+    "criterion": "Technology",
+    "credits": [
+      {
+        "person": "Seiichi Ishii",
+        "role": "Designer and Artist"
+      },
+      {
+        "person": "Toru Ikebuchi",
+        "role": "Programmer"
+      },
+      {
+        "person": "Takayuki Nakamura",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Frontier: Elite II": {
+    "age": "29",
+    "ageSource": "https://en.wikipedia.org/wiki/David_Braben",
+    "team": "At least 5 credited Amiga developers across code, graphics and music",
+    "teamSource": "https://gamefaqs.gamespot.com/pc/565099-frontier-elite-ii/credit",
+    "model": "Small team",
+    "criterion": "Technology"
+  },
+  "Shadowrun": {
+    "team": "At least 3 developers across original and resumed SNES production",
+    "teamSource": "https://en.wikipedia.org/wiki/Shadowrun_(1993_video_game)",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Gregg Barnett",
+        "role": "Designer",
+        "source": "https://en.wikipedia.org/wiki/Shadowrun_(1993_video_game)"
+      },
+      {
+        "person": "Arthur Kakouris",
+        "role": "Designer",
+        "source": "https://en.wikipedia.org/wiki/Shadowrun_(1993_video_game)"
+      },
+      {
+        "person": "Darren Bremner",
+        "role": "Programmer",
+        "source": "https://en.wikipedia.org/wiki/Shadowrun_(1993_video_game)"
+      },
+      {
+        "person": "Andrew Bailey",
+        "role": "Programmer",
+        "source": "https://en.wikipedia.org/wiki/Shadowrun_(1993_video_game)"
+      },
+      {
+        "person": "Holger Leibnitz",
+        "role": "Artist",
+        "source": "https://en.wikipedia.org/wiki/Shadowrun_(1993_video_game)"
+      },
+      {
+        "person": "Mark Maynard",
+        "role": "Artist",
+        "source": "https://en.wikipedia.org/wiki/Shadowrun_(1993_video_game)"
+      },
+      {
+        "person": "Marshall Parker",
+        "role": "Composer",
+        "source": "https://en.wikipedia.org/wiki/Shadowrun_(1993_video_game)"
+      }
+    ]
+  },
+  "System Shock": {
+    "age": "25",
+    "ageSource": "https://en.wikipedia.org/wiki/Doug_Church",
+    "team": "At least 4 contributors in direction, writing, programming and interface design",
+    "teamSource": "https://en.wikipedia.org/wiki/System_Shock",
+    "pick": "4+ contributors · DOS demo",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Greg LoPiccolo",
+        "role": "Composer"
+      },
+      {
+        "person": "Tim Ries",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Marathon": {
+    "age": "22–23",
+    "ageSource": "https://en.wikipedia.org/wiki/Jason_Jones_(programmer)",
+    "team": "7 credited programmers, artists, story and scenario creators",
+    "teamSource": "https://marathon.bungie.org/story/_files/Marathon_Manual.pdf#page=27",
+    "model": "Small team",
+    "criterion": "Technology",
+    "credits": [
+      {
+        "person": "Ryan Martell",
+        "role": "Programming",
+        "source": "https://marathon.bungie.org/story/_files/Marathon_Manual.pdf#page=27"
+      },
+      {
+        "person": "Alain Roy",
+        "role": "Programming",
+        "source": "https://marathon.bungie.org/story/_files/Marathon_Manual.pdf#page=27"
+      },
+      {
+        "person": "J. Reginald Dujour",
+        "role": "Art, graphics and scenario design",
+        "source": "https://marathon.bungie.org/story/_files/Marathon_Manual.pdf#page=27"
+      },
+      {
+        "person": "Alexander Seropian",
+        "role": "Sound, music and scenario design",
+        "source": "https://marathon.bungie.org/story/_files/Marathon_Manual.pdf#page=27"
+      },
+      {
+        "person": "Greg Kirkpatrick",
+        "role": "Story and scenario design",
+        "source": "https://marathon.bungie.org/story/_files/Marathon_Manual.pdf#page=27"
+      },
+      {
+        "person": "Colin Brent",
+        "role": "Story",
+        "source": "https://marathon.bungie.org/story/_files/Marathon_Manual.pdf#page=27"
+      }
+    ]
+  },
+  "Little Big Adventure": {
+    "age": "27–28",
+    "ageSource": "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9rick_Raynal",
+    "team": "At least 10 credited design, programming, art, writing and music contributors",
+    "teamSource": "https://en.wikipedia.org/wiki/Little_Big_Adventure",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Didier Chanfray",
+        "role": "Designer and Artist"
+      },
+      {
+        "person": "Laurent Salmeron",
+        "role": "Designer and Programmer"
+      },
+      {
+        "person": "Yaël Barroz",
+        "role": "Designer and Artist"
+      },
+      {
+        "person": "Frantz Cournil",
+        "role": "Programmer"
+      },
+      {
+        "person": "Olivier Lhermite",
+        "role": "Programmer"
+      },
+      {
+        "person": "Serge Plagnol",
+        "role": "Programmer"
+      },
+      {
+        "person": "Jean-Marc Torroella",
+        "role": "Artist"
+      },
+      {
+        "person": "Jean-Jacques Poncet",
+        "role": "Writer"
+      },
+      {
+        "person": "Philippe Vachey",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Donkey Kong Country": {
+    "team": "At least 12 credited directors, designers, programmers, artists and composers",
+    "teamSource": "https://en.wikipedia.org/wiki/Donkey_Kong_Country",
+    "model": "Studio",
+    "criterion": "Art & sound",
+    "credits": [
+      {
+        "person": "Chris Stamper",
+        "role": "Director"
+      },
+      {
+        "person": "Gregg Mayles",
+        "role": "Designer and Writer"
+      },
+      {
+        "person": "Chris Sutherland",
+        "role": "Programmer"
+      },
+      {
+        "person": "Steve Mayles",
+        "role": "Artist"
+      },
+      {
+        "person": "Kevin Bayliss",
+        "role": "Artist"
+      },
+      {
+        "person": "Mark Stevenson",
+        "role": "Artist"
+      },
+      {
+        "person": "Adrian Smith",
+        "role": "Artist"
+      },
+      {
+        "person": "Daniel Owsen",
+        "role": "Writer"
+      },
+      {
+        "person": "David Wise",
+        "role": "Composer"
+      },
+      {
+        "person": "Eveline Novakovic",
+        "role": "Composer"
+      },
+      {
+        "person": "Robin Beanland",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Super Metroid": {
+    "age": "34",
+    "ageSource": "https://en.wikipedia.org/wiki/Yoshio_Sakamoto",
+    "team": "At least 17 named director, design, programming and sound contributors",
+    "teamSource": "https://superfamicom.org/info/super-metroid",
+    "model": "Studio",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Kenji Imai",
+        "role": "Programmer"
+      },
+      {
+        "person": "Hirofumi Matsuoka",
+        "role": "Artist"
+      },
+      {
+        "person": "Masahiko Mashimo",
+        "role": "Artist"
+      },
+      {
+        "person": "Hiroyuki Kimura",
+        "role": "Artist"
+      },
+      {
+        "person": "Kenji Yamamoto",
+        "role": "Composer"
+      },
+      {
+        "person": "Minako Hamano",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Final Fantasy VI": {
+    "age": "27",
+    "ageSource": "https://en.wikipedia.org/wiki/Yoshinori_Kitase",
+    "team": "At least 10 developers interviewed, spanning planning, graphics, programming and sound",
+    "teamSource": "https://shmuplations.com/ff6/",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Hiroyuki Ito",
+        "role": "Director and Designer"
+      },
+      {
+        "person": "Ken Narita",
+        "role": "Programmer"
+      },
+      {
+        "person": "Tetsuya Takahashi",
+        "role": "Artist"
+      },
+      {
+        "person": "Kazuko Shibuya",
+        "role": "Artist"
+      },
+      {
+        "person": "Yoshitaka Amano",
+        "role": "Artist"
+      },
+      {
+        "person": "Hideo Minaba",
+        "role": "Artist"
+      },
+      {
+        "person": "Tetsuya Nomura",
+        "role": "Artist"
+      },
+      {
+        "person": "Hironobu Sakaguchi",
+        "role": "Writer"
+      },
+      {
+        "person": "Nobuo Uematsu",
+        "role": "Composer"
+      }
+    ]
+  },
+  "İstanbul Efsaneleri: Lale Savaşçıları": {
+    "team": "At least 3 named Amiga developers: designer-composer, programmer and artist",
+    "teamSource": "https://gamearchiveproject.org/article/istanbul-efsaneleri-1994",
+    "model": "Small team",
+    "criterion": "Regional",
+    "credits": [
+      {
+        "person": "Özgür Doğu Gürcan",
+        "role": "Amiga programmer"
+      },
+      {
+        "person": "Tuncay Talayman",
+        "role": "Amiga pixel art"
+      },
+      {
+        "person": "Gökhan San",
+        "role": "PC conversion programming and video codec"
+      },
+      {
+        "person": "Cengiz Günay",
+        "role": "PC conversion programming"
+      },
+      {
+        "person": "Aleks Pamir",
+        "role": "PC conversion programming"
+      }
+    ]
+  },
+  "Worms": {
+    "age": "22",
+    "ageSource": "https://www.bbc.co.uk/news/articles/cmp8gd6l03g3o",
+    "team": "At least 4 credited design, art and music contributors",
+    "teamSource": "https://en.wikipedia.org/wiki/Worms_(1995_video_game)",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Cris Blyth",
+        "role": "Designer",
+        "source": "https://en.wikipedia.org/wiki/Worms_(1995_video_game)"
+      },
+      {
+        "person": "Rico Holmes",
+        "role": "Artist",
+        "source": "https://en.wikipedia.org/wiki/Worms_(1995_video_game)"
+      },
+      {
+        "person": "Bjørn Lynne",
+        "role": "Composer",
+        "source": "https://en.wikipedia.org/wiki/Worms_(1995_video_game)"
+      }
+    ]
+  },
+  "Rayman": {
+    "age": "23",
+    "ageSource": "https://en.wikipedia.org/wiki/Michel_Ancel",
+    "team": "Project grew to 100 people across creative and technical teams",
+    "teamSource": "https://en.wikipedia.org/wiki/Rayman_(video_game)",
+    "pick": "Up to 100 people · DOS demo",
+    "model": "Studio",
+    "criterion": "Art & sound",
+    "credits": [
+      {
+        "person": "Agnès Haegel",
+        "role": "Director",
+        "source": "https://en.wikipedia.org/wiki/Rayman_(video_game)"
+      },
+      {
+        "person": "Serge Hascoët",
+        "role": "Designer",
+        "source": "https://en.wikipedia.org/wiki/Rayman_(video_game)"
+      },
+      {
+        "person": "Alexandra Steible",
+        "role": "Designer and Artist",
+        "source": "https://en.wikipedia.org/wiki/Rayman_(video_game)"
+      },
+      {
+        "person": "Daniel Palix",
+        "role": "Programmer",
+        "source": "https://en.wikipedia.org/wiki/Rayman_(video_game)"
+      },
+      {
+        "person": "Frédéric Houde",
+        "role": "Programmer",
+        "source": "https://en.wikipedia.org/wiki/Rayman_(video_game)"
+      },
+      {
+        "person": "Fred Markus",
+        "role": "Programmer",
+        "source": "https://en.wikipedia.org/wiki/Rayman_(video_game)"
+      },
+      {
+        "person": "Éric Pelatan",
+        "role": "Artist",
+        "source": "https://en.wikipedia.org/wiki/Rayman_(video_game)"
+      },
+      {
+        "person": "Sylvaine Jenny",
+        "role": "Artist",
+        "source": "https://en.wikipedia.org/wiki/Rayman_(video_game)"
+      },
+      {
+        "person": "Rémi Gazel",
+        "role": "Composer",
+        "source": "https://en.wikipedia.org/wiki/Rayman_(video_game)"
+      },
+      {
+        "person": "Didier Lord",
+        "role": "Composer",
+        "source": "https://en.wikipedia.org/wiki/Rayman_(video_game)"
+      },
+      {
+        "person": "Stéphane Bellanger",
+        "role": "Composer",
+        "source": "https://en.wikipedia.org/wiki/Rayman_(video_game)"
+      }
+    ]
+  },
+  "Wipeout": {
+    "team": "Around 10 people on the development team",
+    "teamSource": "https://en.wikipedia.org/wiki/Wipeout_(video_game)",
+    "model": "Small team",
+    "criterion": "Art & sound",
+    "credits": [
+      {
+        "person": "John White",
+        "role": "Director"
+      },
+      {
+        "person": "Nick Burcome",
+        "role": "Designer"
+      },
+      {
+        "person": "Tim Wright",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Chrono Trigger": {
+    "age": "30",
+    "ageSource": "https://en.wikipedia.org/wiki/Takashi_Tokita",
+    "team": "At least 15 named design, programming, art, writing and music contributors",
+    "teamSource": "https://en.wikipedia.org/wiki/Chrono_Trigger",
+    "model": "Studio",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Yoshinori Kitase",
+        "role": "Director and Writer"
+      },
+      {
+        "person": "Akihiko Matsui",
+        "role": "Director"
+      },
+      {
+        "person": "Hironobu Sakaguchi",
+        "role": "Designer"
+      },
+      {
+        "person": "Katsuhisa Higuchi",
+        "role": "Programmer"
+      },
+      {
+        "person": "Keizo Kokubo",
+        "role": "Programmer"
+      },
+      {
+        "person": "Akira Toriyama",
+        "role": "Artist"
+      },
+      {
+        "person": "Yasuhiko Kamata",
+        "role": "Artist"
+      },
+      {
+        "person": "Masanori Hoshino",
+        "role": "Artist"
+      },
+      {
+        "person": "Tetsuya Takahashi",
+        "role": "Artist"
+      },
+      {
+        "person": "Masato Kato",
+        "role": "Writer"
+      },
+      {
+        "person": "Yuji Horii",
+        "role": "Writer"
+      },
+      {
+        "person": "Yasunori Mitsuda",
+        "role": "Composer"
+      },
+      {
+        "person": "Nobuo Uematsu",
+        "role": "Composer"
+      },
+      {
+        "person": "Noriko Matsueda",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Little Fighter": {
+    "age": "16",
+    "ageSource": "https://www.jiemian.com/article/316818.html",
+    "team": "1 developer for the DOS original",
+    "teamSource": "https://www.jiemian.com/article/316818.html",
+    "model": "Individual",
+    "criterion": "Regional"
+  },
+  "The Legend of Sword and Fairy": {
+    "age": "26",
+    "ageSource": "https://en.wikipedia.org/wiki/Yao_Zhuangxian",
+    "team": "1 credited designer; full team unknown",
+    "teamSource": "https://en.wikipedia.org/wiki/The_Legend_of_Sword_and_Fairy_(video_game)",
+    "model": "Unknown",
+    "criterion": "Regional"
+  },
+  "Flight of the Amazon Queen": {
+    "team": "3 core developers, including the PC port programmer; additional music and voice contributors",
+    "teamSource": "https://www.gamedeveloper.com/design/making-of-flight-of-the-amazon-queen-a-20th-anniversary-retrospective",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Steve Stamatiadis",
+        "role": "Co-designer and artist",
+        "source": "https://www.gamedeveloper.com/design/making-of-flight-of-the-amazon-queen-a-20th-anniversary-retrospective"
+      },
+      {
+        "person": "Tony Ball",
+        "role": "PC conversion programmer",
+        "source": "https://www.gamedeveloper.com/design/making-of-flight-of-the-amazon-queen-a-20th-anniversary-retrospective"
+      },
+      {
+        "person": "Richard Joseph",
+        "role": "Composer",
+        "source": "https://www.gamedeveloper.com/design/making-of-flight-of-the-amazon-queen-a-20th-anniversary-retrospective"
+      }
+    ]
+  },
+  "Quake": {
+    "age": "25",
+    "ageSource": "https://en.wikipedia.org/wiki/John_Carmack",
+    "team": "At least 10 programmers, level designers and artists",
+    "teamSource": "https://en.wikipedia.org/wiki/Quake_(video_game)",
+    "pick": "10+ developers · DOS shareware",
+    "model": "Small team",
+    "criterion": "Technology",
+    "credits": [
+      {
+        "person": "John Romero",
+        "role": "Designer"
+      },
+      {
+        "person": "Sandy Petersen",
+        "role": "Designer"
+      },
+      {
+        "person": "American McGee",
+        "role": "Designer"
+      },
+      {
+        "person": "Tim Willits",
+        "role": "Designer"
+      },
+      {
+        "person": "Michael Abrash",
+        "role": "Programmer"
+      },
+      {
+        "person": "John Cash",
+        "role": "Programmer"
+      },
+      {
+        "person": "Adrian Carmack",
+        "role": "Artist"
+      },
+      {
+        "person": "Kevin Cloud",
+        "role": "Artist"
+      },
+      {
+        "person": "Paul Steed",
+        "role": "Artist"
+      }
+    ]
+  },
+  "Diablo": {
+    "age": "27–28",
+    "ageSource": "https://en.wikipedia.org/wiki/David_Brevik",
+    "team": "At least 5 credited game designers; additional programmers and artists",
+    "teamSource": "https://hoffmeister.li/downloads/games/diablo_1/D1_manual_en.pdf#page=41",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Erich Schaefer",
+        "role": "Designer and Artist and Writer"
+      },
+      {
+        "person": "Samwise Didier",
+        "role": "Artist"
+      },
+      {
+        "person": "Eric Sexton",
+        "role": "Writer"
+      },
+      {
+        "person": "Chris Metzen",
+        "role": "Writer"
+      },
+      {
+        "person": "Bill Roper",
+        "role": "Writer"
+      },
+      {
+        "person": "Matt Uelmen",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Crash Bandicoot": {
+    "age": "26",
+    "ageSource": "https://en.wikipedia.org/wiki/Andy_Gavin",
+    "team": "At least 5 developers, including programmers and artists",
+    "teamSource": "https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game)",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Jason Rubin",
+        "role": "Director and Designer"
+      },
+      {
+        "person": "Bob Rafei",
+        "role": "Designer and Artist"
+      },
+      {
+        "person": "Taylor Kurosaki",
+        "role": "Designer"
+      },
+      {
+        "person": "Dave Baggett",
+        "role": "Programmer"
+      },
+      {
+        "person": "Charles Zembillas",
+        "role": "Artist"
+      },
+      {
+        "person": "Joe Pearson",
+        "role": "Artist and Writer"
+      },
+      {
+        "person": "Josh Mancell",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Blood Omen: Legacy of Kain": {
+    "age": "30",
+    "ageSource": "https://en.wikipedia.org/wiki/Denis_Dyack",
+    "team": "At least 15 credited original-game designers",
+    "teamSource": "https://nosgoth.net/bloodomen/credits.html",
+    "model": "Studio",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Seth Carus",
+        "role": "Designer"
+      },
+      {
+        "person": "Armando Marini",
+        "role": "Designer"
+      },
+      {
+        "person": "Ken McCulloch",
+        "role": "Designer and Artist and Writer"
+      },
+      {
+        "person": "Clint Lipczynski",
+        "role": "Programmer"
+      },
+      {
+        "person": "Andrew Summerfield",
+        "role": "Programmer"
+      },
+      {
+        "person": "Darren Cranford",
+        "role": "Artist"
+      },
+      {
+        "person": "Kevin Gordon",
+        "role": "Artist"
+      },
+      {
+        "person": "Steve Henifin",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Tomb Raider": {
+    "age": "24",
+    "ageSource": "https://en.wikipedia.org/wiki/Toby_Gard",
+    "team": "6 core developers; composer Nathan McCree contributed separately",
+    "teamSource": "https://core-design.com/article115.html",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Paul Douglas",
+        "role": "Programmer"
+      },
+      {
+        "person": "Vicky Arnold",
+        "role": "Writer"
+      },
+      {
+        "person": "Nathan McCree",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Death Rally": {
+    "team": "At least 6 credited DOS programming, art and music contributors",
+    "teamSource": "https://dosdays.co.uk/topics/Games/game_drally.php",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Jonne Valtonen",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Resident Evil": {
+    "age": "30",
+    "ageSource": "https://en.wikipedia.org/wiki/Shinji_Mikami",
+    "team": "More than 80 development staff toward the end of production",
+    "teamSource": "https://en.wikipedia.org/wiki/Resident_Evil_(1996_video_game)",
+    "model": "Studio",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Yasuhiro Anpo",
+        "role": "Programmer"
+      },
+      {
+        "person": "Kenichi Iwao",
+        "role": "Writer"
+      },
+      {
+        "person": "Yasuyuki Saga",
+        "role": "Writer"
+      },
+      {
+        "person": "Makoto Tomozawa",
+        "role": "Composer"
+      },
+      {
+        "person": "Akari Kaida",
+        "role": "Composer"
+      },
+      {
+        "person": "Masami Ueda",
+        "role": "Composer"
+      },
+      {
+        "person": "Hideaki Utsumi",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Pokémon Red and Green": {
+    "age": "30",
+    "ageSource": "https://en.wikipedia.org/wiki/Satoshi_Tajiri",
+    "team": "9 core game developers, according to Junichi Masuda",
+    "teamSource": "https://docs.pokeamice.com/interview-niconico-gamefreak-origins-masuda/?lang=en",
+    "model": "Small team",
+    "criterion": "Influence",
+    "credits": [
+      {
+        "person": "Junichi Masuda",
+        "role": "Programmer and Composer"
+      },
+      {
+        "person": "Shigeki Morimoto",
+        "role": "Programmer"
+      },
+      {
+        "person": "Tetsuya Watanabe",
+        "role": "Programmer"
+      },
+      {
+        "person": "Sousuke Tamada",
+        "role": "Programmer"
+      },
+      {
+        "person": "Ken Sugimori",
+        "role": "Artist"
+      },
+      {
+        "person": "Atsuko Nishida",
+        "role": "Artist"
+      },
+      {
+        "person": "Ryosuke Taniguchi",
+        "role": "Writer"
+      },
+      {
+        "person": "Fumihiro Nonomura",
+        "role": "Writer"
+      },
+      {
+        "person": "Hiroyuki Jinnai",
+        "role": "Writer"
+      }
+    ]
+  },
+  "Super Mario 64": {
+    "age": "43",
+    "ageSource": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+    "team": "About 15–20 developers",
+    "teamSource": "https://en.wikipedia.org/wiki/Super_Mario_64",
+    "model": "Studio",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Yoichi Yamada",
+        "role": "Designer"
+      },
+      {
+        "person": "Yasuhisa Yamamura",
+        "role": "Designer"
+      },
+      {
+        "person": "Takashi Tezuka",
+        "role": "Designer"
+      },
+      {
+        "person": "Kenta Usui",
+        "role": "Designer"
+      },
+      {
+        "person": "Naoki Mori",
+        "role": "Designer"
+      },
+      {
+        "person": "Yoshiki Haruhana",
+        "role": "Designer"
+      },
+      {
+        "person": "Makoto Miyanaga",
+        "role": "Designer"
+      },
+      {
+        "person": "Katsuhiko Kanno",
+        "role": "Designer"
+      },
+      {
+        "person": "Yasunari Nishida",
+        "role": "Programmer"
+      },
+      {
+        "person": "Yoshinori Tanimoto",
+        "role": "Programmer"
+      },
+      {
+        "person": "Hajime Yajima",
+        "role": "Programmer"
+      },
+      {
+        "person": "Daiki Iwamoto",
+        "role": "Programmer"
+      },
+      {
+        "person": "Toshio Iwawaki",
+        "role": "Programmer"
+      },
+      {
+        "person": "Takumi Kawagoe",
+        "role": "Programmer"
+      },
+      {
+        "person": "Giles Goddard",
+        "role": "Programmer"
+      },
+      {
+        "person": "Shigefumi Hino",
+        "role": "Artist"
+      },
+      {
+        "person": "Hisashi Nogami",
+        "role": "Artist"
+      },
+      {
+        "person": "Yoshiaki Koizumi",
+        "role": "Artist"
+      },
+      {
+        "person": "Hideki Fujii",
+        "role": "Artist"
+      },
+      {
+        "person": "Satoru Takizawa",
+        "role": "Artist"
+      },
+      {
+        "person": "Masanao Arimoto",
+        "role": "Artist"
+      },
+      {
+        "person": "Tomoaki Kuroume",
+        "role": "Artist"
+      },
+      {
+        "person": "Yusuke Nakano",
+        "role": "Artist"
+      },
+      {
+        "person": "Yōichi Kotabe",
+        "role": "Artist"
+      },
+      {
+        "person": "Leslie Swan",
+        "role": "Writer"
+      },
+      {
+        "person": "Koji Kondo",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Nights into Dreams": {
+    "age": "32",
+    "ageSource": "https://en.wikipedia.org/wiki/Naoto_Ohshima",
+    "team": "At least 4 named creative leads, including the CG movie director",
+    "teamSource": "https://shmuplations.com/nights/",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Takashi Iizuka",
+        "role": "Designer"
+      },
+      {
+        "person": "Yuji Naka",
+        "role": "Programmer"
+      },
+      {
+        "person": "Kazuyuki Hoshino",
+        "role": "Artist"
+      },
+      {
+        "person": "Naofumi Hataya",
+        "role": "Composer"
+      },
+      {
+        "person": "Tomoko Sasaki",
+        "role": "Composer"
+      },
+      {
+        "person": "Fumie Kumatani",
+        "role": "Composer"
+      }
+    ]
+  },
+  "PaRappa the Rapper": {
+    "age": "35",
+    "ageSource": "https://en.wikipedia.org/wiki/Masaya_Matsuura",
+    "team": "At least 4 named design, art, writing and music contributors",
+    "teamSource": "https://en.wikipedia.org/wiki/PaRappa_the_Rapper",
+    "model": "Small team",
+    "criterion": "Art & sound",
+    "credits": [
+      {
+        "person": "Rodney Greenblat",
+        "role": "Artist"
+      },
+      {
+        "person": "Gabin Ito",
+        "role": "Writer"
+      },
+      {
+        "person": "Yoshihisa Suzuki",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Nexus: The Kingdom of the Winds": {
+    "team": "At least 3 developers in planning and server programming",
+    "teamSource": "https://www.gametoc.co.kr/news/articleView.html?idxno=10054",
+    "model": "Small team",
+    "criterion": "Regional"
+  },
+  "Fallout": {
+    "age": "32",
+    "ageSource": "https://en.wikipedia.org/wiki/Tim_Cain",
+    "team": "30 development team members in 1996",
+    "teamSource": "https://en.wikipedia.org/wiki/Fallout_(video_game)",
+    "pick": "30 on staff in 1996 · Windows demo",
+    "model": "Studio",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Christopher Taylor",
+        "role": "Designer"
+      },
+      {
+        "person": "Chris Jones",
+        "role": "Programmer"
+      },
+      {
+        "person": "Leonard Boyarsky",
+        "role": "Artist"
+      },
+      {
+        "person": "Jason D. Anderson",
+        "role": "Artist"
+      },
+      {
+        "person": "Gary Platner",
+        "role": "Artist"
+      },
+      {
+        "person": "Mark O'Green",
+        "role": "Writer"
+      },
+      {
+        "person": "Mark Morgan",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Grand Theft Auto": {
+    "age": "32",
+    "ageSource": "https://en.wikipedia.org/wiki/David_Jones_(video_game_developer)",
+    "team": "At least 10 credited design, programming, art, writing and music contributors",
+    "teamSource": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_(video_game)",
+    "model": "Small team",
+    "criterion": "Influence",
+    "credits": [
+      {
+        "person": "Keith R. Hamilton",
+        "role": "Director and Programmer"
+      },
+      {
+        "person": "Stephen Banks",
+        "role": "Designer"
+      },
+      {
+        "person": "Paul Farley",
+        "role": "Designer"
+      },
+      {
+        "person": "Billy Thomson",
+        "role": "Designer"
+      },
+      {
+        "person": "Ian McQue",
+        "role": "Artist"
+      },
+      {
+        "person": "Brian Baglow",
+        "role": "Writer"
+      },
+      {
+        "person": "Brian Lawson",
+        "role": "Writer"
+      },
+      {
+        "person": "Colin Anderson",
+        "role": "Composer"
+      },
+      {
+        "person": "Craig Conner",
+        "role": "Composer"
+      },
+      {
+        "person": "Grant Middleton",
+        "role": "Composer"
+      }
+    ]
+  },
+  "GoldenEye 007": {
+    "team": "At least 11 credited directors, designers, programmers, artists and composers",
+    "teamSource": "https://en.wikipedia.org/wiki/GoldenEye_007_(1997_video_game)",
+    "model": "Studio",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Duncan Botwood",
+        "role": "Designer"
+      },
+      {
+        "person": "David Doak",
+        "role": "Designer and Writer"
+      },
+      {
+        "person": "Mark Edmonds",
+        "role": "Programmer"
+      },
+      {
+        "person": "Steve Ellis",
+        "role": "Programmer"
+      },
+      {
+        "person": "Karl Hilton",
+        "role": "Artist"
+      },
+      {
+        "person": "Adrian Smith",
+        "role": "Artist"
+      },
+      {
+        "person": "Brett Jones",
+        "role": "Artist"
+      },
+      {
+        "person": "Graeme Norgate",
+        "role": "Composer"
+      },
+      {
+        "person": "Grant Kirkhope",
+        "role": "Composer"
+      },
+      {
+        "person": "Robin Beanland",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Dungeon Keeper": {
+    "age": "38",
+    "ageSource": "https://en.wikipedia.org/wiki/Peter_Molyneux",
+    "team": "At least 4 credited design, programming, art and music contributors",
+    "teamSource": "https://en.wikipedia.org/wiki/Dungeon_Keeper",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Mark Healey",
+        "role": "Designer and Artist"
+      },
+      {
+        "person": "Simon Carter",
+        "role": "Programmer"
+      },
+      {
+        "person": "Russell Shaw",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Final Fantasy VII": {
+    "age": "30",
+    "ageSource": "https://en.wikipedia.org/wiki/Yoshinori_Kitase",
+    "team": "100–150 development staff for the original PlayStation version",
+    "teamSource": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+    "model": "Studio",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Ken Narita",
+        "role": "Programmer"
+      },
+      {
+        "person": "Yusuke Naora",
+        "role": "Artist"
+      },
+      {
+        "person": "Tetsuya Nomura",
+        "role": "Artist"
+      },
+      {
+        "person": "Kazushige Nojima",
+        "role": "Writer"
+      },
+      {
+        "person": "Nobuo Uematsu",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Castlevania: Symphony of the Night": {
+    "team": "At least 4 named director, assistant director, character designer and composer",
+    "teamSource": "https://en.wikipedia.org/wiki/Castlevania:_Symphony_of_the_Night",
+    "model": "Small team",
+    "criterion": "Art & sound",
+    "credits": [
+      {
+        "person": "Koji Igarashi",
+        "role": "Programmer and Writer"
+      },
+      {
+        "person": "Kousuke Iwakura",
+        "role": "Programmer"
+      },
+      {
+        "person": "Ayami Kojima",
+        "role": "Artist"
+      },
+      {
+        "person": "Nobuya Nakazato",
+        "role": "Artist"
+      },
+      {
+        "person": "Toshiharu Furukawa",
+        "role": "Writer"
+      },
+      {
+        "person": "Michiru Yamane",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Dark Reign: The Future of War": {
+    "team": "At least 12 named game and engine programmers",
+    "teamSource": "https://playitagainproject.com/dark-reign/",
+    "model": "Studio",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Trey Watkins",
+        "role": "Designer"
+      },
+      {
+        "person": "Carl Chimes",
+        "role": "Programmer"
+      },
+      {
+        "person": "Ian Lane Davis",
+        "role": "Programmer"
+      },
+      {
+        "person": "Andrew Cooper",
+        "role": "Programmer"
+      },
+      {
+        "person": "Jacob Hutson",
+        "role": "Artist"
+      },
+      {
+        "person": "Rodney Walden",
+        "role": "Artist"
+      },
+      {
+        "person": "Robert Berger",
+        "role": "Writer"
+      },
+      {
+        "person": "Jeehun Hwang",
+        "role": "Composer"
+      }
+    ]
+  },
+  "StarCraft": {
+    "age": "24",
+    "ageSource": "https://en.wikipedia.org/wiki/Chris_Metzen",
+    "team": "About 20 developers at the concept stage",
+    "teamSource": "https://news.blizzard.com/en-us/article/21509420/evolution-complete-reimagining-classic-starcraft-units-for-starcraft-ii",
+    "pick": "About 20 at concept · Shareware demo",
+    "model": "Studio",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "James Phinney",
+        "role": "Designer"
+      },
+      {
+        "person": "Bob Fitch",
+        "role": "Programmer"
+      },
+      {
+        "person": "Samwise Didier",
+        "role": "Artist"
+      },
+      {
+        "person": "Duane Stinnett",
+        "role": "Artist"
+      },
+      {
+        "person": "Derek Duke",
+        "role": "Composer"
+      },
+      {
+        "person": "Jason Hayes",
+        "role": "Composer"
+      },
+      {
+        "person": "Glenn Stafford",
+        "role": "Composer"
+      },
+      {
+        "person": "Tracy W. Bush",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Half-Life": {
+    "age": "35–36",
+    "ageSource": "https://en.wikipedia.org/wiki/Gabe_Newell",
+    "team": "6 developers in the initial cross-disciplinary design group; full team larger",
+    "teamSource": "https://www.jmeiners.com/shamans/papers/art/half_life_design.pdf#page=3",
+    "model": "Studio",
+    "criterion": "Influence",
+    "credits": [
+      {
+        "person": "Marc Laidlaw",
+        "role": "Writer"
+      },
+      {
+        "person": "Kelly Bailey",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Unreal": {
+    "team": "About 20 development team members at peak",
+    "teamSource": "https://podcasts.opennash.com/shows/lex-fridman/467-tim-sweeney-fortnite-unreal-engine-and-the-future-of-gaming-062307/",
+    "model": "Studio",
+    "criterion": "Technology",
+    "credits": [
+      {
+        "person": "Cliff Bleszinski",
+        "role": "Designer"
+      },
+      {
+        "person": "Tim Sweeney",
+        "role": "Programmer"
+      },
+      {
+        "person": "Steve Polge",
+        "role": "Programmer"
+      },
+      {
+        "person": "Artur Bialas",
+        "role": "Artist"
+      },
+      {
+        "person": "Mike Leatham",
+        "role": "Artist"
+      },
+      {
+        "person": "Alexander Brandon",
+        "role": "Composer"
+      },
+      {
+        "person": "Andrew G. Sega",
+        "role": "Composer"
+      },
+      {
+        "person": "Dan Gardopée",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Baldur's Gate": {
+    "team": "About 15 development team members",
+    "teamSource": "https://www.theringer.com/2018/12/21/video-games/baldurs-gate-bioware-1998-video-games",
+    "model": "Studio",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "James Ohlen",
+        "role": "Designer and Writer"
+      },
+      {
+        "person": "Scott Greig",
+        "role": "Programmer"
+      },
+      {
+        "person": "John Gallagher",
+        "role": "Artist"
+      },
+      {
+        "person": "Lukas Kristjanson",
+        "role": "Writer"
+      },
+      {
+        "person": "Michael Hoenig",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Grim Fandango": {
+    "age": "31",
+    "ageSource": "https://en.wikipedia.org/wiki/Tim_Schafer",
+    "team": "Nearly 30 full-time team members at peak",
+    "teamSource": "https://grimfandango.network/features/interviews/interview-with-bret-mogilefsky",
+    "model": "Studio",
+    "criterion": "Art & sound",
+    "credits": [
+      {
+        "person": "Bret Mogilefsky",
+        "role": "Programmer"
+      },
+      {
+        "person": "Peter Tsacle",
+        "role": "Artist"
+      },
+      {
+        "person": "Peter McConnell",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Thief: The Dark Project": {
+    "team": "At least 4 contributors in project direction, programming and audio design",
+    "teamSource": "https://en.wikipedia.org/wiki/Thief:_The_Dark_Project",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Tim Stellmach",
+        "role": "Designer"
+      },
+      {
+        "person": "Tom Leonard",
+        "role": "Programmer"
+      },
+      {
+        "person": "Mark Lizotte",
+        "role": "Artist"
+      },
+      {
+        "person": "Terri Brosius",
+        "role": "Writer"
+      },
+      {
+        "person": "Laura Baldwin",
+        "role": "Writer"
+      },
+      {
+        "person": "Ken Levine",
+        "role": "Writer"
+      },
+      {
+        "person": "Eric Brosius",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Commandos: Behind Enemy Lines": {
+    "team": "Around 18 people on the team that completed the game",
+    "teamSource": "https://en.wikipedia.org/wiki/Commandos:_Behind_Enemy_Lines",
+    "model": "Studio",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Ignacio Pérez Dolset",
+        "role": "Designer",
+        "source": "https://en.wikipedia.org/wiki/Commandos:_Behind_Enemy_Lines"
+      },
+      {
+        "person": "Jorge Blanco",
+        "role": "Artist",
+        "source": "https://en.wikipedia.org/wiki/Commandos:_Behind_Enemy_Lines"
+      }
+    ]
+  },
+  "Anno 1602": {
+    "team": "4 core developers at Max Design",
+    "teamSource": "https://en.wikipedia.org/wiki/Anno_1602",
+    "model": "Small team",
+    "criterion": "Design"
+  },
+  "Vangers": {
+    "team": "At least 9 credited writing, programming, art and music contributors",
+    "teamSource": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%BD%D0%B3%D0%B5%D1%80%D1%8B",
+    "model": "Small team",
+    "criterion": "Regional"
+  },
+  "The Legend of Zelda: Ocarina of Time": {
+    "age": "30",
+    "ageSource": "https://en.wikipedia.org/wiki/Yoshiaki_Koizumi",
+    "team": "More than 200 development staff",
+    "teamSource": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time",
+    "model": "Studio",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Toru Osawa",
+        "role": "Director and Writer"
+      },
+      {
+        "person": "Yoichi Yamada",
+        "role": "Director"
+      },
+      {
+        "person": "Eiji Aonuma",
+        "role": "Director"
+      },
+      {
+        "person": "Toshio Iwawaki",
+        "role": "Director"
+      },
+      {
+        "person": "Kenzo Hayakawa",
+        "role": "Programmer"
+      },
+      {
+        "person": "Yusuke Nakano",
+        "role": "Artist"
+      },
+      {
+        "person": "Kensuke Tanabe",
+        "role": "Writer"
+      },
+      {
+        "person": "Koji Kondo",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Metal Gear Solid": {
+    "age": "35",
+    "ageSource": "https://en.wikipedia.org/wiki/Hideo_Kojima",
+    "team": "20 development staff",
+    "teamSource": "https://en.wikipedia.org/wiki/Metal_Gear_Solid_(1998_video_game)",
+    "model": "Studio",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Kazunobu Uehara",
+        "role": "Programmer"
+      },
+      {
+        "person": "Yoji Shinkawa",
+        "role": "Artist"
+      },
+      {
+        "person": "Tomokazu Fukushima",
+        "role": "Writer"
+      },
+      {
+        "person": "Kazuki Muraoka",
+        "role": "Composer"
+      },
+      {
+        "person": "Hiroyuki Togo",
+        "role": "Composer"
+      },
+      {
+        "person": "Takanari Ishiyama",
+        "role": "Composer"
+      },
+      {
+        "person": "Lee Jeon Myung",
+        "role": "Composer"
+      },
+      {
+        "person": "Gigi Meroni",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Radiant Silvergun": {
+    "age": "31",
+    "ageSource": "https://en.wikipedia.org/wiki/Hiroshi_Iuchi",
+    "team": "10 developers, plus an external animation studio",
+    "teamSource": "https://en.wikipedia.org/wiki/Radiant_Silvergun",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Hitoshi Sakimoto",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Xenogears": {
+    "age": "31",
+    "ageSource": "https://en.wikipedia.org/wiki/Tetsuya_Takahashi",
+    "team": "At least 10 named scenario, programming, design, art and music contributors",
+    "teamSource": "https://raido.moe/staff/ps1/ps1_xenogears.html",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Kiyoshi Yoshii",
+        "role": "Programmer"
+      },
+      {
+        "person": "Kunihiko Tanaka",
+        "role": "Artist"
+      },
+      {
+        "person": "Yasuyuki Honne",
+        "role": "Artist"
+      },
+      {
+        "person": "Kaori Tanaka",
+        "role": "Writer"
+      },
+      {
+        "person": "Masato Kato",
+        "role": "Writer"
+      },
+      {
+        "person": "Yasunori Mitsuda",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Powerslide": {
+    "team": "21 credited programming and graphics-programming contributors",
+    "teamSource": "https://playitagainproject.com/powerslide/",
+    "model": "Studio",
+    "criterion": "Technology"
+  },
+  "Iron Storm": {
+    "team": "13 core programmers and artists; additional music contributor",
+    "teamSource": "https://m.sohu.com/a/925448369_485902/",
+    "model": "Studio",
+    "criterion": "Regional"
+  },
+  "Age of Empires II: The Age of Kings": {
+    "team": "40 development team members",
+    "teamSource": "https://media.gdcvault.com/GD_Mag_Archives/GDM_January_2000.pdf#page=36",
+    "model": "Studio",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Angelo Laudon",
+        "role": "Programmer"
+      },
+      {
+        "person": "Brad Crow",
+        "role": "Artist"
+      },
+      {
+        "person": "Scott Winsett",
+        "role": "Artist"
+      },
+      {
+        "person": "Stephen Rippy",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Homeworld": {
+    "team": "At least 7 developers and writers",
+    "teamSource": "https://en.wikipedia.org/wiki/Homeworld",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Erin Daly",
+        "role": "Designer"
+      },
+      {
+        "person": "Luke Moloney",
+        "role": "Programmer"
+      },
+      {
+        "person": "Rob Cunningham",
+        "role": "Artist"
+      },
+      {
+        "person": "Aaron Kambeitz",
+        "role": "Artist"
+      },
+      {
+        "person": "Martin Cirulis",
+        "role": "Writer"
+      },
+      {
+        "person": "Arinn Dembo",
+        "role": "Writer"
+      },
+      {
+        "person": "David J. Williams",
+        "role": "Writer"
+      },
+      {
+        "person": "Paul Ruskay",
+        "role": "Composer"
+      }
+    ]
+  },
+  "System Shock 2": {
+    "age": "32",
+    "ageSource": "https://en.wikipedia.org/wiki/Ken_Levine_(game_developer)",
+    "team": "3 initial prototype developers plus contract artists; full team larger",
+    "teamSource": "https://www.gamedeveloper.com/design/postmortem-irrational-games-i-system-shock-2-i-",
+    "model": "Studio",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Rob Fermier",
+        "role": "Programmer"
+      },
+      {
+        "person": "Gareth Hinds",
+        "role": "Artist"
+      },
+      {
+        "person": "Eric Brosius",
+        "role": "Composer"
+      },
+      {
+        "person": "Josh Randall",
+        "role": "Composer"
+      }
+    ]
+  },
+  "EverQuest": {
+    "age": "29",
+    "ageSource": "https://en.wikipedia.org/wiki/Brad_McQuaid",
+    "team": "3 credited original designers; full development team larger",
+    "teamSource": "https://en.wikipedia.org/wiki/EverQuest",
+    "model": "Studio",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Steve Clover",
+        "role": "Designer and Programmer"
+      },
+      {
+        "person": "William Trost",
+        "role": "Designer"
+      },
+      {
+        "person": "Rosie Rappaport",
+        "role": "Artist"
+      },
+      {
+        "person": "Jay Barbeau",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Tony Hawk's Pro Skater": {
+    "team": "About 11–12 original development team members",
+    "teamSource": "https://gamedev.net/tutorials/business/business-and-law/interview-with-chris-rausch-r2771",
+    "model": "Studio",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Aaron Cammarata",
+        "role": "Designer"
+      },
+      {
+        "person": "Chris Rausch",
+        "role": "Designer"
+      },
+      {
+        "person": "Mick West",
+        "role": "Programmer"
+      },
+      {
+        "person": "Silvio Porretta",
+        "role": "Artist"
+      },
+      {
+        "person": "Brian Bright",
+        "role": "Composer"
+      }
+    ]
+  },
+  "RollerCoaster Tycoon": {
+    "age": "About 32",
+    "ageSource": "https://www.looopings.nl/weblog/25182/25-jaar-RollerCoaster-Tycoon-bedenker-Chris-Sawyer-beantwoordt-vragen-van-fans.html",
+    "team": "3 named contributors: Sawyer, artist Simon Foster and composer Allister Brimble. FISH provided additional programming.",
+    "teamSource": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/285310/manuals/rollercoaster_tycoon.pdf#page=44",
+    "pick": "3 named contributors plus FISH · Windows demo",
+    "model": "Small team",
+    "criterion": "Authorship",
+    "credits": [
+      {
+        "person": "Simon Foster",
+        "role": "Artist",
+        "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/285310/manuals/rollercoaster_tycoon.pdf#page=44"
+      },
+      {
+        "person": "Allister Brimble",
+        "role": "Composer",
+        "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/285310/manuals/rollercoaster_tycoon.pdf#page=44"
+      }
+    ]
+  },
+  "The Longest Journey": {
+    "age": "29",
+    "ageSource": "https://en.wikipedia.org/wiki/Ragnar_T%C3%B8rnquist",
+    "team": "At least 5 credited design, programming, writing and music contributors",
+    "teamSource": "https://en.wikipedia.org/wiki/The_Longest_Journey_(video_game)",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Didrik Tollefsen",
+        "role": "Designer and Artist"
+      },
+      {
+        "person": "Morten Lode",
+        "role": "Programmer"
+      },
+      {
+        "person": "Audun Tørnquist",
+        "role": "Programmer"
+      },
+      {
+        "person": "Bjørn Arve Lagim",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Hidden & Dangerous": {
+    "team": "At least 3 credited designers, programmer and composer",
+    "teamSource": "https://en.wikipedia.org/wiki/Hidden_%26_Dangerous",
+    "model": "Small team",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Michal Bačík",
+        "role": "Designer and Programmer",
+        "source": "https://en.wikipedia.org/wiki/Hidden_%26_Dangerous"
+      },
+      {
+        "person": "Radek Bouzek",
+        "role": "Designer",
+        "source": "https://en.wikipedia.org/wiki/Hidden_%26_Dangerous"
+      },
+      {
+        "person": "Jim Rose",
+        "role": "Composer",
+        "source": "https://en.wikipedia.org/wiki/Hidden_%26_Dangerous"
+      }
+    ]
+  },
+  "Gorky 17": {
+    "age": "28",
+    "ageSource": "https://en.wikipedia.org/wiki/Adrian_Chmielarz",
+    "team": "22 Metropolis contributors credited for design, programming, art and audio",
+    "teamSource": "https://www.gorky17.com/com/download/g17manual_en.pdf",
+    "model": "Studio",
+    "criterion": "Design"
+  },
+  "Outcast": {
+    "team": "At least 9 credited directors, designers and composers",
+    "teamSource": "https://en.wikipedia.org/wiki/Outcast_(video_game)",
+    "model": "Small team",
+    "criterion": "Regional",
+    "credits": [
+      {
+        "person": "Franck Sauer",
+        "role": "Director",
+        "source": "https://en.wikipedia.org/wiki/Outcast_(video_game)"
+      },
+      {
+        "person": "Yann Robert",
+        "role": "Director",
+        "source": "https://en.wikipedia.org/wiki/Outcast_(video_game)"
+      },
+      {
+        "person": "Renaud Dauchel",
+        "role": "Designer",
+        "source": "https://en.wikipedia.org/wiki/Outcast_(video_game)"
+      },
+      {
+        "person": "Douglas Freese",
+        "role": "Designer",
+        "source": "https://en.wikipedia.org/wiki/Outcast_(video_game)"
+      },
+      {
+        "person": "Catherine Marechal",
+        "role": "Designer",
+        "source": "https://en.wikipedia.org/wiki/Outcast_(video_game)"
+      },
+      {
+        "person": "Lennie Moore",
+        "role": "Composer and orchestrator",
+        "source": "https://francksauer.com/index.php/games?catid=15:published-games&id=47:outcast-pc&view=article",
+        "city": "Los Angeles",
+        "country": "United States",
+        "lat": 34.0522,
+        "lon": -118.2437,
+        "basis": "Franck Sauer identifies Moore as Los Angeles-based and says he went home to write score demos, which he sent to Appeal for review; the duduk and tabla parts were also recorded in Los Angeles."
+      },
+      {
+        "person": "Sean Hickey",
+        "role": "Composer",
+        "source": "https://en.wikipedia.org/wiki/Outcast_(video_game)"
+      },
+      {
+        "person": "William Stromberg",
+        "role": "Orchestra conductor",
+        "source": "https://francksauer.com/index.php/games?catid=15:published-games&id=47:outcast-pc&view=article",
+        "city": "Moscow",
+        "country": "Russia",
+        "lat": 55.7558,
+        "lon": 37.6173,
+        "basis": "Franck Sauer describes the summer 1997 recording week in Moscow and identifies Stromberg as the conductor. Moscow marks the sessions, not his home or composing base."
+      },
+      {
+        "person": "Philippe Zondack",
+        "role": "Early voxel engine programmer",
+        "source": "https://francksauer.com/index.php/games?catid=15:published-games&id=47:outcast-pc&view=article",
+        "city": "Liège",
+        "country": "Belgium",
+        "lat": 50.6326,
+        "lon": 5.5797,
+        "basis": "Co-founder Franck Sauer says Zondack and Yves Grolet worked on the early Outcast voxel engine in an incubator near the University of Liège campus, before the team moved to Namur. Liège is a city-level campus proxy, not a claimed office address."
+      }
+    ]
+  },
+  "Silent Hill": {
+    "age": "28–29",
+    "ageSource": "https://en.wikipedia.org/wiki/Keiichiro_Toyama",
+    "team": "At least 20 credited original-game programmers, designers and sound creators",
+    "teamSource": "https://raido.moe/staff/ps1/ps1_silent_hill.html",
+    "model": "Studio",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Akihiro Imamura",
+        "role": "Programmer"
+      },
+      {
+        "person": "Akira Yamaoka",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Shenmue": {
+    "age": "41",
+    "ageSource": "https://en.wikipedia.org/wiki/Yu_Suzuki",
+    "team": "More than 300 people worked on the game",
+    "teamSource": "https://www.digitalspy.com/videogames/gdc/a558875/shenmue-postmortem-10-revelations-from-yu-suzukis-gdc-2014-talk/",
+    "model": "Studio",
+    "criterion": "Design",
+    "credits": [
+      {
+        "person": "Keiji Okayasu",
+        "role": "Director and Programmer"
+      },
+      {
+        "person": "Toshihiro Nagoshi",
+        "role": "Director"
+      },
+      {
+        "person": "Eigo Kasahara",
+        "role": "Designer"
+      },
+      {
+        "person": "Masanori Ohe",
+        "role": "Artist"
+      },
+      {
+        "person": "Masahiro Yoshimoto",
+        "role": "Writer"
+      },
+      {
+        "person": "Takao Yotsuji",
+        "role": "Writer"
+      },
+      {
+        "person": "Takenobu Mitsuyoshi",
+        "role": "Composer"
+      },
+      {
+        "person": "Yuzo Koshiro",
+        "role": "Composer"
+      }
+    ]
+  },
+  "Argentum Online": {
+    "team": "2 original concept creators credited in the 2001 version; full original team size unknown",
+    "teamSource": "https://github.com/jonathanhecl/argentum-online-99z",
+    "model": "Unknown",
+    "criterion": "Regional"
+  },
+  "Toxic Bunny": {
+    "criterion": "Regional",
+    "model": "Unknown"
+  }
+}

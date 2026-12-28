@@ -1,0 +1,151 @@
+[
+  {
+    "review": 1, "title": "SimCity", "year": 1989, "platform": "Macintosh and Amiga", "studio": "Maxis", "person": "Will Wright", "role": "Designer and programmer", "city": "Oakland", "country": "United States", "lat": 37.8044, "lon": -122.2712,
+    "note": "Zone land, build roads and balance a municipal budget while the city grows without a prescribed winning condition.", "source": "https://en.wikipedia.org/wiki/SimCity_(1989_video_game)", "geo": "https://www.will-wright.com/willshistory5.php", "basis": "Wright's Oakland home is the site of his independently developed prototype; Maxis later completed the commercial releases.", "play": "https://www.dosgamesarchive.com/play/simcity", "edition": "DOS Games Archive: MS-DOS playable demo; city play is limited to several minutes.",
+    "alternate": {"play":"https://archive.org/embed/SimCity_v12_4amMacCrack","edition":"Internet Archive · Macintosh. Select Click to Begin."}
+  },
+  {
+    "review": 2,
+    "title": "Prince of Persia",
+    "year": 1989,
+    "platform": "Apple II",
+    "studio": "Brøderbund",
+    "person": "Jordan Mechner",
+    "role": "Designer and programmer",
+    "city": "San Rafael",
+    "country": "United States",
+    "lat": 37.97,
+    "lon": -122.53,
+    "note": "Rotoscoped running and jumping gave its timed dungeon escape unusually fluid movement.",
+    "source": "https://www.jordanmechner.com/en/games-movies/prince-of-persia",
+    "wiki": "https://en.wikipedia.org/wiki/Prince_of_Persia_(1989_video_game)",
+    "geo": "https://www.jordanmechner.com/downloads/makpop30sample.pdf",
+    "basis": "Brøderbund's San Rafael office is a documented development site, not a claim that all work occurred there; Mechner also began work elsewhere.",
+    "play": "https://www.dosgamesarchive.com/play/prince-of-persia",
+    "edition": "DOS Games Archive: MS-DOS playable demo, an alternate platform to the Apple II original.",
+    "alternate": {
+      "play": "https://archive.org/embed/msdos_Prince_of_Persia_1990",
+      "edition": "Internet Archive · DOS. Select Click to Begin."
+    }
+  },
+  {
+    "review": 3, "title": "Lode Runner", "year": 1983, "platform": "Apple II", "studio": "Independent", "person": "Doug Smith", "role": "Designer and programmer", "city": "Seattle", "country": "United States", "lat": 47.6062, "lon": -122.3321,
+    "note": "Players dig traps for guards while collecting gold, and can create their own levels in the built-in editor.", "source": "https://www.filfre.net/2020/12/lode-runner", "wiki": "https://en.wikipedia.org/wiki/Lode_Runner", "geo": "https://global.tozaigames.com/loderunner/history", "basis": "The Seattle university prototype preceded the 1983 commercial Apple II release; development also involved work at Smith's family home.",
+    "play": "https://archive.org/embed/LodeRunner4amCrack", "edition": "Internet Archive · Apple II. Select Click to Begin."
+  },
+  {
+    "review": 4, "title": "Another World", "year": 1991, "platform": "Amiga and Atari ST", "studio": "Independent", "person": "Éric Chahi", "role": "Designer and programmer", "city": "Paris area", "country": "France", "lat": 48.86, "lon": 2.35,
+    "note": "Polygon animation and largely wordless scenes tell the story of a scientist stranded on an alien world.", "source": "https://en.wikipedia.org/wiki/Another_World_(video_game)", "geo": "https://www.jeuxvideo.com/news/1086128/portrait-eric-chahi-another-world-heart-of-darkness-itineraire-d-un-grand-nom-discret-du-jeu-video.htm", "basis": "Chahi developed the game at home in the Paris suburbs. The marker represents the metro area; the municipality is unknown.", "store": "https://store.steampowered.com/app/233550/", "play": "https://www.dosgamesarchive.com/play/out-of-this-world", "edition": "DOS Games Archive: MS-DOS playable demo, released as Out of This World in North America."
+  },
+  {
+    "review": 5, "title": "Castle Wolfenstein", "year": 1981, "platform": "Apple II", "studio": "Muse Software", "person": "Silas S. Warner", "role": "Designer and programmer", "city": "Baltimore", "country": "United States", "lat": 39.2904, "lon": -76.6122,
+    "note": "Disguises and scarce ammunition make avoiding guards as important as shooting them.", "source": "https://en.wikipedia.org/wiki/Castle_Wolfenstein", "geo": "https://www.filfre.net/2012/01/silas-warner-and-muse-software", "basis": "Muse's downtown Baltimore development office is the location proxy.",
+    "play": "https://archive.org/embed/a2_Castle_Wolfenstein_1981_Muse", "edition": "Internet Archive · Apple II. Select Click to Begin."
+  },
+  {
+    "review": 6, "title": "Ultima III: Exodus", "year": 1983, "platform": "Apple II", "studio": "Origin Systems", "person": "Richard Garriott", "role": "Designer and programmer", "city": "Houston", "country": "United States", "lat": 29.7604, "lon": -95.3698,
+    "note": "A party of four explores the world and fights on a separate tactical grid.", "source": "https://en.wikipedia.org/wiki/Ultima_III:_Exodus", "geo": "https://en.wikipedia.org/wiki/Origin_Systems", "basis": "Origin began in the Garriott family's Houston garage; this is a studio proxy for the early project.", "store": "https://www.gog.com/en/game/ultima_3",
+    "play": "https://archive.org/embed/Ultima_III_Exodus_1983_Origin", "edition": "Internet Archive · Apple II. Select Click to Begin."
+  },
+  {
+    "review": 7, "title": "Pinball Construction Set", "year": 1982, "platform": "Apple II", "studio": "BudgeCo", "person": "Bill Budge", "role": "Designer and programmer", "city": "San Francisco Bay Area", "country": "United States", "lat": 37.8, "lon": -122.3,
+    "note": "A graphical construction kit lets players arrange pinball parts and immediately test their own tables.", "source": "https://www.gamedeveloper.com/design/the-history-of-the-pinball-construction-set-launching-millions-of-creative-possibilities", "wiki": "https://en.wikipedia.org/wiki/Pinball_Construction_Set", "geo": "https://dadgum.com/halcyon/BOOK/BUDGE.HTM", "basis": "Budge's early game work was based in the Bay Area; the marker represents the region, not a confirmed development city. BudgeCo self-published the game in 1982 before Electronic Arts' later edition.",
+    "play": "https://archive.org/embed/PinballConstructionSet4amCrack", "edition": "Internet Archive · Apple II. Select Click to Begin."
+  },
+  {
+    "review": 8, "title": "Choplifter!", "year": 1982, "platform": "Apple II", "studio": "Independent", "person": "Dan Gorlin", "role": "Designer and programmer", "city": "Los Angeles", "country": "United States", "lat": 34.0522, "lon": -118.2437,
+    "note": "A helicopter pilot rescues hostages and must land carefully while under attack.", "source": "https://code198x.com/vault/games/choplifter", "wiki": "https://en.wikipedia.org/wiki/Choplifter", "geo": "https://www.gamedeveloper.com/business/-i-choplifter-i-from-1982-to-2012", "basis": "Gorlin recalls writing the game at his Los Angeles home while waiting for it to sell.",
+    "play": "https://archive.org/embed/Choplifter4amCrack", "edition": "Internet Archive · Apple II. Select Click to Begin."
+  },
+  {
+    "review": 9, "title": "Karateka", "year": 1984, "platform": "Apple II", "studio": "Independent", "person": "Jordan Mechner", "role": "Designer and programmer", "city": "New Haven", "country": "United States", "lat": 41.3083, "lon": -72.9279,
+    "note": "Its side-view martial arts combat combines cinematic framing with animation based on filmed movement.", "source": "https://www.jordanmechner.com/en/games-movies/karateka", "wiki": "https://en.wikipedia.org/wiki/Karateka_(video_game)", "geo": "https://www.jordanmechner.com/en/games-movies/karateka", "basis": "Mechner identifies his Yale dormitory as the development site.", "store": "https://store.steampowered.com/app/1163060/",
+    "play": "https://archive.org/embed/a2_Karateka_1984_Broderbund_a3", "edition": "Internet Archive · Apple II. Select Click to Begin."
+  },
+  {
+    "review": 10, "title": "Frontier: Elite II", "year": 1993, "platform": "Amiga, Atari ST and MS-DOS", "studio": "Independent", "person": "David Braben", "role": "Designer and programmer", "city": null, "country": "United Kingdom", "lat": null, "lon": null,
+    "note": "Players trade and take contracts across a galaxy with continuous flight from space to planetary surfaces.", "source": "https://www.frontier.co.uk/our-games/our-gameography/frontier-elite-ii", "wiki": "https://en.wikipedia.org/wiki/Frontier:_Elite_II", "basis": "Braben wrote the game largely independently before founding Frontier Developments; the development municipality was not established.",
+    "play": "https://archive.org/embed/Frontier_Elite_II_v1.01r2G_1993_Gametek_DE", "edition": "Internet Archive · Amiga · German edition. Select Click to Begin."
+  },
+  {
+    "review": 11,
+    "title": "Impossible Mission",
+    "year": 1984,
+    "platform": "Commodore 64",
+    "studio": "Epyx",
+    "person": "Dennis Caswell",
+    "role": "Designer and programmer",
+    "city": "Sunnyvale",
+    "country": "United States",
+    "lat": 37.37,
+    "lon": -122.04,
+    "note": "A somersaulting secret agent searches rooms for puzzle fragments while avoiding robots and a countdown.",
+    "source": "https://code198x.com/vault/games/impossible-mission",
+    "wiki": "https://en.wikipedia.org/wiki/Impossible_Mission",
+    "geo": "https://www.c64-wiki.com/wiki/Epyx",
+    "basis": "Sunnyvale is the Epyx studio proxy; the exact worksite for Caswell was not independently established.",
+    "play": "https://archive.org/embed/uta_Impossible_Mission_1984_CBS_Software_2689",
+    "edition": "Internet Archive · Commodore 64 cassette. Select Click to Begin. Allow time for the tape to load."
+  },
+  {
+    "review": 12, "title": "Turrican", "year": 1990, "platform": "Commodore 64", "studio": "Rainbow Arts", "person": "Manfred Trenz", "role": "Designer and programmer", "city": "Düsseldorf", "country": "Germany", "lat": 51.2277, "lon": 6.7735,
+    "note": "Its armored hero explores large scrolling stages, using a sweeping beam and a transforming wheel.", "source": "https://en.wikipedia.org/wiki/Turrican", "geo": "https://code198x.com/vault/companies/rainbow-arts", "basis": "Rainbow Arts moved to Düsseldorf in 1988; its office is the studio proxy, not a verified exact worksite.", "play": "https://archive.org/embed/uta_Turrican_1990_Rainbow_Arts_4499", "edition": "Internet Archive: emulated Commodore 64 cassette edition. Click to begin and allow time for the tape to load."
+  },
+  {
+    "review": 13, "title": "Raid on Bungeling Bay", "year": 1984, "platform": "Commodore 64", "studio": "Independent", "person": "Will Wright", "role": "Designer and programmer", "city": "San Francisco Bay Area", "country": "United States", "lat": 37.8, "lon": -122.3,
+    "note": "Helicopter raids disrupt an island economy whose factories and supply routes continue to operate during flight.", "source": "https://www.gamedeveloper.com/game-platforms/gdc-2011-wright-talks-i-raid-on-bungeling-bay-i-origins", "wiki": "https://en.wikipedia.org/wiki/Raid_on_Bungeling_Bay", "geo": "https://www.gamedeveloper.com/business/the-replay-interviews-will-wright", "basis": "Wright places the work around his California move and recalls driving to nearby publishers around San Francisco. The Bay Area marker is approximate; the development city is unconfirmed.",
+    "play": "https://archive.org/embed/d64_Raid_On_Bungeling_Bay_1984_Broderbund", "edition": "Internet Archive · Commodore 64. Select Click to Begin."
+  },
+  {
+    "review": 14, "title": "Paradroid", "year": 1985, "platform": "Commodore 64", "studio": "Graftgold", "person": "Andrew Braybrook", "role": "Designer and programmer", "city": "Essex", "country": "United Kingdom", "lat": 51.78, "lon": 0.55,
+    "note": "A weak robot clears spacecraft by transferring into stronger enemy robots through a circuit-board contest.", "source": "https://code198x.com/vault/games/paradroid", "wiki": "https://en.wikipedia.org/wiki/Paradroid", "geo": "https://superchartisland.com/uridium/", "basis": "The early team worked from Steve Turner's home before moving into its Witham office in 1986. The Essex marker is a regional approximation, not the later office.", "play": "https://archive.org/embed/uta_Paradroid_1985_Hewson_Consultants_205", "edition": "Internet Archive: emulated Commodore 64 cassette edition. Click to begin and allow time for the tape to load."
+  },
+  {
+    "review": 15, "title": "Balance of Power", "year": 1985, "platform": "Macintosh", "studio": "Independent", "person": "Chris Crawford", "role": "Designer and programmer", "city": "San Jose area", "country": "United States", "lat": 37.35, "lon": -121.78,
+    "note": "Players manage Cold War crises for prestige while trying to avoid a nuclear exchange that ends the game.", "source": "https://en.wikipedia.org/wiki/Balance_of_Power_(video_game)", "geo": "https://www.latimes.com/archives/la-xpm-1987-03-11-vw-9922-story.html", "basis": "A 1987 profile places Crawford in the foothills east of San Jose. The marker is a regional approximation based on that account; the 1985 worksite is unconfirmed.",
+    "play": "https://archive.org/embed/BalanceOfPowerSanIncCrack", "edition": "Internet Archive · Macintosh. Select Click to Begin."
+  },
+  {
+    "review": 16, "title": "Wizball", "year": 1987, "platform": "Commodore 64", "studio": "Sensible Software", "person": "Chris Yates", "role": "Programmer", "city": "Chelmsford", "country": "United Kingdom", "lat": 51.7356, "lon": 0.4685,
+    "note": "A bouncing wizard and companion collect paint to restore color to a monochrome landscape.", "source": "https://code198x.com/vault/games/wizball", "wiki": "https://en.wikipedia.org/wiki/Wizball", "geo": "https://en.wikipedia.org/wiki/Sensible_Software", "basis": "Sensible Software was founded in Chelmsford; its early base is a studio proxy. The game was made at Yates's house, whose exact municipality is not separately confirmed.", "play": "https://archive.org/embed/uta_Wizball_1987_Ocean_Software_Ltd_2128", "edition": "Internet Archive: emulated Commodore 64 cassette edition. Click to begin and allow time for the tape to load."
+  },
+  {
+    "review": 17, "title": "International Karate+", "year": 1987, "platform": "Commodore 64", "studio": "Independent", "person": "Archer Maclean", "role": "Designer and programmer", "city": "Nottinghamshire", "country": "United Kingdom", "lat": 53.13, "lon": -1.03,
+    "note": "Three fighters compete simultaneously, forcing players to watch opponents on both sides.", "source": "https://code198x.com/vault/games/international-karate-plus", "wiki": "https://en.wikipedia.org/wiki/International_Karate_%2B", "geo": "https://www.stcarchiv.de/st-magazin/1989/03/archer-maclean", "basis": "A 1989 profile covering IK+ places Maclean in Nottinghamshire. The marker represents the county, not a verified development city.",
+    "play": "https://archive.org/embed/uta_IK_1987_Activision_3496", "edition": "Internet Archive · Commodore 64 cassette · IK+. Select Click to Begin. Allow time for the tape to load."
+  },
+  {
+    "review": 18, "title": "Stunt Car Racer", "year": 1989, "platform": "Amiga and Atari ST", "studio": "Independent", "person": "Geoff J. Crammond", "role": "Designer and programmer", "city": null, "country": "United Kingdom", "lat": null, "lon": null,
+    "note": "Races run on elevated tracks with jumps, suspension physics and chassis damage from hard landings.", "source": "https://en.wikipedia.org/wiki/Stunt_Car_Racer", "basis": "The sources consulted identify Crammond as developer but do not establish his development city.",
+    "play": "https://archive.org/embed/Stunt_Car_Racer_1989_MicroStyle_cr_QTX", "edition": "Internet Archive · Amiga. Select Click to Begin."
+  },
+  {
+    "review": 19, "title": "The Fool’s Errand", "year": 1987, "platform": "Macintosh", "studio": "Independent", "person": "Cliff Johnson", "role": "Designer and programmer", "city": null, "country": "United States", "lat": null, "lon": null,
+    "note": "Word and visual puzzles are woven into a tarot-themed story, with answers helping assemble a larger map.", "source": "https://www.filfre.net/2015/11/cliff-johnsons-fools-errand", "wiki": "https://en.wikipedia.org/wiki/The_Fool%27s_Errand", "basis": "Johnson independently made the game for publisher Miles Computing; the city of his development work is not established by the sources consulted.",
+    "play": "https://archive.org/embed/msdos_Fools_Errand_The_1987", "edition": "Internet Archive · DOS. Select Click to Begin."
+  },
+  {
+    "review": 20, "title": "Crystal Quest", "year": 1987, "platform": "Macintosh", "studio": "Independent", "person": "Patrick Buckland", "role": "Designer and programmer", "city": "Ventnor", "country": "United Kingdom", "lat": 50.595, "lon": -1.206,
+    "note": "Players steer a ship with the mouse to collect crystals and escape while enemies fill the screen.", "source": "https://en.wikipedia.org/wiki/Crystal_Quest", "geo": "https://vintageapple.org/macworld/pdf/MacWorld_8803_March_1988.pdf#page=119", "basis": "A March 1988 Macworld report on the game's commercial release identifies Ventnor as Buckland's home; the marker uses his town rather than a verified work address.",
+    "play": "https://archive.org/embed/Crystal_Quest_v2.20_1989_Casady_Greene", "edition": "Internet Archive · Amiga. Select Click to Begin."
+  },
+  {
+    "review": 21, "title": "Below the Root", "year": 1984, "platform": "IBM PC, Apple II and Commodore 64", "studio": "Dale Disharoon, Inc.", "person": "Dale DeSharone", "role": "Designer and programmer", "city": "Northern California", "country": "United States", "lat": 39.1, "lon": -122.3,
+    "note": "The adventure continues Zilpha Keatley Snyder's Green Sky books, letting players glide between treetop communities and question their inhabitants.", "source": "https://www.timeextension.com/features/the-making-of-below-the-root-the-1984-metroidvania-masterpiece-that-predates-metroid-and-castlevania", "wiki": "https://en.wikipedia.org/wiki/Below_the_Root_(video_game)", "basis": "DeSharone says he lived and worked in Northern California during the project. This is a representative regional marker, not a confirmed development city. Other programmers contributed to the multi-platform project.",
+    "play": "https://archive.org/embed/BelowTheRoot4amCrack", "edition": "Internet Archive · Apple II. Select Click to Begin."
+  },
+  {
+    "review": 22, "title": "Space Taxi", "year": 1984, "platform": "Commodore 64", "studio": "Independent", "person": "John F. Kutcher Jr.", "role": "Programmer", "city": null, "country": "United States", "lat": null, "lon": null,
+    "note": "A gravity-bound taxi picks up passengers and lands on numbered platforms, with fares decreasing over time.", "source": "https://retro365.blog/2022/08/10/bits-from-my-personal-collection-space-taxi", "wiki": "https://en.wikipedia.org/wiki/Space_Taxi", "basis": "Kutcher found publisher Muse in the Baltimore phone book, but that does not establish his own development city.",
+    "play": "https://archive.org/embed/d64_Space_Taxi_1984_Muse_Software", "edition": "Internet Archive · Commodore 64. Select Click to Begin."
+  },
+  {
+    "review": 23, "title": "Wings of Fury", "year": 1987, "platform": "Apple II", "studio": "Independent", "person": "Steve Waldo", "role": "Designer and programmer", "city": null, "country": "United States", "lat": null, "lon": null,
+    "note": "A carrier-based fighter attacks ships and island defenses, then must return safely to its moving deck.", "source": "https://en.wikipedia.org/wiki/Wings_of_Fury", "basis": "The manual credits Waldo with the original concept, programming and graphics; it does not establish his development city.",
+    "play": "https://archive.org/embed/Wings_of_Fury_1987_Broderbund_cr", "edition": "Internet Archive · Apple II. Select Click to Begin."
+  },
+  {
+    "review": 24, "title": "Cavern Cobra", "year": 1987, "platform": "Apple IIGS", "studio": "Independent", "person": "Greg Hale", "role": "Programmer", "city": null, "country": "United States", "lat": null, "lon": null,
+    "note": "The player flies a mouse-controlled helicopter through enclosed caverns, using guns and bombs against defenses.", "source": "https://whatisthe2gs.com/cavern-cobra/", "basis": "The manual lists publisher PBI Software in Foster City, but does not establish where independent developer Hale worked."
+  }
+]

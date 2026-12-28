@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5ead0">
+  <title>The Atlas of Classic Video Games · 1970–1999</title>
+  <meta name="description" content="Explore where classic video games were made, find their creators and play selected editions in your browser.">
+  <link rel="icon" href="joystick.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="atlas.js"></script>
+</head>
+<body>
+  <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="lens" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+    <symbol id="sliders" viewBox="0 0 24 24"><path d="M3 6h4m4 0h10M3 12h10m4 0h4M3 18h4m4 0h10M7 4h4v4H7zM13 10h4v4h-4zM7 16h4v4H7z"/></symbol>
+    <symbol id="grid-icon" viewBox="0 0 24 24"><path d="M3 3h18v18H3zM3 9h18M3 15h18M9 3v18M15 3v18"/></symbol>
+    <symbol id="die" viewBox="0 0 24 24"><g transform="rotate(12 12 12)"><rect x="3" y="3" width="18" height="18" rx="3" fill="#fffaee"/><path stroke-width="3.3" d="M8 8h.1M16 8h.1M12 12h.1M8 16h.1M16 16h.1"/></g></symbol>
+    <symbol id="pad" viewBox="0 0 24 24"><path d="M8 5h8q4 0 5 6l1 6q0 5-6-1H8q-6 6-6 1l1-6q1-6 5-6Z"/><path d="M6 11h4m-2-2v4m7-1h.1M18 10h.1"/></symbol>
+    <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M11 11h1v5m-2 0h4m-2-9h.01"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="fit" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><g stroke-width="2"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></g></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+    <symbol id="books" viewBox="0 0 24 24"><path d="M3 4h5v16H3zM8 6h5v14H8zm6-1 4-1 4 15-4 1zM4 15h3"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M6 18 19 5M7 5h12v12"/></symbol>
+    <symbol id="flag" viewBox="0 0 22 24"><path fill="#1c1510" d="M2 1h3v1h8v2h7v11h-9v-2H5v10H2z"/><path fill="#e84423" d="M5 4h7v2h6v7h-5v-2H5z"/><path fill="#ff9972" d="M5 4h6v2H5z"/></symbol>
+    <symbol id="star" viewBox="0 0 24 24"><path fill="#1c1510" d="M10 1h4v4h2v3h7v5h-3v2h-2v3h1v5h-5v-2h-4v2H5v-5h1v-3H4v-2H1V8h7V5h2Z"/><path fill="#f6b62b" d="M11 5h2v3h1v2h7v1h-3v2h-2v4h1v4h-1v-2h-3v-1h-2v1H8v2H7v-4h1v-4H6v-2H3v-1h7V8h1Z"/></symbol>
+  </svg>
+  <main>
+    <header>
+      <h1><img src="joystick.svg" alt=""><span>The Atlas of <br>Classic Video Games</span></h1>
+      <div class="search"><svg class="icon"><use href="#lens"/></svg><input id="query" type="search" autocomplete="off" placeholder="Game, creator, studio or city" aria-label="Search games, people, studios, platforms and places"><kbd>/</kbd></div>
+      <button id="filter-button" aria-haspopup="dialog" aria-label="Filters" title="Platforms, authorship and places"><svg class="icon"><use href="#sliders"/></svg><span>Filters</span></button>
+      <button id="playable" aria-label="Play now" title="Games you can play in a browser"><svg class="icon"><use href="#pad"/></svg>Play now</button>
+      <button id="random" class="gold" aria-label="Random game" title="Random game"><svg class="icon"><use href="#die"/></svg><span>Random</span></button>
+      <button id="about" class="plain" aria-label="About and sources"><svg class="icon"><use href="#info"/></svg></button>
+    </header>
+    <section class="frame" aria-label="Game origins">
+      <div id="view">
+        <div id="map" tabindex="0" role="group" aria-label="World map. Drag or use arrow keys to pan, plus and minus to zoom. Select a marker to explore.">
+          <canvas aria-hidden="true"></canvas>
+          <svg id="connections" aria-hidden="true"></svg>
+          <div id="labels"></div><div id="markers"></div>
+          <div id="selection" hidden><div id="selection-box" hidden></div></div>
+        </div>
+        <div class="map-nav">
+          <button id="browse"><svg class="icon"><use href="#books"/></svg><span id="count">Loading atlas…</span><svg class="icon"><use href="#arrow"/></svg></button>
+          <button id="reset" hidden>Clear filters <svg class="icon"><use href="#cross"/></svg></button>
+        </div>
+        <div class="zoom">
+          <button id="zoom-in" title="Zoom in (+)" aria-label="Zoom in"><svg class="icon"><use href="#plus"/></svg></button>
+          <button id="zoom-out" title="Zoom out (-)" aria-label="Zoom out"><svg class="icon"><use href="#minus"/></svg></button>
+          <button id="select-area" title="Select games in an area" aria-label="Select games in an area" aria-pressed="false" aria-describedby="select-help"><svg class="icon"><use href="#fit"/></svg></button>
+          <button id="home" title="World view" aria-label="World view"><svg class="icon"><use href="#globe"/></svg></button>
+        </div>
+        <div id="select-help" role="status" hidden></div>
+        <div id="hint" role="group" aria-label="Game previews" hidden></div>
+        <div id="message" role="status" hidden></div>
+        <div class="legend"><span class="coin">5</span> Games in area <span class="pin"></span> Single game</div>
+      </div>
+      <aside id="panel" aria-label="Game index and details">
+        <div class="panel-head">
+          <button class="plain" id="back" aria-label="Back" hidden><svg class="icon reverse"><use href="#arrow"/></svg></button>
+          <strong id="context">Games in view</strong>
+          <div id="play-filter" role="group" aria-label="Playable games" hidden>
+            <button class="plain" data-action="play">All playable</button>
+            <button class="plain" data-action="pick">One per year</button>
+          </div>
+          <button class="plain" id="coverage-button" aria-label="Coverage" title="Coverage by country, platform and decade" aria-haspopup="dialog"><svg class="icon"><use href="#grid-icon"/></svg><span>Coverage</span></button>
+        </div>
+        <div id="content" tabindex="-1"></div>
+      </aside>
+    </section>
+    <section class="time" aria-label="Release timeline">
+      <div class="transport">
+        <button id="run" aria-label="Play timeline" title="Play timeline"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h4v2h4v2h3v2h3v2h2v2h-2v2h-3v2h-3v2h-4v2H6z"/></svg></button>
+        <div class="date"><label for="year">Through</label><output id="date" for="year">1999</output></div>
+      </div>
+      <div class="rail"><div id="flags"></div><input id="year" type="range" min="1970" max="1999" value="1999" aria-label="Show games through year"><div id="ticks"></div></div>
+      <div class="milestone">
+        <button id="previous" class="plain" aria-label="Previous milestone"><svg class="icon reverse"><use href="#arrow"/></svg></button>
+        <button class="plain" id="story"></button>
+        <button id="next" class="plain" aria-label="Next milestone"><svg class="icon"><use href="#arrow"/></svg></button>
+      </div>
+    </section>
+  </main>
+  <dialog id="filters" class="explorer" aria-labelledby="filter-title" closedby="any">
+    <div class="panel-head"><h2 id="filter-title">Filter the atlas</h2><button class="plain" id="cancel-filters" aria-label="Close filters"><svg class="icon"><use href="#cross"/></svg></button></div>
+    <form id="choices">
+      <div class="options">
+        <fieldset>
+          <legend>Original platform</legend>
+          <div class="tiles" id="machines"></div>
+          <details id="more-platforms"><summary>More platforms</summary><div class="tiles" id="more-machines"></div></details>
+        </fieldset>
+        <div class="selects">
+          <label>Authorship<select name="model"><option value="">All models</option></select></label>
+          <label>Selected for<select name="criterion"><option value="">All reasons</option></select></label>
+          <label>Country of origin<select name="country"><option value="">All countries</option></select></label>
+          <label>First release<select name="decade"><option value="">All decades</option><option value="1970">1970s</option><option value="1980">1980s</option><option value="1990">1990s</option></select></label>
+        </div>
+        <div class="checks">
+          <label><input name="play" type="checkbox"> Playable in browser</label>
+          <label><input name="routes" type="checkbox"> Show city collaborations</label>
+        </div>
+        <p class="fine">Platform counts cover the full atlas. Applying filters starts a new search across the selected years.</p>
+      </div>
+      <footer><button type="button" class="plain text" id="clear-choices">Clear all</button><button type="submit" class="gold" id="apply">Show games</button></footer>
+    </form>
+  </dialog>
+  <dialog id="coverage" class="explorer" aria-labelledby="coverage-title" closedby="any">
+    <div class="panel-head"><h2 id="coverage-title">Atlas coverage</h2><button class="plain" id="close-coverage" aria-label="Close coverage"><svg class="icon"><use href="#cross"/></svg></button></div>
+    <div class="table-info"><select id="period" aria-label="Coverage by decade"><option value="">All decades</option><option value="1970">1970s</option><option value="1980">1980s</option><option value="1990">1990s</option></select><span class="fine">Select a count to explore. Games with multiple original platforms count once in the totals. A dot means no entry in this atlas.</span></div>
+    <div class="matrix" tabindex="0" role="region" aria-label="Game counts by country and original platform"><table id="grid" aria-label="Games in the full index"></table></div>
+  </dialog>
+  <dialog id="viewer" aria-labelledby="image-title" closedby="any">
+    <div class="panel-head">
+      <div><h2 id="image-title" aria-live="polite"></h2><div id="image-links"></div></div>
+      <button class="plain" id="close-image" aria-label="Close image" autofocus><svg class="icon"><use href="#cross"/></svg></button>
+    </div>
+    <img alt="">
+    <nav id="image-nav" aria-label="Game images">
+      <button id="prev-image" aria-label="Previous game" aria-keyshortcuts="ArrowLeft" title="Previous game (←)"><svg class="icon reverse"><use href="#arrow"/></svg></button>
+      <span id="image-position"></span>
+      <button id="next-image" aria-label="Next game" aria-keyshortcuts="ArrowRight" title="Next game (→)"><svg class="icon"><use href="#arrow"/></svg></button>
+    </nav>
+  </dialog>
+  <dialog id="about-dialog" aria-labelledby="about-title">
+    <button class="plain" aria-label="Close about" id="dismiss"><svg class="icon"><use href="#cross"/></svg></button>
+    <h2 id="about-title">About the atlas</h2>
+    <p id="scope"></p>
+    <p>Only games with a documented location appear in the atlas. When we use the studio’s city instead of a confirmed workplace, the entry explains why. Dashed blue lines connect separately documented work locations on the same game. Click a name for that person’s credits in the atlas.</p>
+    <p>Choose a number to see its games. Use the square to draw a box or tap two opposite corners. The globe restores the world view. Zoom or drag the map to list games in view. Search and year filters still apply. Select a person or studio to trace their work. Flags mark milestones on the timeline.</p>
+    <p>Zoom in or open a game to see a pixel-art city. The illustrations include modern buildings and nearby sights.</p>
+    <h3>Selection and sources</h3>
+    <p>The home computer picks use James Hague’s <a href="https://dadgum.com/giantlist/" target="_blank" rel="noopener">Giant List of Classic Game Programmers</a>. Other entries cover influential designs and regional pioneers. Open a game for its sources. Year refers to the first public version unless noted. Country names use current geography.</p>
+    <p>Each game file explains its inclusion: design, technology, influence, authorship, importance to a platform or region, art and sound, or cultural reach. These are editorial judgments, not sales rankings. Coverage counts this selection, not total production.</p>
+    <p>Authorship describes how the core work was organized: an individual, a creative partnership, a small team or a larger studio production. A principal author can still have contributors. We label unclear cases separately. The year 1999 is the scope of this collection, not the end of individual authorship.</p>
+    <p>Platform filters use original releases, not later ports. Filtered flags mark release years in the selection. The slider includes all matching releases through the chosen year.</p>
+    <p>Some games lack a reliable date. In Argentina, <a href="https://www.commodoreplus.org/2014/02/unas-palabras-con-mario-villareal.html" target="_blank" rel="noopener">Mario D. Villarreal describes building <i>Truco Mayor</i></a> with Víctor Vilchez for bars on a modified Commodore 128. The interview gives no release year, so the timeline and counts exclude it.</p>
+    <p>Age at release refers to the featured creator when the original game appeared. A range means the dates are incomplete. Team size describes the roles or development stage the source covers. “At least” is a minimum, not a count of the full credits. Select either label to read its source.</p>
+    <p>Play now lists browser editions, oldest first. Choose One per year for a playable selection from each year through the date on the timeline. The 1970 entry is an interactive simulation. The listings identify demos, shareware and later adaptations. Store links and emulators that need your own game files are separate.</p>
+    <p>Zoom in to see smaller rivers. The terrain uses 11 textures for 30 Köppen–Geiger climate classes. The climate map covers 1961–1990 and stays fixed as you move the game timeline.</p>
+    <p class="credits">Coasts and borders: <a href="https://github.com/topojson/world-atlas" target="_blank" rel="noopener">Natural Earth via World Atlas</a>. Rivers: simplified <a href="https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/" target="_blank" rel="noopener">Natural Earth rivers and lake centerlines</a>. Climate: <a href="https://doi.org/10.1038/s41597-023-02549-6" target="_blank" rel="noopener">Beck et al. (2023)</a>, <a href="https://doi.org/10.6084/m9.figshare.21789074.v2" target="_blank" rel="noopener">0.1° grid</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Coastal gaps use the nearest climate class. Fonts: Sansita, Sansita Swashed, Recursive and Pixelify Sans.</p>
+  </dialog>
+</body>
+</html>
