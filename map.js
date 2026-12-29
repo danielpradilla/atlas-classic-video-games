@@ -209,7 +209,9 @@ export function createMap(geography, select, explore, onBounds, showImage) {
       let name = local ? cities.join(' · ') : countries.join(' · ');
       if (!local && countries.length>3) name = group.lon>90 ? 'East Asia' : 'Europe';
       const text = single ? game.title : `${count} games · ${name}`;
-      const sub = single ? `${game.city} · ${game.year}` : cities.length===1 ? 'View games' : `${cities.length} locations · Zoom in`;
+      const documented = list.filter(g=>g.documented).length;
+      const sub = single ? `${game.city} · ${game.year} · ${documented?'Documented city':'Approximate location'}` :
+        `${documented} documented · ${count-documented} approximate · ${cities.length===1?'View games':'Zoom in'}`;
       const marker = document.createElement('button');
       marker.className = 'marker plain';
       marker.dataset.game = game.id;
@@ -219,9 +221,9 @@ export function createMap(geography, select, explore, onBounds, showImage) {
       marker.classList.toggle('fresh',!!fresh && list.some(g=>g.year===fresh));
       const size = single ? 28 : Math.round((small ? 28 : 33)+Math.min(18,Math.sqrt(count)*3));
       marker.style.cssText = `left:${u}px;top:${v}px;--size:${size}px`;
-      marker.setAttribute('aria-label',single ? `${text}, ${sub}` : text);
+      marker.setAttribute('aria-label',`${text}, ${sub}`);
       const badge = document.createElement('span');
-      badge.className = single?'pin':'coin';
+      badge.className = single ? (documented?'pin':'pin approx') : 'coin';
       if (!single) badge.textContent = count;
       marker.append(badge);
       marker.onpointerenter = e => { if(hover.matches && e.pointerType==='mouse') showHint(); };
@@ -307,7 +309,7 @@ export function createMap(geography, select, explore, onBounds, showImage) {
     view.zoom = next;
     queue();
   }
-  function restore(camera) { Object.assign(view,camera); queue(); }
+  function restore({x,y,zoom}) { Object.assign(view,{x,y,zoom:clamp(zoom,1,maxZoom)}); queue(); }
   function home() { restore(world); }
   byId('home').onclick = () => { explore(); home(); };
   byId('zoom-in').onclick = () => zoomAt(2);

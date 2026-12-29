@@ -6,13 +6,15 @@
   ],
   "Computer Space": [
     "images/america/computer-space.webp",
-    "https://en.wikipedia.org/wiki/File:Computer_Space_Game_on-Science_museum_Crop.jpg",
-    "Arcade control panel, Gaetan Lee, CC BY 2.5 (cropped and resized)"
+    "https://commons.wikimedia.org/wiki/File:Computer_Space_Game_on-Science_museum_Crop.jpg",
+    "Photo by Gaetan Lee, CC BY 2.5 (cropped and resized)",
+    "https://creativecommons.org/licenses/by/2.5/"
   ],
   "Pong": [
     "images/america/pong.webp",
-    "https://en.wikipedia.org/wiki/File:Pong_Game_Test2.gif",
-    "Arcade gameplay, pong74ls and WikiJunkie, CC BY 3.0 (resized)"
+    "https://commons.wikimedia.org/wiki/File:Pong_Game_Test2.gif",
+    "Pong Game Test by pong74ls, edit by WikiJunkie, CC BY 3.0 (resized)",
+    "https://creativecommons.org/licenses/by/3.0/"
   ],
   "Hunt the Wumpus": [
     "images/america/hunt-the-wumpus.png",
@@ -21,8 +23,9 @@
   ],
   "Maze War": [
     "images/america/maze-war.webp",
-    "https://en.wikipedia.org/wiki/File:Maze_war.jpg",
-    "Imlac demonstration, Bruce Damer, CC BY 2.5 (resized)"
+    "https://commons.wikimedia.org/wiki/File:Maze_war.jpg",
+    "Imlac demonstration by Bruce Damer, CC BY 2.5 (resized)",
+    "https://creativecommons.org/licenses/by/2.5/"
   ],
   "Empire": [
     "images/america/empire.webp",
@@ -41,11 +44,11 @@
   ],
   "Colossal Cave Adventure": [
     "images/america/colossal-cave-adventure.webp",
-    "https://en.wikipedia.org/wiki/File:ADVENT_--_Crowther_Woods.png",
-    "1977 Crowther and Woods PDP-10 printout"
+    "https://commons.wikimedia.org/wiki/File:ADVENT_--_Crowther_Woods.png",
+    "Crowther and Woods, 1977 PDP-10 output; public domain (US) per Wikimedia Commons"
   ],
   "Zork": [
-    "images/america/zork.webp",
+    null,
     "https://en.wikipedia.org/wiki/File:Zork_I_box_art.jpg",
     "Zork I cover art"
   ],
@@ -56,13 +59,14 @@
   ],
   "Rogue": [
     "images/america/rogue.webp",
-    "https://en.wikipedia.org/wiki/File:Rogue_Screenshot.png",
-    "Unix gameplay screenshot"
+    "https://commons.wikimedia.org/wiki/File:Rogue_Screenshot.png",
+    "BSD Rogue screenshot by Thedarkb, CC BY-SA 4.0 (converted/resized)",
+    "https://creativecommons.org/licenses/by-sa/4.0/"
   ],
   "Mystery House": [
     "images/america/mystery-house.webp",
-    "https://en.wikipedia.org/wiki/File:Mystery_House_-_Apple_II_render_emulation_-_2.png",
-    "Apple II gameplay screenshot"
+    "https://commons.wikimedia.org/wiki/File:Mystery_House_-_Apple_II_render_emulation_-_2.png",
+    "Mystery House, On-Line Systems; public domain, via Wikimedia Commons"
   ],
   "Adventure": [
     "images/america/adventure.webp",
@@ -72,7 +76,7 @@
   "Missile Command": [
     "images/america/missile-command.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Snaps/Missile%20Command%20%28rev%201%29.png",
-    "Arcade gameplay (rev. 1)"
+    "Arcade gameplay (rev. 1) · via Libretro"
   ],
   "Berzerk": [
     "images/america/berzerk.webp",
@@ -120,24 +124,24 @@
     "Atari 8-bit PAL gameplay"
   ],
   "Boulder Dash": [
-    "images/america/boulder-dash.webp",
+    null,
     "https://en.wikipedia.org/wiki/File:Boulder_Dash_Original_Cover_Art.jpg",
     "Original cover art"
   ],
   "The Hitchhiker's Guide to the Galaxy": [
     "images/america/the-hitchhiker-s-guide-to-the-galaxy.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Snaps/Hitchhiker%27s%20Guide%20to%20the%20Galaxy%2C%20The.png",
-    "DOS screenshot"
+    "DOS screenshot · via Libretro"
   ],
   "King's Quest": [
     "images/america/king-s-quest.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Snaps/King%27s%20Quest%20I_%20Quest%20for%20the%20Crown.png",
-    "DOS screenshot"
+    "DOS screenshot · via Libretro"
   ],
   "Marble Madness": [
     "images/america/marble-madness.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Snaps/Marble%20Madness%20%28set%201%29.png",
-    "Arcade screenshot"
+    "Arcade screenshot · via Libretro"
   ],
   "Where in the World Is Carmen Sandiego?": [
     "images/america/where-in-the-world-is-carmen-sandiego.webp",
@@ -145,12 +149,12 @@
     "1985 gameplay screenshot"
   ],
   "A Mind Forever Voyaging": [
-    "images/america/a-mind-forever-voyaging.webp",
+    null,
     "https://en.wikipedia.org/wiki/File:A_Mind_Forever_Voyaging_Coverart.png",
     "Original cover art"
   ],
   "Maniac Mansion": [
-    "images/america/maniac-mansion.webp",
+    null,
     "https://en.wikipedia.org/wiki/File:Maniac_Mansion_artwork.jpg",
     "Original cover art"
   ],
@@ -170,14 +174,14 @@
     "DOS demo gameplay screenshot"
   ],
   "Civilization": [
-    "images/america/civilization.webp",
+    null,
     "https://en.wikipedia.org/wiki/File:Civilizationboxart.jpg",
     "Original cover art"
   ],
   "Mortal Kombat": [
     "images/america/mortal-kombat.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Snaps/Mortal%20Kombat%20%28rev%201.0%2008-08-92%29.png",
-    "Arcade gameplay (rev. 1.0, August 1992)"
+    "Arcade gameplay (rev. 1.0, August 1992) · via Libretro"
   ],
   "Wolfenstein 3D": [
     "images/america/wolfenstein-3d.webp",
@@ -205,7 +209,7 @@
     "DOS gameplay screenshot"
   ],
   "Marathon": [
-    "images/america/marathon.webp",
+    null,
     "https://en.wikipedia.org/wiki/File:Marathon_%28video_game%29.jpg",
     "Original Macintosh cover art"
   ],
@@ -222,12 +226,12 @@
   "Crash Bandicoot": [
     "images/america/crash-bandicoot.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Crash%20Bandicoot%20%28USA%29.png",
-    "PlayStation screenshot"
+    "PlayStation screenshot · via Libretro"
   ],
   "Blood Omen: Legacy of Kain": [
     "images/america/blood-omen-legacy-of-kain.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Blood%20Omen%20-%20Legacy%20of%20Kain%20%28USA%29.png",
-    "PlayStation screenshot"
+    "PlayStation screenshot · via Libretro"
   ],
   "Fallout": [
     "images/america/fallout.webp",
@@ -250,12 +254,12 @@
     "Windows gameplay screenshot"
   ],
   "Baldur's Gate": [
-    "images/america/baldur-s-gate.webp",
+    null,
     "https://en.wikipedia.org/wiki/File:Baldur%27s_Gate_box.PNG",
     "Original cover art"
   ],
   "Grim Fandango": [
-    "images/america/grim-fandango.webp",
+    null,
     "https://en.wikipedia.org/wiki/File:Grim_Fandango_artwork.jpg",
     "Original cover art"
   ],
@@ -270,7 +274,7 @@
     "Windows gameplay screenshot"
   ],
   "Homeworld": [
-    "images/america/homeworld.webp",
+    null,
     "https://en.wikipedia.org/wiki/File:Homeworld_%28video_game%29_box_art.jpg",
     "Original cover art"
   ],
@@ -287,10 +291,10 @@
   "Tony Hawk's Pro Skater": [
     "images/america/tony-hawk-s-pro-skater.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Tony%20Hawk%27s%20Pro%20Skater%20%28USA%29.png",
-    "PlayStation screenshot"
+    "PlayStation screenshot · via Libretro"
   ],
   "SimCity": [
-    "images/review/sim.webp",
+    null,
     "https://c64sets.com/set.html?id=86&title=SimCity",
     "Commodore 64 screenshot"
   ],
@@ -310,7 +314,7 @@
     "Amiga screenshot"
   ],
   "Castle Wolfenstein": [
-    "images/review/castle.webp",
+    null,
     "https://apple2games.com/wiki/Castle_Wolfenstein.html",
     "Apple II screenshot"
   ],
@@ -320,7 +324,7 @@
     "Apple II screenshot"
   ],
   "Pinball Construction Set": [
-    "images/review/pinball.webp",
+    null,
     "https://apple2games.com/wiki/Pinball_Construction_Set.html",
     "Apple II screenshot"
   ],
@@ -412,152 +416,152 @@
   "Super Mario Bros. 3": [
     "images/japan/super-mario-bros-3.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Snaps/Super%20Mario%20Bros.%203%20%28Japan%29.png",
-    "Famicom screenshot"
+    "Famicom screenshot · via Libretro"
   ],
   "Mega Man 2": [
     "images/japan/mega-man-2.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Snaps/Rockman%202%20-%20Dr.%20Wily%20no%20Nazo%20%28Japan%29.png",
-    "Famicom screenshot"
+    "Famicom screenshot · via Libretro"
   ],
   "Speed Race": [
-    "images/japan/speed-race.webp",
+    null,
     "https://lh3.googleusercontent.com/ci/ACXH6OM0Dt-Cd_kJXJFPe6MLyAkuLdoI-m5SawA4Ibpj1xrhd0Hn_DxRzOix3TPFkwgYs7jyK0cYW4Q",
     "1974 Taito arcade flyer"
   ],
   "Western Gun": [
-    "images/japan/western-gun.webp",
+    null,
     "https://thedoteaters.com/tde/wp-content/uploads/2013/03/gunfight_western-624x442.jpg",
     "1975 Taito arcade flyer"
   ],
   "Space Invaders": [
     "images/japan/space-invaders.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Snaps/Space%20Invaders.png",
-    "Arcade screenshot"
+    "Arcade screenshot · via Libretro"
   ],
   "Color TV-Game Racing 112": [
-    "images/japan/color-tv-game-racing-112.webp",
+    null,
     "https://nintendosegajapan.com/wp-content/uploads/2016/09/ctvr112_0121.jpg?w=636",
     "Console and box photo"
   ],
   "Galaxian": [
     "images/japan/galaxian.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Snaps/Galaxian%20%28Namco%20set%201%29.png",
-    "Arcade screenshot"
+    "Arcade screenshot · via Libretro"
   ],
   "Pac-Man": [
     "images/japan/pac-man.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Snaps/PuckMan%20%28Japan%20set%201%29.png",
-    "Arcade screenshot"
+    "Arcade screenshot · via Libretro"
   ],
   "Donkey Kong": [
     "images/japan/donkey-kong.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Snaps/Donkey%20Kong%20%28Japan%20set%201%29.png",
-    "Arcade screenshot"
+    "Arcade screenshot · via Libretro"
   ],
   "Xevious": [
     "images/japan/xevious.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Snaps/Xevious%20%28Namco%29.png",
-    "Arcade screenshot"
+    "Arcade screenshot · via Libretro"
   ],
   "Mario Bros.": [
     "images/japan/mario-bros.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Snaps/Mario%20Bros.%20%28Japan%29.png",
-    "Arcade screenshot"
+    "Arcade screenshot · via Libretro"
   ],
   "The Tower of Druaga": [
     "images/japan/the-tower-of-druaga.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Snaps/The%20Tower%20of%20Druaga%20%28Old%20Ver.%29.png",
-    "Arcade screenshot"
+    "Arcade screenshot · via Libretro"
   ],
   "Punch-Out!!": [
     "images/japan/punch-out.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Snaps/Punch-Out%21%21%20%28Japan%29.png",
-    "Arcade screenshot"
+    "Arcade screenshot · via Libretro"
   ],
   "Super Mario Bros.": [
     "images/japan/super-mario-bros.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Snaps/Super%20Mario%20Bros.%20%28World%29.png",
-    "NES screenshot (World release)"
+    "NES screenshot (World release) · via Libretro"
   ],
   "Gradius": [
     "images/japan/gradius.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Snaps/Gradius%20%28Japan%2C%20ROM%20version%29.png",
-    "Arcade screenshot"
+    "Arcade screenshot · via Libretro"
   ],
   "Ghosts 'n Goblins": [
     "images/japan/ghosts-n-goblins.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Snaps/Ghosts%27n%20Goblins%20%28US%29.png",
-    "Arcade screenshot (US release)"
+    "Arcade screenshot (US release) · via Libretro"
   ],
   "Hang-On": [
     "images/japan/hang-on.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Snaps/Hang-On%20%28ride-on%29.png",
-    "Arcade screenshot"
+    "Arcade screenshot · via Libretro"
   ],
   "Space Harrier": [
     "images/japan/space-harrier.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Snaps/Space%20Harrier.png",
-    "Arcade screenshot"
+    "Arcade screenshot · via Libretro"
   ],
   "The Legend of Zelda": [
     "images/japan/the-legend-of-zelda.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Family_Computer_Disk_System/master/Named_Snaps/Zelda%20no%20Densetsu%20-%20The%20Hyrule%20Fantasy%20%28Japan%29.png",
-    "Famicom Disk System screenshot"
+    "Famicom Disk System screenshot · via Libretro"
   ],
   "Metroid": [
     "images/japan/metroid.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Family_Computer_Disk_System/master/Named_Snaps/Metroid%20%28Japan%29%20%28Rev%201%29.png",
-    "Famicom Disk System screenshot"
+    "Famicom Disk System screenshot · via Libretro"
   ],
   "Castlevania": [
     "images/japan/castlevania.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Family_Computer_Disk_System/master/Named_Snaps/Akumajou%20Dracula%20%28Japan%29.png",
-    "Famicom Disk System screenshot"
+    "Famicom Disk System screenshot · via Libretro"
   ],
   "Out Run": [
     "images/japan/out-run.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Snaps/Out%20Run%20%28Japan%2C%20deluxe%20sitdown%2C%20FD1089A%20317-0019%29.png",
-    "Arcade screenshot"
+    "Arcade screenshot · via Libretro"
   ],
   "Bubble Bobble": [
     "images/japan/bubble-bobble.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Snaps/Bubble%20Bobble%20%28Japan%2C%20Ver%200.1%29.png",
-    "Arcade screenshot"
+    "Arcade screenshot · via Libretro"
   ],
   "Dragon Quest": [
     "images/japan/dragon-quest.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Snaps/Dragon%20Quest%20%28Japan%29.png",
-    "Famicom screenshot"
+    "Famicom screenshot · via Libretro"
   ],
   "Final Fantasy": [
     "images/japan/final-fantasy.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Snaps/Final%20Fantasy%20%28Japan%29.png",
-    "Famicom screenshot"
+    "Famicom screenshot · via Libretro"
   ],
   "Phantasy Star": [
     "images/japan/phantasy-star.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Master_System_-_Mark_III/master/Named_Snaps/Phantasy%20Star%20%28Japan%29.png",
-    "Sega Mark III screenshot"
+    "Sega Mark III screenshot · via Libretro"
   ],
   "Metal Gear": [
     "images/japan/metal-gear.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Microsoft_-_MSX2/master/Named_Snaps/Metal%20Gear%20%28Japan%29.png",
-    "MSX2 screenshot"
+    "MSX2 screenshot · via Libretro"
   ],
   "Contra": [
     "images/japan/contra.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Snaps/Contra%20%28Japan%29.png",
-    "Arcade screenshot"
+    "Arcade screenshot · via Libretro"
   ],
   "Mega Man": [
     "images/japan/mega-man.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Snaps/Rockman%20%28Japan%29.png",
-    "Famicom screenshot"
+    "Famicom screenshot · via Libretro"
   ],
   "Shinobi": [
     "images/japan/shinobi.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Snaps/Shinobi%20%28set%201%29.png",
-    "Arcade screenshot"
+    "Arcade screenshot · via Libretro"
   ],
   "Ys I: Ancient Ys Vanished": [
     "images/japan/ys-i-ancient-ys-vanished.webp",
@@ -567,17 +571,17 @@
   "Sonic the Hedgehog": [
     "images/japan/sonic-the-hedgehog.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Mega_Drive_-_Genesis/master/Named_Snaps/Sonic%20The%20Hedgehog%20%28Japan%2C%20Korea%29.png",
-    "Mega Drive screenshot"
+    "Mega Drive screenshot · via Libretro"
   ],
   "Street Fighter II": [
     "images/japan/street-fighter-ii.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Snaps/Street%20Fighter%20II%20-%20The%20World%20Warrior%20%28Japan%20910214%29.png",
-    "Arcade screenshot"
+    "Arcade screenshot · via Libretro"
   ],
   "Fatal Fury: King of Fighters": [
     "images/japan/fatal-fury-king-of-fighters.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Snaps/Fatal%20Fury%20-%20King%20of%20Fighters%20_%20Garou%20Densetsu%20-%20Shukumei%20no%20Tatakai%20%28NGM-033%20~%20NGH-033%29.png",
-    "Arcade screenshot"
+    "Arcade screenshot · via Libretro"
   ],
   "Virtua Fighter": [
     "images/japan/virtua-fighter.webp",
@@ -587,202 +591,202 @@
   "Super Metroid": [
     "images/japan/super-metroid.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/Super%20Metroid%20%28Japan%2C%20USA%29%20%28En%2CJa%29.png",
-    "Super Famicom screenshot"
+    "Super Famicom screenshot · via Libretro"
   ],
   "Final Fantasy VI": [
     "images/japan/final-fantasy-vi.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/Final%20Fantasy%20VI%20%28Japan%29.png",
-    "Super Famicom screenshot"
+    "Super Famicom screenshot · via Libretro"
   ],
   "Chrono Trigger": [
     "images/japan/chrono-trigger.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/Chrono%20Trigger%20%28Japan%29.png",
-    "Super Famicom screenshot"
+    "Super Famicom screenshot · via Libretro"
   ],
   "Resident Evil": [
     "images/japan/resident-evil.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Resident%20Evil%20%28USA%29.png",
-    "PlayStation screenshot (US release)"
+    "PlayStation screenshot (US release) · via Libretro"
   ],
   "Pokémon Red and Green": [
-    "images/japan/pokemon-red-and-green.webp",
+    null,
     "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Game_Boy/master/Named_Snaps/Pocket%20Monsters%20-%20Aka%20%28Japan%29%20%28SGB%20Enhanced%29.png",
     "Game Boy screenshot (Japanese Red)"
   ],
   "Super Mario 64": [
     "images/japan/super-mario-64.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Super%20Mario%2064%20%28Japan%29.png",
-    "Nintendo 64 screenshot"
+    "Nintendo 64 screenshot · via Libretro"
   ],
   "Nights into Dreams": [
     "images/japan/nights-into-dreams.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Snaps/NiGHTS%20into%20Dreams...%20%28Japan%29.png",
-    "Sega Saturn screenshot"
+    "Sega Saturn screenshot · via Libretro"
   ],
   "PaRappa the Rapper": [
     "images/japan/parappa-the-rapper.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/PaRappa%20the%20Rapper%20%28Japan%29.png",
-    "PlayStation screenshot"
+    "PlayStation screenshot · via Libretro"
   ],
   "Final Fantasy VII": [
     "images/japan/final-fantasy-vii.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Final%20Fantasy%20VII%20%28Japan%29%20%28Disc%201%29.png",
-    "PlayStation screenshot"
+    "PlayStation screenshot · via Libretro"
   ],
   "Castlevania: Symphony of the Night": [
     "images/japan/castlevania-symphony-of-the-night.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Akumajou%20Dracula%20X%20-%20Gekka%20no%20Yasoukyoku%20%28Japan%29.png",
-    "PlayStation screenshot"
+    "PlayStation screenshot · via Libretro"
   ],
   "The Legend of Zelda: Ocarina of Time": [
     "images/japan/the-legend-of-zelda-ocarina-of-time.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/Zelda%20no%20Densetsu%20-%20Toki%20no%20Ocarina%20%28Japan%29.png",
-    "Nintendo 64 screenshot"
+    "Nintendo 64 screenshot · via Libretro"
   ],
   "Metal Gear Solid": [
     "images/japan/metal-gear-solid.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Metal%20Gear%20Solid%20%28Japan%2C%20Asia%29%20%28Disc%201%29%20%28Ichi%29%20%28Premium%20Package%29.png",
-    "PlayStation screenshot"
+    "PlayStation screenshot · via Libretro"
   ],
   "Radiant Silvergun": [
     "images/japan/radiant-silvergun.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/MAME/master/Named_Snaps/Radiant%20Silvergun%20%28JUET%20980523%20V1.000%29.png",
-    "Arcade screenshot"
+    "Arcade screenshot · via Libretro"
   ],
   "Xenogears": [
     "images/japan/xenogears.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Xenogears%20%28Japan%2C%20Asia%29%20%28Disc%201%29.png",
-    "PlayStation screenshot"
+    "PlayStation screenshot · via Libretro"
   ],
   "Silent Hill": [
     "images/japan/silent-hill.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Silent%20Hill%20%28USA%29.png",
-    "PlayStation screenshot (US release)"
+    "PlayStation screenshot (US release) · via Libretro"
   ],
   "Shenmue": [
     "images/japan/shenmue.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Dreamcast/master/Named_Snaps/Shenmue%20-%20Ichishou%20Yokosuka%20%28Japan%29%20%28Disc%201%29.png",
-    "Dreamcast screenshot"
+    "Dreamcast screenshot · via Libretro"
   ],
   "Jetpac": [
     "images/europe/jetpac.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Sinclair_-_ZX_Spectrum/master/Named_Snaps/Jet%20Pac%20%281983%29%28Ultimate%20Play%20The%20Game%29%2816K%29.png",
-    "ZX Spectrum screenshot"
+    "ZX Spectrum screenshot · via Libretro"
   ],
   "Manic Miner": [
     "images/europe/manic-miner.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Sinclair_-_ZX_Spectrum/master/Named_Snaps/Manic%20Miner%20%281983%29%28Bug-Byte%29.png",
-    "ZX Spectrum screenshot"
+    "ZX Spectrum screenshot · via Libretro"
   ],
   "Knight Lore": [
     "images/europe/knight-lore.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Sinclair_-_ZX_Spectrum/master/Named_Snaps/Knight%20Lore%20%281984%29%28Ultimate%20Play%20The%20Game%29.png",
-    "ZX Spectrum screenshot"
+    "ZX Spectrum screenshot · via Libretro"
   ],
   "La Abadía del Crimen": [
     "images/europe/la-abadia-del-crimen.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Amstrad_-_CPC/master/Named_Snaps/Abadia%20del%20Crimen%2C%20La%20%281988%29%28Opera%20Soft%29%28es%29.png",
-    "Amstrad CPC screenshot"
+    "Amstrad CPC screenshot · via Libretro"
   ],
   "Populous": [
     "images/europe/populous.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Commodore_-_Amiga/master/Named_Snaps/Populous.png",
-    "Amiga screenshot"
+    "Amiga screenshot · via Libretro"
   ],
   "Speedball 2: Brutal Deluxe": [
     "images/europe/speedball-2-brutal-deluxe.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Commodore_-_Amiga/master/Named_Snaps/Speedball%202%20-%20Brutal%20Deluxe%20%28Europe%29.png",
-    "Amiga screenshot"
+    "Amiga screenshot · via Libretro"
   ],
   "Battle Isle": [
     "images/europe/battle-isle.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Commodore_-_Amiga/master/Named_Snaps/Battle%20Isle.png",
-    "Amiga screenshot"
+    "Amiga screenshot · via Libretro"
   ],
   "Lemmings": [
     "images/europe/lemmings.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Commodore_-_Amiga/master/Named_Snaps/Lemmings%20%28Europe%29.png",
-    "Amiga screenshot"
+    "Amiga screenshot · via Libretro"
   ],
   "Alone in the Dark": [
     "images/europe/alone-in-the-dark.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Snaps/Alone%20in%20the%20Dark.png",
-    "MS-DOS screenshot"
+    "MS-DOS screenshot · via Libretro"
   ],
   "Dune": [
     "images/europe/dune.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Snaps/Dune.png",
-    "MS-DOS screenshot"
+    "MS-DOS screenshot · via Libretro"
   ],
   "Flashback": [
     "images/europe/flashback.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Commodore_-_Amiga/master/Named_Snaps/Flashback.png",
-    "Amiga screenshot"
+    "Amiga screenshot · via Libretro"
   ],
   "Pinball Dreams": [
     "images/europe/pinball-dreams.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Commodore_-_Amiga/master/Named_Snaps/Pinball%20Dreams.png",
-    "Amiga screenshot"
+    "Amiga screenshot · via Libretro"
   ],
   "Sensible Soccer": [
     "images/europe/sensible-soccer.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Commodore_-_Amiga/master/Named_Snaps/Sensible%20Soccer.png",
-    "Amiga screenshot"
+    "Amiga screenshot · via Libretro"
   ],
   "The Settlers": [
     "images/europe/the-settlers.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Commodore_-_Amiga/master/Named_Snaps/Settlers%2C%20The.png",
-    "Amiga screenshot"
+    "Amiga screenshot · via Libretro"
   ],
   "Little Big Adventure": [
     "images/europe/little-big-adventure.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Snaps/Little%20Big%20Adventure.png",
-    "MS-DOS screenshot"
+    "MS-DOS screenshot · via Libretro"
   ],
   "Donkey Kong Country": [
     "images/europe/donkey-kong-country.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/Donkey%20Kong%20Country%20%28USA%29.png",
-    "Super NES screenshot"
+    "Super NES screenshot · via Libretro"
   ],
   "Worms": [
     "images/europe/worms.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Snaps/Worms_%20Reinforcements.png",
-    "MS-DOS Worms Reinforcements edition screenshot"
+    "MS-DOS Worms Reinforcements edition screenshot · via Libretro"
   ],
   "Rayman": [
     "images/europe/rayman.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Atari_-_Jaguar/master/Named_Snaps/Rayman%20%28World%29.png",
-    "Atari Jaguar screenshot"
+    "Atari Jaguar screenshot · via Libretro"
   ],
   "Wipeout": [
     "images/europe/wipeout.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Sony_-_PlayStation/master/Named_Snaps/Wipeout%20%28Europe%29.png",
-    "PlayStation screenshot"
+    "PlayStation screenshot · via Libretro"
   ],
   "Tomb Raider": [
     "images/europe/tomb-raider.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Sega_-_Saturn/master/Named_Snaps/Tomb%20Raider%20%28Europe%29.png",
-    "Sega Saturn screenshot"
+    "Sega Saturn screenshot · via Libretro"
   ],
   "Death Rally": [
     "images/europe/death-rally.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Snaps/Death%20Rally.png",
-    "MS-DOS screenshot"
+    "MS-DOS screenshot · via Libretro"
   ],
   "Grand Theft Auto": [
     "images/europe/grand-theft-auto.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Snaps/Grand%20Theft%20Auto.png",
-    "MS-DOS screenshot"
+    "MS-DOS screenshot · via Libretro"
   ],
   "GoldenEye 007": [
     "images/europe/goldeneye-007.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_64/master/Named_Snaps/GoldenEye%20007%20%28USA%29.png",
-    "Nintendo 64 screenshot"
+    "Nintendo 64 screenshot · via Libretro"
   ],
   "Dungeon Keeper": [
     "images/europe/dungeon-keeper.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Snaps/Dungeon%20Keeper.png",
-    "MS-DOS screenshot"
+    "MS-DOS screenshot · via Libretro"
   ],
   "Commandos: Behind Enemy Lines": [
     "images/europe/commandos-behind-enemy-lines.webp",
@@ -816,18 +820,19 @@
   ],
   "Conway’s Game of Life": [
     "images/europe/conways-game-of-life.webp",
-    "https://upload.wikimedia.org/wikipedia/commons/e/e5/Gospers_glider_gun.gif",
-    "Gosper glider gun pattern"
+    "https://commons.wikimedia.org/wiki/File:Gospers_glider_gun.gif",
+    "Gosper glider gun by Lucas Vieira, CC BY-SA 3.0 (converted/resized)",
+    "https://creativecommons.org/licenses/by-sa/3.0/"
   ],
   "Elite": [
     "images/europe/elite.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Snaps/Elite.png",
-    "MS-DOS port screenshot"
+    "MS-DOS port screenshot · via Libretro"
   ],
   "Tetris": [
     "images/europe/tetris.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Snaps/Tetris%20%281987%29.png",
-    "MS-DOS 1987 version screenshot"
+    "MS-DOS 1987 version screenshot · via Libretro"
   ],
   "RollerCoaster Tycoon": [
     "images/europe/rollercoaster-tycoon.webp",
@@ -840,14 +845,14 @@
     "Windows screenshot — History Edition"
   ],
   "MUD1": [
-    "images/europe/mud1.webp",
+    null,
     "https://upload.wikimedia.org/wikipedia/en/6/64/MUD1_screenshot.gif",
     "MUD1 text gameplay screenshot — British Legends server"
   ],
   "The Hobbit": [
     "images/world/the-hobbit.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Sinclair_-_ZX_Spectrum/master/Named_Snaps/Hobbit%2C%20The%20v1.2%20%281982%29%28Melbourne%20House%29.png",
-    "ZX Spectrum screenshot"
+    "ZX Spectrum screenshot · via Libretro"
   ],
   "Aventuras na Selva": [
     "images/world/aventuras-na-selva.webp",
@@ -855,14 +860,14 @@
     "ZX81 screenshot"
   ],
   "Dinky Kong": [
-    "images/world/dinky-kong.webp",
+    null,
     "https://ourdigitalheritage.org/hostedArchives/playitagain/games/dinky-kong/index.html",
     "VIC-20 cassette cover"
   ],
   "The Way of the Exploding Fist": [
     "images/world/the-way-of-the-exploding-fist.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Commodore_-_64/master/Named_Snaps/Exploding%20Fist%20%28Europe%29%20%28Melbourne%20House%29.png",
-    "Commodore 64 screenshot"
+    "Commodore 64 screenshot · via Libretro"
   ],
   "Xuan-Yuan Sword": [
     "images/world/xuan-yuan-sword.webp",
@@ -872,32 +877,32 @@
   "Nightshade": [
     "images/world/nightshade.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Nintendo_Entertainment_System/master/Named_Snaps/Nightshade%20%28USA%29.png",
-    "NES screenshot"
+    "NES screenshot · via Libretro"
   ],
   "Shadowrun": [
     "images/world/shadowrun.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Nintendo_-_Super_Nintendo_Entertainment_System/master/Named_Snaps/Shadowrun%20%28USA%29.png",
-    "Super NES screenshot"
+    "Super NES screenshot · via Libretro"
   ],
   "İstanbul Efsaneleri: Lale Savaşçıları": [
-    "images/world/istanbul-efsaneleri-lale-savascilari.webp",
+    null,
     "https://gamearchiveproject.org/article/istanbul-efsaneleri-1994",
     "Promotional artwork"
   ],
   "Little Fighter": [
     "images/world/little-fighter.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Snaps/Little%20Fighter.png",
-    "MS-DOS screenshot"
+    "MS-DOS screenshot · via Libretro"
   ],
   "The Legend of Sword and Fairy": [
-    "images/world/the-legend-of-sword-and-fairy.webp",
+    null,
     "https://game.udn.com/game/story/122090/5584044",
     "Cover art"
   ],
   "Flight of the Amazon Queen": [
     "images/world/flight-of-the-amazon-queen.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/Commodore_-_Amiga/master/Named_Snaps/Flight%20of%20the%20Amazon%20Queen.png",
-    "Amiga screenshot"
+    "Amiga screenshot · via Libretro"
   ],
   "Nexus: The Kingdom of the Winds": [
     "images/world/nexus-the-kingdom-of-the-winds.webp",
@@ -907,10 +912,10 @@
   "Toxic Bunny": [
     "images/world/toxic-bunny.webp",
     "https://raw.githubusercontent.com/libretro-thumbnails/DOS/master/Named_Snaps/Toxic%20Bunny.png",
-    "MS-DOS screenshot"
+    "MS-DOS screenshot · via Libretro"
   ],
   "Dark Reign: The Future of War": [
-    "images/world/dark-reign-the-future-of-war.webp",
+    null,
     "https://en.wikipedia.org/wiki/Dark_Reign:_The_Future_of_War",
     "Windows cover art"
   ],
@@ -925,22 +930,22 @@
     "Windows screenshot"
   ],
   "Argentum Online": [
-    "images/world/argentum-online.webp",
+    null,
     "https://devuego.lat/fjuego/argentum-online",
     "Game cover art"
   ],
   "Akalabeth: World of Doom": [
-    "images/apple/akalabeth-world-of-doom.webp",
+    null,
     "https://apple2games.com/w/images/d/db/Alkalbeth1.jpg",
     "Apple II gameplay screenshot, Apple II Games"
   ],
   "Ultima I: The First Age of Darkness": [
-    "images/apple/ultima-i-the-first-age-of-darkness.webp",
+    null,
     "https://apple2games.com/w/images/c/ce/Ultimascreen.jpg",
     "Apple II title screenshot, Apple II Games"
   ],
   "Ultima II: The Revenge of the Enchantress": [
-    "images/apple/ultima-ii-the-revenge-of-the-enchantress.webp",
+    null,
     "https://apple2games.com/w/images/1/10/Ultima2_0.jpg",
     "Apple II title screenshot, Apple II Games"
   ],
@@ -995,7 +1000,7 @@
     "Apple II screenshot, Internet Archive"
   ],
   "Flight Simulator": [
-    "images/apple/flight-simulator.webp",
+    null,
     "https://apple2games.com/w/images/7/73/Flightsim2.jpg",
     "Apple II screenshot, Apple II Games"
   ],
@@ -1010,12 +1015,12 @@
     "Apple II title screenshot, Apple II Games"
   ],
   "Horizon V": [
-    "images/apple/horizon-v.webp",
+    null,
     "https://apple2games.com/w/images/a/ac/HorizonV.jpg",
     "Apple II gameplay screenshot, Apple II Games"
   ],
   "Sabotage": [
-    "images/apple/sabotage.webp",
+    null,
     "https://apple2games.com/w/images/d/dd/Sabotage1.jpg",
     "Apple II gameplay screenshot, Apple II Games"
   ],
@@ -1025,7 +1030,7 @@
     "Apple II screenshot, Internet Archive"
   ],
   "Wilderness Campaign": [
-    "images/apple/wilderness-campaign.webp",
+    null,
     "https://apple2games.com/w/images/8/89/Wildernesscampaign1.jpg",
     "Apple II gameplay screenshot, Apple II Games"
   ],
@@ -1035,7 +1040,7 @@
     "Apple II screenshot, Internet Archive"
   ],
   "Gorgon": [
-    "images/apple/gorgon.webp",
+    null,
     "https://apple2games.com/w/images/f/f4/Gorgonwelcome.jpg",
     "Apple II title screenshot, Apple II Games"
   ],
@@ -1045,7 +1050,7 @@
     "Apple II title screenshot, Apple II Games"
   ],
   "Dungeon Campaign": [
-    "images/apple/dungeon-campaign.webp",
+    null,
     "https://archive.org/download/Dungeon_Campaign_1979-Synergistic_Software_DOS_3.3_conversion/screenshot_04.jpg",
     "Apple II screenshot, Internet Archive"
   ],
@@ -1100,17 +1105,17 @@
     "Apple II screenshot, Internet Archive"
   ],
   "Zany Golf": [
-    "images/apple/zany-golf.webp",
+    null,
     "https://whatisthe2gs.com/files/ZanyGolf/CoverScan_Highres/zany_golf.jpg",
     "Apple IIGS cover, What is the Apple IIGS? / Alex Lee"
   ],
   "David's Midnight Magic": [
-    "images/apple/david-s-midnight-magic.webp",
+    null,
     "https://apple2games.com/w/images/9/9b/Davidsmidnightmagic1.jpg",
     "Apple II gameplay screenshot, Apple II Games"
   ],
   "The Immortal": [
-    "images/apple/the-immortal.webp",
+    null,
     "https://whatisthe2gs.com/files/ImmortalThe/CoverScan_Highres/immortal.jpg",
     "Apple IIGS cover, What is the Apple IIGS? / Alex Lee"
   ],
@@ -1130,12 +1135,12 @@
     "Apple II gameplay screenshot, Grospixels / Jean-Christian Verdez"
   ],
   "Paranoïak": [
-    "images/apple/paranoiak.webp",
+    null,
     "https://jeanlouislebreton.com/wp-content/uploads/2019/06/Paranoiak-1024x961.jpg",
     "Apple II cover, Jean-Louis Le Breton collection"
   ],
   "Épidémie": [
-    "images/apple/epidemie.webp",
+    null,
     "https://jeanlouislebreton.com/wp-content/uploads/2019/06/epidemie-1024x992.jpg",
     "Apple II cover, Jean-Louis Le Breton collection"
   ],
@@ -1150,17 +1155,17 @@
     "Apple II gameplay screenshot, Grospixels / Bernard"
   ],
   "Même les pommes de terre ont des yeux !": [
-    "images/apple/meme-les-pommes-de-terre-ont-des-yeux.webp",
+    null,
     "https://jeanlouislebreton.com/wp-content/uploads/2019/06/Meme-les-pommes-de-terre-885x1024.jpg",
     "Apple II cover, Jean-Louis Le Breton collection"
   ],
   "La Femme qui ne supportait pas les ordinateurs": [
-    "images/apple/la-femme-qui-ne-supportait-pas-les-ordinateurs.webp",
+    null,
     "https://jeanlouislebreton.com/wp-content/uploads/2019/06/la-femme-01.jpg",
     "Apple II cover, Jean-Louis Le Breton collection"
   ],
   "Baratin blues": [
-    "images/apple/baratin-blues.webp",
+    null,
     "https://jeanlouislebreton.com/wp-content/uploads/2019/06/baratin-01.jpg",
     "Apple II cover, Jean-Louis Le Breton collection"
   ],
@@ -1175,7 +1180,7 @@
     "Apple II gameplay screenshot, Grospixels / Bernard"
   ],
   "Tempête sur les Bermudes": [
-    "images/apple/tempete-sur-les-bermudes.webp",
+    null,
     "https://jeanlouislebreton.com/wp-content/uploads/2019/06/tempete-01.jpg",
     "Apple II cover, Jean-Louis Le Breton collection"
   ],
@@ -1360,7 +1365,7 @@
     "1989 MSX prototype gameplay screenshot — Bojogá"
   ],
   "Cinco Estrelas": [
-    "images/regions/cinco-estrelas.webp",
+    null,
     "https://indiebrasilis.com.br/wp-content/uploads/2025/03/cincoestrelas.png",
     "MSX game image reproduced in a period magazine — Indie Brasilis"
   ],
@@ -1375,7 +1380,7 @@
     "Windows screenshot — My Abandonware"
   ],
   "Disco Laser": [
-    "images/regions/disco-laser.webp",
+    null,
     "https://indiebrasilis.com.br/wp-content/uploads/2025/08/Disco-Laser-1024x370.jpg",
     "Ringo R-470 gameplay photograph, cropped from historical montage — Indie Brasilis"
   ],
@@ -1397,12 +1402,12 @@
   "A Taça Mágica": [
     "images/regions/a-taca-magica.webp",
     "https://culturejv.com/m/web/games/msx/screenshot/Taca%20Magica%2C%20A.webp",
-    "MSX gameplay screenshot — ScreenScraper via Culture JV (CC BY-NC-SA 4.0)"
+    "MSX gameplay screenshot, via ScreenScraper/Culture JV. Game imagery © its respective rights holders."
   ],
   "Castelo Negro": [
     "images/regions/castelo-negro.webp",
     "https://culturejv.com/m/web/games/msx/screenshot/Castelo%20Negro.webp",
-    "MSX gameplay screenshot — ScreenScraper via Culture JV (CC BY-NC-SA 4.0)"
+    "MSX gameplay screenshot, via ScreenScraper/Culture JV. Game imagery © its respective rights holders."
   ],
   "Astonishia Story": [
     "images/regions/astonishia-story.webp",
@@ -1420,7 +1425,7 @@
     "PC/DOS version 5.5 title screenshot — SAHTI, figure 1"
   ],
   "Las aventuras de Umi": [
-    "images/regions/las-aventuras-de-umi.webp",
+    null,
     "https://www.kabutocoder.com/wp-content/uploads/2024/02/Umi-1.png",
     "Windows series title artwork — creator KabutoCoder"
   ],
@@ -1746,8 +1751,8 @@
   ],
   "Rebelstar": [
     "images/micros/rebelstar.webp",
-    "https://en.wikipedia.org/wiki/File:ZX_Rebelstar_2.png",
-    "Game artwork · Wikipedia"
+    "https://commons.wikimedia.org/wiki/File:ZX_Rebelstar_2.png",
+    "Rebelstar by Julian Gollop; screenshot by Stuart Brady, public domain"
   ],
   "Laser Squad": [
     "images/micros/laser-squad.webp",
@@ -2155,7 +2160,7 @@
     "Commodore 64 screenshot · Libretro"
   ],
   "Kikstart II: The Construction Set": [
-    "images/commodore/kikstart-ii-the-construction-set.webp",
+    null,
     "https://archive.org/details/uta_Kikstart_2_1987_Mastertronic_2868",
     "Cover art · Internet Archive"
   ],
@@ -2215,7 +2220,7 @@
     "Amiga screenshot · Libretro"
   ],
   "Project-X": [
-    "images/sixteen/project-x.webp",
+    null,
     "https://raw.githubusercontent.com/libretro-thumbnails/Commodore_-_Amiga/master/Named_Snaps/Project-X%20%28Europe%29.png",
     "Amiga screenshot · Libretro"
   ],
@@ -2265,7 +2270,7 @@
     "Atari ST screenshot · Libretro"
   ],
   "Time Bandit": [
-    "images/sixteen/time-bandit.webp",
+    null,
     "https://en.wikipedia.org/wiki/File:Time_Bandit_cover_art.jpg",
     "Game artwork · Wikipedia"
   ],

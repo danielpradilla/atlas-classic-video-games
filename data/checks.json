@@ -1,0 +1,150 @@
+{
+  "Conway’s Game of Life": {
+    "verified": true,
+    "note": "Select Step to advance the pattern by one generation."
+  },
+  "The Oregon Trail": {
+    "verified": true,
+    "note": "Click to begin. Press 1, then Enter, to travel. Choose a profession to name your wagon leader."
+  },
+  "Pong": {
+    "verified": true,
+    "note": "Select Play Pong, 1 Player and a difficulty. Hold S to move the left paddle down."
+  },
+  "Hunt the Wumpus": {
+    "verified": true,
+    "note": "Choose 1 for modern mode, then N to skip instructions. Enter M and an adjacent room number to move."
+  },
+  "Speed Race": {
+    "verified": true,
+    "note": "Hold Space to accelerate. The left and right arrows steer the car."
+  },
+  "Western Gun": {
+    "verified": true,
+    "note": "Click to begin. Press 5 for a coin and 1 to start Gun Fight. Hold Up to move the left gunfighter."
+  },
+  "Colossal Cave Adventure": {
+    "verified": true,
+    "note": "Type NO and press Enter to skip instructions. Type ENTER BUILDING to leave the road and go inside."
+  },
+  "Zork": {
+    "verified": true,
+    "note": "Select Play. Type N and press Enter to walk from West of House to North of House."
+  },
+  "Space Invaders": {
+    "verified": true,
+    "note": "Close the instructions and click the arcade screen. Press C for a coin, then 1 to start. Arrows move the cannon. Space fires."
+  },
+  "Asteroids": {
+    "verified": true,
+    "note": "Press Space to start. Left and Right rotate the ship. Up applies thrust. Space fires."
+  },
+  "Pac-Man": {
+    "verified": true,
+    "note": "Use the arrows to turn at intersections and eat dots."
+  },
+  "Donkey Kong": {
+    "verified": true,
+    "note": "Select Play Now. Hold 5 briefly for a coin, then 1 to start. Hold Right to walk along the first girder."
+  },
+  "Pitfall!": {
+    "verified": true,
+    "note": "Click to begin. Wait for the emulator, click the game and hold Right to walk toward the first ladder."
+  },
+  "Manic Miner": {
+    "verified": true,
+    "note": "Click to start, then hold Enter briefly. Press P to move right in Central Cavern."
+  },
+  "Elite": {
+    "verified": true,
+    "note": "Press Space, choose N and press F10 to launch. F1 switches to the rear view. F10 restores the front view."
+  },
+  "Hang-On": {
+    "verified": true,
+    "note": "Click to begin. Insert a coin and hold 1 briefly. Hold Up to accelerate the bike."
+  },
+  "Out Run": {
+    "verified": true,
+    "note": "Select Play Now. Press 5 for a coin and 1 to start, then hold Up to accelerate."
+  },
+  "Maniac Mansion": {
+    "verified": true,
+    "note": "Select Play, then Hands-on Demo. Click the lawn to walk toward the mailbox."
+  },
+  "Dangerous Dave": {
+    "verified": true,
+    "note": "Press Enter to start. Hold Right to move through the first level."
+  },
+  "Prince of Persia": {
+    "verified": true,
+    "note": "Press Enter to start. Hold Right to run through the first level."
+  },
+  "The Secret of Monkey Island": {
+    "verified": true,
+    "note": "Select Play and Skip Intro. Click the dock to move Guybrush."
+  },
+  "Street Fighter II": {
+    "verified": true,
+    "note": "Select Play Now. After the self-test, click the screen. Press 5 for a coin and 1 to start. Choose a fighter with the arrows and an attack key. Hold Left to walk left."
+  },
+  "Wolfenstein 3D": {
+    "verified": true,
+    "note": "Press a key, then Enter to select a new game and difficulty. Ctrl fires. Right turns."
+  },
+  "DOOM": {
+    "verified": true,
+    "note": "Use Enter to start a new game and select an episode and skill level. Use the arrows to move and turn."
+  },
+  "Marathon": {
+    "verified": true,
+    "note": "Select Play. After the Mac starts, press Enter, select Begin New Game and click inside the game. Hold 8 on the numeric keypad to walk into the corridor."
+  },
+  "Flight of the Amazon Queen": {
+    "verified": true,
+    "note": "Click the game screen. Press Esc to skip the intro, then click near the curtain to walk across the room."
+  },
+  "Quake": {
+    "verified": true,
+    "note": "Click the player. Press Esc to skip joystick setup, then choose Single and New Game. Press Ctrl to fire."
+  },
+  "Grim Fandango": {
+    "verified": true,
+    "note": "Select Play. Loading can take two minutes. Click inside the game. Hold Up to walk and Left or Right to turn."
+  },
+  "RollerCoaster Tycoon": {
+    "verified": true,
+    "note": "Choose New Game and Forest Frontiers. Press Esc, then click the park entrance button to open the park information window."
+  },
+  "Grand Theft Auto": {
+    "verified": true,
+    "note": "Click the game and choose English. Press Enter through Run GTA, Play, the character and Liberty City. Hold Up to walk toward the road."
+  },
+  "Breakout": {
+    "verified": false,
+    "note": "The game screen stayed black in our browser."
+  },
+  "Centipede": {
+    "verified": false,
+    "note": "The game screen stayed black in our browser."
+  },
+  "Another World": {
+    "verified": false,
+    "note": "The demo ran, but we could not take control after the intro."
+  },
+  "System Shock": {
+    "verified": false,
+    "note": "The demo reached setup. We could not start a game."
+  },
+  "Rayman": {
+    "verified": false,
+    "note": "The demo played its intro. We could not take control."
+  },
+  "Fallout": {
+    "verified": false,
+    "note": "The screen stayed black after we chose New Game."
+  },
+  "StarCraft": {
+    "verified": false,
+    "note": "The demo reached the title screen. We could not confirm gameplay."
+  }
+}

@@ -6,7 +6,19 @@
   <meta name="theme-color" content="#f5ead0">
   <title>The Atlas of Classic Video Games · 1970–1999</title>
   <meta name="description" content="Explore where classic video games were made, find their creators and play selected editions in your browser.">
+  <link rel="canonical" href="https://www.danielpradilla.info/projects/atlas-classic-video-games/">
+  <meta name="author" content="Daniel Pradilla">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Atlas of Classic Video Games · 1970–1999">
+  <meta property="og:description" content="Find the people and places behind 416 video games. Follow a creator across the map or play a game from each year.">
+  <meta property="og:url" content="https://www.danielpradilla.info/projects/atlas-classic-video-games/">
+  <meta property="og:image" content="https://www.danielpradilla.info/projects/atlas-classic-video-games/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Atlas of Classic Video Games, 1970–1999, on a pixel-art world map">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="joystick.svg">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="style.css">
   <script type="module" src="atlas.js"></script>
 </head>
@@ -18,6 +30,8 @@
     <symbol id="die" viewBox="0 0 24 24"><g transform="rotate(12 12 12)"><rect x="3" y="3" width="18" height="18" rx="3" fill="#fffaee"/><path stroke-width="3.3" d="M8 8h.1M16 8h.1M12 12h.1M8 16h.1M16 16h.1"/></g></symbol>
     <symbol id="pad" viewBox="0 0 24 24"><path d="M8 5h8q4 0 5 6l1 6q0 5-6-1H8q-6 6-6 1l1-6q1-6 5-6Z"/><path d="M6 11h4m-2-2v4m7-1h.1M18 10h.1"/></symbol>
     <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M11 11h1v5m-2 0h4m-2-9h.01"/></symbol>
+    <symbol id="chain" viewBox="0 0 24 24"><path d="M10 7l3-3a5 5 0 0 1 7 7l-3 3m-3 3-3 3a5 5 0 0 1-7-7l3-3m1 6 8-8"/></symbol>
+    <symbol id="route" viewBox="0 0 24 24"><path d="M8 5h9a3.5 3.5 0 0 1 0 7H7a3.5 3.5 0 0 0 0 7h9"/><circle cx="5" cy="5" r="3"/><circle cx="19" cy="19" r="3"/></symbol>
     <symbol id="cross" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
     <symbol id="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
     <symbol id="fit" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
@@ -30,12 +44,19 @@
     <symbol id="star" viewBox="0 0 24 24"><path fill="#1c1510" d="M10 1h4v4h2v3h7v5h-3v2h-2v3h1v5h-5v-2h-4v2H5v-5h1v-3H4v-2H1V8h7V5h2Z"/><path fill="#f6b62b" d="M11 5h2v3h1v2h7v1h-3v2h-2v4h1v4h-1v-2h-3v-1h-2v1H8v2H7v-4h1v-4H6v-2H3v-1h7V8h1Z"/></symbol>
   </svg>
   <main>
-    <header>
+    <div class="dp-navbar">
+      <a class="dp-navbar-brand" href="/projects/">Daniel Pradilla</a>
+      <nav class="dp-navbar-links" aria-label="Site"><a href="/blog/">Blog</a><a href="https://github.com/danielpradilla/atlas-classic-video-games">GitHub</a></nav>
+      <details class="dp-navbar-menu"><summary aria-label="Site menu"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></svg></summary>
+        <nav aria-label="Site"><a href="/blog/">Blog</a><a href="https://github.com/danielpradilla/atlas-classic-video-games">GitHub</a></nav>
+      </details>
+    </div>
+    <header class="dp-project-header">
       <h1><img src="joystick.svg" alt=""><span>The Atlas of <br>Classic Video Games</span></h1>
       <div class="search"><svg class="icon"><use href="#lens"/></svg><input id="query" type="search" autocomplete="off" placeholder="Game, creator, studio or city" aria-label="Search games, people, studios, platforms and places"><kbd>/</kbd></div>
       <button id="filter-button" aria-haspopup="dialog" aria-label="Filters" title="Platforms, authorship and places"><svg class="icon"><use href="#sliders"/></svg><span>Filters</span></button>
       <button id="playable" aria-label="Play now" title="Games you can play in a browser"><svg class="icon"><use href="#pad"/></svg>Play now</button>
-      <button id="random" class="gold" aria-label="Random game" title="Random game"><svg class="icon"><use href="#die"/></svg><span>Random</span></button>
+      <button id="random" class="gold" aria-label="Play a random game in a new tab" title="Play a random game in a new tab"><svg class="icon"><use href="#die"/></svg><span>Random play</span></button>
       <button id="about" class="plain" aria-label="About and sources"><svg class="icon"><use href="#info"/></svg></button>
     </header>
     <section class="frame" aria-label="Game origins">
@@ -59,7 +80,7 @@
         <div id="select-help" role="status" hidden></div>
         <div id="hint" role="group" aria-label="Game previews" hidden></div>
         <div id="message" role="status" hidden></div>
-        <div class="legend"><span class="coin">5</span> Games in area <span class="pin"></span> Single game</div>
+        <div class="legend"><span class="coin">5</span> Games <span class="pin"></span> Documented city <span class="pin approx"></span> Approximate</div>
       </div>
       <aside id="panel" aria-label="Game index and details">
         <div class="panel-head">
@@ -69,7 +90,10 @@
             <button class="plain" data-action="play">All playable</button>
             <button class="plain" data-action="pick">One per year</button>
           </div>
+          <button class="plain" id="tours" aria-label="Tours and creators" title="Tours, creators and collaborations" aria-haspopup="dialog"><svg class="icon"><use href="#route"/></svg><span>Tours</span></button>
           <button class="plain" id="coverage-button" aria-label="Coverage" title="Coverage by country, platform and decade" aria-haspopup="dialog"><svg class="icon"><use href="#grid-icon"/></svg><span>Coverage</span></button>
+          <button class="plain" id="share" aria-label="Copy link" title="Copy a link to this view"><svg class="icon"><use href="#chain"/></svg></button>
+          <span id="copied" role="status"></span>
         </div>
         <div id="content" tabindex="-1"></div>
       </aside>
@@ -87,6 +111,18 @@
       </div>
     </section>
   </main>
+  <footer class="dp-footer"><span>© 2026 Daniel Pradilla</span><nav aria-label="Footer"><a href="/projects/">Projects</a><a href="/blog/">Blog</a><a href="https://github.com/danielpradilla/atlas-classic-video-games">GitHub</a></nav></footer>
+  <dialog id="guide" class="explorer" aria-labelledby="guide-title" closedby="any">
+    <div class="panel-head"><h2 id="guide-title">Tours &amp; creators</h2><button class="plain" id="close-guide" aria-label="Close tours"><svg class="icon"><use href="#cross"/></svg></button></div>
+    <div class="options">
+      <div id="scenes"></div>
+      <button class="action" id="routes">Show city collaborations</button>
+      <h3>Follow a creator</h3>
+      <p class="fine">Choose a name to see their credits across the atlas, in release order.</p>
+      <label class="picker">Creator <select id="people"></select></label>
+      <div id="profiles"></div>
+    </div>
+  </dialog>
   <dialog id="filters" class="explorer" aria-labelledby="filter-title" closedby="any">
     <div class="panel-head"><h2 id="filter-title">Filter the atlas</h2><button class="plain" id="cancel-filters" aria-label="Close filters"><svg class="icon"><use href="#cross"/></svg></button></div>
     <form id="choices">
@@ -132,6 +168,9 @@
     <button class="plain" aria-label="Close about" id="dismiss"><svg class="icon"><use href="#cross"/></svg></button>
     <h2 id="about-title">About the atlas</h2>
     <p id="scope"></p>
+    <p>By Daniel Pradilla. <a href="https://github.com/danielpradilla/atlas-classic-video-games" target="_blank" rel="noopener">Code and data</a> · <a href="https://github.com/danielpradilla/atlas-classic-video-games/issues/new" target="_blank" rel="noopener">Report an error or broken link</a></p>
+    <p>Red pins mark documented development cities. Blue pins mark approximate locations, such as a studio base or nearby town. Neither pin identifies a street address.</p>
+    <p>Small gameplay images illustrate individual entries. Select an image for its source. Copyright stays with the rights holders. A source link does not grant permission to reuse an image. Creator portraits have separate credits and licenses on each profile. <a href="https://github.com/danielpradilla/atlas-classic-video-games/issues/new?title=Image+credit+or+removal" target="_blank" rel="noopener">Request a credit change or image removal</a>.</p>
     <p>Only games with a documented location appear in the atlas. When we use the studio’s city instead of a confirmed workplace, the entry explains why. Dashed blue lines connect separately documented work locations on the same game. Click a name for that person’s credits in the atlas.</p>
     <p>Choose a number to see its games. Use the square to draw a box or tap two opposite corners. The globe restores the world view. Zoom or drag the map to list games in view. Search and year filters still apply. Select a person or studio to trace their work. Flags mark milestones on the timeline.</p>
     <p>Zoom in or open a game to see a pixel-art city. The illustrations include modern buildings and nearby sights.</p>
@@ -142,7 +181,7 @@
     <p>Platform filters use original releases, not later ports. Filtered flags mark release years in the selection. The slider includes all matching releases through the chosen year.</p>
     <p>Some games lack a reliable date. In Argentina, <a href="https://www.commodoreplus.org/2014/02/unas-palabras-con-mario-villareal.html" target="_blank" rel="noopener">Mario D. Villarreal describes building <i>Truco Mayor</i></a> with Víctor Vilchez for bars on a modified Commodore 128. The interview gives no release year, so the timeline and counts exclude it.</p>
     <p>Age at release refers to the featured creator when the original game appeared. A range means the dates are incomplete. Team size describes the roles or development stage the source covers. “At least” is a minimum, not a count of the full credits. Select either label to read its source.</p>
-    <p>Play now lists browser editions, oldest first. Choose One per year for a playable selection from each year through the date on the timeline. The 1970 entry is an interactive simulation. The listings identify demos, shareware and later adaptations. Store links and emulators that need your own game files are separate.</p>
+    <p>Play now lists browser editions, oldest first. One per year and Random play use editions that responded to keyboard or mouse input in a desktop browser in December 2026. Other links may not work. The 1970 entry is an interactive simulation. Some editions are demos, shareware or later adaptations. Games open on other sites. Store links and emulators that need your own files are separate.</p>
     <p>Zoom in to see smaller rivers. The terrain uses 11 textures for 30 Köppen–Geiger climate classes. The climate map covers 1961–1990 and stays fixed as you move the game timeline.</p>
     <p class="credits">Coasts and borders: <a href="https://github.com/topojson/world-atlas" target="_blank" rel="noopener">Natural Earth via World Atlas</a>. Rivers: simplified <a href="https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/" target="_blank" rel="noopener">Natural Earth rivers and lake centerlines</a>. Climate: <a href="https://doi.org/10.1038/s41597-023-02549-6" target="_blank" rel="noopener">Beck et al. (2023)</a>, <a href="https://doi.org/10.6084/m9.figshare.21789074.v2" target="_blank" rel="noopener">0.1° grid</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Coastal gaps use the nearest climate class. Fonts: Sansita, Sansita Swashed, Recursive and Pixelify Sans.</p>
   </dialog>

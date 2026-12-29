@@ -1,0 +1,130 @@
+[
+  {
+    "id": "bedroom",
+    "title": "British bedroom programmers",
+    "description": "In Britain, teenagers and students turned home computers into places to invent games. These stops move from early Spectrum platform games to a Cambridge space epic and a partnership that began while its makers were at school.",
+    "stops": [
+      {
+        "game": "Manic Miner",
+        "note": "Matthew Smith made his miner's run on a Tandy Model III for the Spectrum. The name came from Alan Maton of Bug-Byte, who wanted a game in the spirit of Donkey Kong.",
+        "source": "https://rk.nvg.ntnu.no/sinclair/industry/programmers/matsmith_su1284.htm"
+      },
+      {
+        "game": "Chuckie Egg",
+        "note": "Nigel Alderton was 16 or 17 when he wrote it. He took an early Spectrum version to the young publisher A&F, where Doug Anderson developed the BBC Micro version alongside him.",
+        "source": "https://en.wikipedia.org/wiki/Chuckie_Egg"
+      },
+      {
+        "game": "Elite",
+        "note": "David Braben and Ian Bell met at Jesus College, Cambridge, compared their unfinished games and joined forces. Acornsoft published their open-ended space trader for the BBC Micro.",
+        "source": "https://en.wikipedia.org/wiki/Elite_(video_game)"
+      },
+      {
+        "game": "Super Robin Hood",
+        "note": "Andrew and Philip Oliver had contributed a type-in game to a magazine while still at school. Super Robin Hood began their long working relationship with Codemasters.",
+        "source": "https://en.wikipedia.org/wiki/Oliver_Twins"
+      }
+    ]
+  },
+  {
+    "id": "apple",
+    "title": "American Apple II pioneers",
+    "description": "The Apple II gave American authors room to try new kinds of play, from an illustrated mystery and a pinball construction kit to martial arts animated from film.",
+    "stops": [
+      {
+        "game": "Akalabeth: World of Doom",
+        "note": "Richard Garriott's hobby project grew from fantasy programs he began at high school near Houston. Friends from his Dungeons & Dragons games helped playtest it before California Pacific published it.",
+        "source": "https://en.wikipedia.org/wiki/Akalabeth:_World_of_Doom"
+      },
+      {
+        "game": "Mystery House",
+        "note": "After playing Colossal Cave Adventure, Roberta Williams designed, wrote and illustrated a mystery with pictures. Ken Williams programmed it, and it became On-Line Systems' first game.",
+        "source": "https://en.wikipedia.org/wiki/Mystery_House"
+      },
+      {
+        "game": "Choplifter!",
+        "note": "Dan Gorlin started on an Apple II lent by his grandfather. An experiment in animating a helicopter gradually gained scenery, enemies and hostages to rescue.",
+        "source": "https://en.wikipedia.org/wiki/Choplifter"
+      },
+      {
+        "game": "Pinball Construction Set",
+        "note": "Bill Budge took apart a real Gottlieb pinball machine while developing a tool for players to build tables. He first published it through his own company, BudgeCo.",
+        "source": "https://en.wikipedia.org/wiki/Pinball_Construction_Set"
+      },
+      {
+        "game": "Lode Runner",
+        "note": "Doug Smith developed a university-lab game into an Apple II puzzle-action hit. He paid children near his family home to help design some of its levels.",
+        "source": "https://www.filfre.net/2020/12/lode-runner/"
+      },
+      {
+        "game": "Karateka",
+        "note": "Jordan Mechner worked on it between classes at Yale. He traced film of his karate instructor to give the fighters their movements.",
+        "source": "https://en.wikipedia.org/wiki/Karateka_(video_game)"
+      }
+    ]
+  },
+  {
+    "id": "spain",
+    "title": "Spanish studios",
+    "description": "Around Madrid, young Spanish teams turned home-computer experiments into a commercial scene. This route visits Dinamic, Made in Spain, Opera Soft and Topo Soft.",
+    "stops": [
+      {
+        "game": "Saimazoom",
+        "note": "Víctor Ruiz made Dinamic's first big success in a month while studying. The brothers copied and mailed tapes from their family home in Boadilla del Monte.",
+        "source": "https://cdjuegos.com/noticias/2026/12/dinamic-de-vender-cintas-por-correo-a-la-torre-de-madrid"
+      },
+      {
+        "game": "Abu Simbel Profanation",
+        "note": "Nacho Ruiz started the third Johny Jones adventure and Víctor finished it. Gremlin Graphics carried Dinamic's game to the British market.",
+        "source": "https://cdjuegos.com/noticias/2026/12/dinamic-de-vender-cintas-por-correo-a-la-torre-de-madrid"
+      },
+      {
+        "game": "Sir Fred",
+        "note": "Carlos Granados, Fernando Rada, Camilo Cela and Paco Menéndez made this castle rescue. It appeared under Made in Spain at home and through Mikro-Gen in Britain.",
+        "source": "https://es.wikipedia.org/wiki/Sir_Fred"
+      },
+      {
+        "game": "Livingstone, I Presume?",
+        "note": "José Antonio Morales's jungle adventure introduced Opera Soft. The Madrid company was founded by five people from Indescomp's computing department.",
+        "source": "https://cdjuegos.com/editora/opera-soft"
+      },
+      {
+        "game": "La Abadía del Crimen",
+        "note": "Paco Menéndez programmed the mystery, inspired by The Name of the Rose, while architecture student Juan Delcán designed its abbey. Opera Soft published their work.",
+        "source": "https://es.wikipedia.org/wiki/La_abad%C3%ADa_del_crimen"
+      },
+      {
+        "game": "Mad Mix Game",
+        "note": "Topo Soft's maze game, with programming by Rafael Gómez among others, found a second identity when Pepsi chose it for a promotion called The Pepsi Challenge.",
+        "source": "https://es.wikipedia.org/wiki/Mad_Mix_Game"
+      }
+    ]
+  },
+  {
+    "id": "amiga",
+    "title": "Amiga demoscene",
+    "description": "Demo groups pushed the Amiga to show what code, art and music could do. Some of their members carried those skills into commercial games in Sweden and Finland.",
+    "stops": [
+      {
+        "game": "Pinball Dreams",
+        "note": "Members of The Silents decided to stop making demos and make games. Founder Andreas Axelsson recalls Mikael Balle's concept art as the spark and Ulf Mandorff tackling the ball physics.",
+        "source": "https://internetmuseum.se/tidslinjen/berattelsen-om-svenska-spelundret-dice-med-grundarens-egna-ord/"
+      },
+      {
+        "game": "Pinball Fantasies",
+        "note": "Digital Illusions, founded by former members of The Silents, brought back the Pinball Dreams team for four new tables. Axelsson and Mandorff programmed; Olof Gustafsson composed.",
+        "source": "https://en.wikipedia.org/wiki/Pinball_Fantasies"
+      },
+      {
+        "game": "Stardust",
+        "note": "Harri Tikkanen led a small Amiga demoscene team that turned the familiar Asteroids formula into a showcase for ray-traced rocks and a warp sequence through a 3D tunnel.",
+        "source": "https://web.archive.org/web/20221031050814/https:/www.eurogamer.net/retrospective-stardust"
+      },
+      {
+        "game": "Super Stardust",
+        "note": "Bloodhouse's follow-up reached Amiga and CD32 in 1994. Tikkanen's demoscene-rooted studio joined Terramarque the next year to form Housemarque.",
+        "source": "https://blog.playstation.com/2022/03/28/the-history-of-housemarque-from-the-finnish-demoscene-to-playstation-studios"
+      }
+    ]
+  }
+]

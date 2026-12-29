@@ -49,8 +49,8 @@
     "source": "https://en.wikipedia.org/wiki/Pong",
     "geo": "https://www.digitalgamemuseum.org/the-history-of-games-in-sunnyvale",
     "basis": "Atari studio proxy: the company was based in Santa Clara during development.",
-    "play": "https://gamedistribution.com/games/atari-pong/",
-    "edition": "Atari HTML5 edition on GameDistribution"
+    "play": "https://ponggame.io/",
+    "edition": "Pong Classic · browser remake for one or two players"
   },
   {
     "title": "Hunt the Wumpus",
@@ -151,7 +151,7 @@
     "note": "Typed commands explore a cave modeled partly on Kentucky's Mammoth Cave system. It gave adventure games their name and parser-driven form.",
     "source": "https://en.wikipedia.org/wiki/Colossal_Cave_Adventure",
     "basis": "Crowther wrote the original in the Cambridge area while at BBN; Don Woods expanded it at Stanford in 1977.",
-    "play": "https://www.colossalcave3d.com/play-text-adventure/",
+    "play": "https://www.colossalcave3d.com/advent/",
     "edition": "Rick Adams text-game port hosted by Cygnus Entertainment"
   },
   {
@@ -184,8 +184,8 @@
     "lon": -122.04,
     "note": "A vector ship drifts with momentum while large rocks split into faster small ones. It became one of Atari's biggest arcade hits.",
     "source": "https://en.wikipedia.org/wiki/Asteroids_(video_game)",
-    "play": "https://gamedistribution.com/games/atari-asteroids/",
-    "edition": "Atari HTML5 edition on GameDistribution",
+    "play": "https://bamtec70.github.io/asteroids-game/",
+    "edition": "Browser remake by bamtec70, not the original Atari release.",
     "geo": "https://en.wikipedia.org/wiki/Atari,_Inc._(1972%E2%80%931992)",
     "basis": "Atari studio proxy at the time of development."
   },
@@ -573,8 +573,8 @@
     "source": "https://www.dangerousdave.com/saga",
     "wiki": "https://en.wikipedia.org/wiki/Dangerous_Dave",
     "basis": "Romero places the project during his time at Inside-Out Software in Londonderry, New Hampshire. He wrote the game independently.",
-    "play": "https://archive.org/details/msdos_DDAVEVGA_shareware",
-    "edition": "Romero’s 1990 DOS port on the Internet Archive. Press a key at the title screen."
+    "play": "https://www.dosgamesarchive.com/play/dangerous-dave/",
+    "edition": "Romero’s 1990 DOS port on DOS Games Archive."
   },
   {
     "title": "The Adventures of Captain Comic",

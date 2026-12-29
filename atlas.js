@@ -2,6 +2,12 @@ import {createMap} from './map.js';
 import {bindExplore,describe,matches,systems} from './explore.js';
 
 const $ = id => document.getElementById(id);
+const asset = path => new URL(path,import.meta.url).href;
+const attribution = g => g.documented ? 'Documented city' : 'Approximate location';
+const creditFor = (g,name) => g.people.find(c=>c.person===name);
+const workSite = (g,name) => g.routes.find(c=>c.person===name) || g;
+const creators=new Map();
+let scenes,portraits;
 const query = $('query'), content = $('content'), range = $('year');
 const normalize = text => text.normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase().replace(/[^a-z0-9\p{Letter}]+/gu,'');
 const count = n => `${n} game${n===1?'':'s'}`;
@@ -93,7 +99,8 @@ function showImage(game,hotspot) {
   viewer.onclose=()=>{
     const current=items[index];
     if (hotspot || current===game) return;
-    if (selected) open({game:current},false);
+    if (page.step!=null) moveTo(page.items.indexOf(current));
+    else if (selected) open({game:current},false);
     else content.querySelector(`[data-image="${current.id}"]`)?.focus();
   };
   renderImage(game,index,items.length);
@@ -102,11 +109,11 @@ function showImage(game,hotspot) {
 }
 function renderImage(g,index,total) {
   const image=$('viewer').querySelector('img');
-  const [src,source,label]=g.image;
+  const [src,source,label,license]=g.image;
   $('image-position').textContent=`${index+1} / ${total}`;
   $('image-title').textContent=g.title;
   $('image-links').innerHTML=`<div>${g.year} · ${g.person}${g.age ? ` · Age: ${g.age}` : ''}</div>
-    ${g.play ? link(g.play,'Play','',`Play ${g.title}: ${g.edition}`)+' · ' : ''}${wikipedia(g)} · ${link(source,label)}`;
+    ${g.play ? link(g.play,'Play','',`Play ${g.title}: ${g.edition}`)+' · ' : ''}${wikipedia(g)} · ${link(source,label)}${license?' · '+link(license,'License'):''}`;
   image.alt=`${g.title} · ${label}`;
   image.classList.toggle('pixels',/screenshot|gameplay|pattern/i.test(label) && !label.includes('printout'));
   image.style.width='';
@@ -115,6 +122,7 @@ function renderImage(g,index,total) {
 }
 function detail(g) {
   const emu=emulator(g.platform);
+  const report=new URLSearchParams({title:`${g.title} (${g.year}): `,body:`${document.querySelector('[rel=canonical]').href}#${new URLSearchParams({game:g.title})}\n\nWhat is incorrect or broken?\n\nSuggested correction and source (or browser and player URL):\n`});
   const model=g.model==='Unknown'?'Model not established':g.model;
   const team=g.team || (g.credits.length ? `${g.credits.length+1} people listed here, not a full team count` : 'Not documented');
   return `<h2>${g.title}</h2><div class="game-links">${wikipedia(g)}<span class="meta">${g.year} · Original: ${g.platform}</span></div>
@@ -125,10 +133,11 @@ function detail(g) {
       <div><dt>${g.team ? link(g.teamSource||g.source,'Team size','','Team size source for '+g.title) : 'Credits'} · ${model}</dt><dd>${team}</dd></div>
     </dl>
     ${g.play ? `<div class="edition">${link(g.play,icon('pad')+'Play now','action play')}<span class="fine">${g.edition}</span></div>` : ''}
+    ${g.check ? `<p class="fine"><strong>${g.check.verified?'Input tested':'Not confirmed'}:</strong> ${g.check.note}</p>`:''}
     ${g.alternate ? `<p class="fine">${link(g.alternate.play,'Another edition')} · ${g.alternate.edition}</p>` : ''}
     ${g.credits.length ? `<details class="contributors" ${g.routes.length?'open':''}><summary>Other credits · ${g.credits.length}</summary>${g.credits.map(c=>`<div class="credit">${textButton('person',c.person)} <small>${link(c.source||g.source,c.role)}${c.city ? ` · ${place(c)}` : ''}</small></div>${c.basis ? `<p class="fine">${c.basis}</p>`:''}`).join('')}</details>`:''}
     <div class="credit">${g.studio==='Independent'?'Independent':textButton('studio',g.studio)} <small>Developer</small></div>
-    <div class="credit">${textButton('city',place(g))}</div>
+    <div class="credit">${textButton('city',place(g))}<small>${attribution(g)}</small></div>
     <h3 class="reason">Why it’s here · ${g.criterion}</h3>
     <p>${g.note}</p>
     <div class="actions">
@@ -138,8 +147,9 @@ function detail(g) {
     </div>
     ${g.basis ? `<p class="basis">${g.basis}</p>` : ''}
     <div class="sources">${link(g.source,'Game history')}${g.geo && g.source!==g.geo ? link(g.geo,'Location source') : ''}
-      ${g.image ? link(g.image[1],g.image[2]) : ''}
-      ${g.review ? link('https://dadgum.com/giantlist/','Giant List')+textButton('review',`Home computer picks · #${g.review}`) : ''}</div>`;
+      ${g.image ? link(g.image[1],g.image[2])+(g.image[3]?link(g.image[3],'Image license'):'') : g.artSource?link(g.artSource,'View original image at source'):''}
+      ${g.review ? link('https://dadgum.com/giantlist/','Giant List')+textButton('review',`Home computer picks · #${g.review}`) : ''}
+      ${link(`https://github.com/danielpradilla/atlas-classic-video-games/issues/new?${report}`,'Report an error or broken link')}</div>`;
 }
 function locations(cities,oneCountry) {
   if (cities.size<2) return '';
@@ -155,6 +165,29 @@ function career(items) {
   for (const g of items) if (!years.has(g.year)) years.set(g.year,g.id);
   return `<nav class="career" aria-label="Career timeline">${[...years].map(([year,id])=>`<button class="plain" data-jump="${id}">${year}</button>`).join('')}</nav>`;
 }
+function profile(name,items) {
+  const p=portraits[name];
+  const partners=new Map();
+  for (const g of items) for (const {person} of g.people) {
+    if (person!==name) partners.set(person,(partners.get(person)||0)+1);
+  }
+  const colleagues=[...partners].sort((a,b)=>b[1]-a[1]).map(([person,n])=>`${textButton('person',person)} (${n})`).join(' · ');
+  return `${p?`<div class="profile"><img src="${asset(p.src)}" alt="${name}"><small>Photo: ${link(p.source,p.author)} · ${link(p.licenseUrl,p.license)} · resized</small></div>`:''}
+    ${items.length>1?`<button class="gold action" data-action="follow">${icon('route')}Follow career</button>${career(items)}`:''}
+    ${colleagues?`<details class="contributors"><summary>Worked with · ${partners.size}</summary><p class="fine">${colleagues}</p></details>`:''}`;
+}
+function tourStop({creator,scene,items,step}) {
+  const g=items[step], stop=scene?.stops[step], site=workSite(g,creator);
+  return `<div class="meta">${creator||scene.title} · ${step+1} / ${items.length}</div>
+    <div class="steps"><button data-action="prev" aria-label="Previous stop" ${step===0?'disabled':''}>${icon('arrow')}</button>
+      <button data-action="auto" class="gold">${timer?'Pause':step===items.length-1?'Replay':'Auto-play'}</button>
+      <button data-action="next" aria-label="Next stop" ${step===items.length-1?'disabled':''}>${icon('arrow')}</button></div>
+    <h2>${g.title}</h2><div class="game-links">${wikipedia(g)} <span class="meta">${g.year} · ${site.city}, ${site.country}</span></div>
+    ${thumbnail(g,true)}
+    ${creator?`<p>${textButton('person',creator)} · ${creditFor(g,creator).role}</p><p class="fine">${site===g?attribution(g):site.basis||'Contributor location'} · ${g.platform}</p><p>${g.note}</p>`:
+       `<p>${textButton('person',g.person)} · ${g.platform}</p><p>${stop.note} ${link(stop.source,'Source')}</p>`}
+    <button class="action" data-id="${g.id}">Game file</button>${g.play?link(g.play,'Play','action play'):''}`;
+}
 function listing({title,items,area,live,creator}) {
   const cities = new Map();
   if (area || live) for (const game of items) {
@@ -167,13 +200,13 @@ function listing({title,items,area,live,creator}) {
   const summary=describe(filters);
   return `${title ? `<h2>${title}</h2>` : ''}${summary && !creator?`<button class="plain text summary" data-action="filters">${summary}</button>`:''}
     <div class="meta">${count(items.length)} ${creator?'by original release · full atlas':`through ${through}`}</div>
-    ${creator?career(items):''}
+    ${creator?profile(creator,items):''}
     ${!items.length ? live && visible.length ? '<p>No games here. Zoom out or move the map.</p>' : '<p>No matches through this year. Try a later year or clear the filters.</p>' : ''}
     ${locations(cities,oneCountry)}
     ${!feature && !query.value && items===visible ? `<div class="fine">${textButton('review','Home computer picks')} · ${textButton('play','Play in browser')}</div><br>`:''}
     ${items.map(g=>{
-      const credit=creator ? `${g.people.find(c=>c.person===creator).role} · ${g.platform}` : feature==='pick' ? `${g.person} · Age: ${g.age}` : `${g.person} · ${g.city}`;
-      const edition=creator ? place(g) : feature==='pick' ? g.pick : (feature==='play'||filters.play) && g.edition;
+      const credit=creator ? `${creditFor(g,creator).role} · ${g.platform}` : feature==='pick' ? `${g.person}${g.age?` · Age: ${g.age}`:''}` : `${g.person} · ${g.city}`;
+      const edition=creator ? place(workSite(g,creator)) : feature==='pick' ? `${g.pick} · ${g.check?.verified?'Input tested':'Unconfirmed'}` : (feature==='play'||filters.play) && g.edition;
       const entry=`<div class="entry" data-id="${g.id}">${thumbnail(g)}<button class="plain game-title" data-id="${g.id}"><span>${g.title} <time${g.year===through?' aria-current="date"':''}>${g.year}</time><small>${credit}</small>${edition ? `<small>${edition}</small>` : ''}</span></button></div>`;
       return g.play ? `<div class="launch-row">${entry}${link(g.play,'Play','action play',`Play ${g.title}`)}</div>` : entry;
     }).join('')}`;
@@ -187,7 +220,7 @@ function renderPanel() {
   }
   $('context').textContent=page.caption || (selected ? 'Game file' : 'Game index');
   $('back').hidden=page.live===true;
-  content.innerHTML=selected ? detail(selected) : listing(page);
+  content.innerHTML=page.step!=null ? tourStop(page) : selected ? detail(selected) : listing(page);
   content.scrollTop=page.scroll||0;
   const inIndex=!selected && !page.group && !page.area && !page.live;
   $('browse').hidden=inIndex;
@@ -200,6 +233,7 @@ function explore() {
   pause();
   if (page.live) return;
   viewport();
+  displayYear(through);
   atlas.show(visible,null,undefined,filters.routes);
 }
 function viewport(follow=false) {
@@ -208,6 +242,8 @@ function viewport(follow=false) {
   page={live:true,caption:'Games in view',follow};
 }
 function updateViewport(items) {
+  clearTimeout(syncTimer);
+  syncTimer=setTimeout(syncLink,130);
   if (!page?.live || page.items===items) return;
   const previous=page.items;
   page.items=items;
@@ -222,13 +258,16 @@ function open(next,remember=true) {
   if (remember && (page.items || page.game)) stack.push({...page,scroll:content.scrollTop,camera:atlas.camera()});
   page=next;
   selected=page.game;
+  if (page.step!=null) return moveTo(page.step);
   renderPanel();
+  displayYear(through);
   const shown=selected ? [selected] : page.items;
   if (page.camera) atlas.restore(page.camera);
+  else if (page.creator) atlas.fit(shown.flatMap(g=>[g,workSite(g,page.creator)]));
   else if (selected?.routes.length) atlas.fit([selected,...selected.routes]);
   else if (selected || page.group || page.area) atlas.fit(shown);
   else atlas.home();
-  atlas.show(page.live || page.area || (selected && !selected.routes.length && visible.includes(selected)) ? visible : shown,selected,undefined,filters.routes);
+  atlas.show(page.live || page.area || (selected && !selected.routes.length && visible.includes(selected)) ? visible : shown,selected,undefined,filters.routes||!!page.creator);
   if (document.activeElement!==query) content.focus({preventScroll:true});
 }
 function indexPage() {
@@ -261,7 +300,8 @@ function filter(fresh) {
   $('playable').setAttribute('aria-pressed',playMode()||!!filters.play);
   $('filter-button').setAttribute('aria-pressed',!!describe(filters));
   $('reset').hidden=!scoped;
-  $('random').disabled=!visible.length;
+  $('random').disabled=!visible.some(canLaunch);
+  $('random').title=$('random').disabled?'No input-tested edition in this selection':'Play a random input-tested edition in a new tab';
   updateStory(scoped ? all : null);
   atlas.show(visible,selected,fresh,filters.routes);
 }
@@ -296,8 +336,130 @@ const byYear=items=>items.slice().sort((a,b)=>a.id-b.id);
 function select(items,name) {
   if (selected===items[0] && items.length===1) return;
   if (page?.area && page.items.length===items.length && items.every(g=>page.items.includes(g))) return;
-  if (items.length===1) open({game:items[0]});
+  if (items.length===1) open({game:games[items[0].id]});
   else open({title:name,caption:'Games in this area',items:byYear(items),area:true});
+}
+const canLaunch=g=>g.play && g.check?.verified;
+function showCreator(creator) {
+  open({title:creator,creator,caption:'Career timeline',items:creators.get(creator),group:true});
+}
+function moveTo(step) {
+  page.step=step;
+  const game=page.items[step], site=workSite(game,page.creator);
+  if (step===page.items.length-1) pause();
+  const focus=content.contains(document.activeElement) && document.activeElement.dataset.action;
+  page.scroll=0;
+  renderPanel();
+  const active=focus && content.querySelector(`[data-action="${focus}"]:enabled`);
+  (active||content).focus({preventScroll:true});
+  displayYear(game.year);
+  const marker=site===game?game:{...game,city:site.city,country:site.country,lat:site.lat,lon:site.lon,documented:!!site.documented,routes:[]};
+  atlas.home();
+  atlas.show([marker],marker,game.year);
+  atlas.fit([marker,...marker.routes]);
+}
+function startTour({creator,scene},step=0,auto=false) {
+  const items=scene ? scene.stops.map(stop=>games.find(g=>g.title===stop.game)) : creators.get(creator);
+  open({creator,scene,items,group:true,caption:scene?'Scene tour':'Career tour',step:step>=0 && step<items.length?step:0});
+  if (auto && !matchMedia('(prefers-reduced-motion: reduce)').matches) runTour();
+}
+function runTour() {
+  if (page.step===page.items.length-1) moveTo(0);
+  timer=setInterval(()=>moveTo(page.step+1),6500);
+  content.querySelector('[data-action="auto"]').textContent='Pause';
+}
+function bindGuide() {
+  const guide=$('guide'), people=$('people');
+  $('tours').onclick=()=>{
+    pause();
+    if (!people.length) {
+      people.add(new Option('All credited names…',''));
+      for (const name of [...creators.keys()].sort((a,b)=>a.localeCompare(b))) people.add(new Option(`${name} (${creators.get(name).length})`,name));
+      $('scenes').innerHTML=scenes.map((scene,i)=>`<button class="plain" data-scene="${i}"><strong>${scene.title} · ${scene.stops.length}</strong><small>${scene.description}</small></button>`).join('');
+      $('profiles').innerHTML=Object.entries(portraits).map(([name,p])=>`<button class="plain"><img loading="lazy" src="${asset(p.src)}" alt="">${name}</button>`).join('');
+    }
+    people.value='';
+    guide.showModal();
+    guide.querySelector('.options').scrollTop=0;
+  };
+  $('close-guide').onclick=()=>guide.close();
+  people.onchange=()=>{if (people.value) {guide.close();showCreator(people.value);}};
+  $('profiles').onclick=e=>{
+    const button=e.target.closest('button');
+    if (button) {guide.close();showCreator(button.textContent);}
+  };
+  $('scenes').onclick=e=>{
+    const button=e.target.closest('button');
+    if (button) {guide.close();startTour({scene:scenes[button.dataset.scene]});}
+  };
+  $('routes').onclick=()=>{guide.close();applyFilters({routes:true});};
+}
+let syncTimer;
+function syncLink() {
+  const p=new URLSearchParams();
+  if (selected) p.set('game',selected.title);
+  else if (page.creator) p.set('creator',page.creator);
+  else if (page.scene) p.set('scene',page.scene.id);
+  else {
+    if (query.value) p.set('q',query.value);
+    if (feature) p.set('list',feature);
+    if (through!==1999) p.set('year',through);
+    for (const [key,value] of Object.entries(filters)) if (value) p.set(key,value);
+    if (page.items===visible && !page.live) p.set('index',1);
+    if (page.group || page.area) p.set('games',page.items.map(g=>g.id).join(','));
+    const {x,y,zoom}=atlas.camera();
+    if (zoom>1) p.set('map',[x,y,zoom].map(n=>Number(n.toFixed(6))).join(','));
+  }
+  if (page.step!=null) p.set('stop',page.step+1);
+  const hash=p.size?'#'+p:'';
+  if (location.hash!==hash) history.replaceState(null,'',location.pathname+location.search+hash);
+}
+function restoreLink() {
+  pause();
+  const p=new URLSearchParams(location.hash.slice(1));
+  const game=games.find(g=>g.title===p.get('game')), creator=p.get('creator'), scene=scenes.find(s=>s.id===p.get('scene'));
+  const step=Number(p.get('stop'))-1;
+  filters={};
+  for (const field of $('choices').elements) {
+    if (!field.name) continue;
+    const value=p.get(field.name);
+    if (!value) continue;
+    if (field.type==='checkbox') filters[field.name]=true;
+    else if (field.type==='radio'?field.value===value:[...field.options].some(o=>o.value===value)) filters[field.name]=value;
+  }
+  feature=['play','pick','review'].includes(p.get('list'))?p.get('list'):'';
+  query.value=p.get('q')||'';
+  const year=Number(p.get('year'));
+  atlas.home();
+  time(Number.isInteger(year) && year>=1970 && year<=1999?year:1999,false);
+  if (game) return open({game},false);
+  if (scene || (creators.get(creator)?.length>1 && p.has('stop'))) return startTour({scene,creator:scene?null:creator},Number.isInteger(step)?step:0);
+  if (creators.has(creator)) return showCreator(creator);
+  if (p.has('index') || (p.size===1 && feature)) return browse();
+  if (p.has('games')) {
+    const ids=new Set(p.get('games').split(','));
+    const items=visible.filter(g=>ids.has(String(g.id)));
+    if (items.length) open({items,area:true,caption:'Selected games'},false);
+  }
+  const coords=p.get('map')?.split(',').map(Number);
+  if (coords?.length===3 && coords.every(Number.isFinite)) {
+    const [x,y,zoom]=coords;
+    atlas.restore({x,y,zoom});
+  }
+}
+function bindSharing() {
+  window.addEventListener('hashchange',restoreLink);
+  let hide;
+  $('share').onclick=async()=>{
+    pause();
+    syncLink();
+    try {
+      await navigator.clipboard.writeText(location.href);
+      $('copied').textContent='Link copied';
+      clearTimeout(hide);
+      hide=setTimeout(()=>$('copied').textContent='',1800);
+    } catch { window.prompt('Copy this link',location.href); }
+  };
 }
 function bindIndex() {
   $('browse').onclick=browse;
@@ -332,8 +494,11 @@ function bindIndex() {
     e.target.focus({preventScroll:true});
   };
   $('random').onclick=()=>{
-    const choices=visible.length>1 ? visible.filter(g=>g!==selected):visible;
-    open({game:choices[Math.floor(Math.random()*choices.length)]});
+    const choices=visible.filter(canLaunch);
+    if (choices.length>1 && choices.includes(selected)) choices.splice(choices.indexOf(selected),1);
+    const game=choices[Math.floor(Math.random()*choices.length)];
+    window.open(game.play,'_blank','noopener,noreferrer');
+    open({game});
   };
   query.oninput=()=>{
     pause();
@@ -378,10 +543,12 @@ function bindIndex() {
       row.scrollIntoView({block:'center'});
       return;
     }
-    if (action==='person') {
-      const creator=button.textContent;
-      const items=games.filter(g=>g.people.some(c=>c.person===creator));
-      return open({title:creator,creator,caption:'Career timeline',items,group:true});
+    if (action==='person') return showCreator(button.textContent);
+    if (action==='follow') return startTour(page,0,true);
+    if (action==='auto') return timer?pause():runTour();
+    if (action==='next'||action==='prev') {
+      pause();
+      return moveTo(page.step+(action==='next'?1:-1));
     }
     if (image!=null) return showImage(games[image]);
     if (id!=null) return open({game:games[id]});
@@ -397,6 +564,10 @@ function bindIndex() {
   };
 }
 function pause() {
+  if (page?.step!=null) {
+    const play=content.querySelector('[data-action="auto"]');
+    if (play) play.textContent=page.step===page.items.length-1?'Replay':'Auto-play';
+  }
   clearInterval(timer);
   timer=null;
   $('run').setAttribute('aria-label','Play timeline');
@@ -404,11 +575,16 @@ function pause() {
   $('run').innerHTML=playSymbol;
 }
 const playSymbol=$('run').innerHTML;
-function time(year,follow=!!page) {
-  through=year;
+function displayYear(year) {
   range.value=year;
   $('date').value=year;
   document.querySelector('.rail').style.setProperty('--progress',position(year));
+  for (const flag of $('flags').children) flag.classList.toggle('future',Number(flag.dataset.year)>year);
+  const stop=page?.items?.[page.step];
+  showStory(stop ? [stop.year,stop.title,place(workSite(stop,page.creator))] : milestone);
+}
+function time(year,follow=!!page) {
+  through=year;
   const keepIndex=follow && (playMode() || page.items===visible);
   viewport(follow);
   filter(year);
@@ -425,20 +601,22 @@ function updateStory(selection) {
     $('flags').classList.toggle('filtered',!!selection);
     $('flags').innerHTML=events.map(([y,title,copy])=>`<button class="plain" data-year="${y}" style="left:${position(y)}" aria-label="${y}: ${title.replaceAll('\"','&quot;')}" title="${y} · ${(title+': '+copy).replaceAll('\"','&quot;')}"><svg viewBox="0 0 22 24" aria-hidden="true"><use href="#flag"/></svg></button>`).join('');
   }
-  for(const flag of $('flags').children) flag.classList.toggle('future',Number(flag.dataset.year)>through);
   $('run').disabled=$('previous').disabled=$('next').disabled=!events.length;
   $('previous').setAttribute('aria-label',selection?'Previous release year':'Previous milestone');
   $('next').setAttribute('aria-label',selection?'Next release year':'Next milestone');
   const release=selection ? selection.findLast(g=>g.year<=through) : games.find(g=>g.year===through);
   const event=events.find(([y])=>y===through);
   milestone=event ?? (release && [release.year,release.title,`${release.person} · ${place(release)}`]);
-  $('story').disabled=!milestone;
-  if (!milestone) {
+  displayYear(through);
+}
+function showStory(story) {
+  $('story').disabled=!story;
+  if (!story) {
     $('story').textContent=events.length?`First release: ${events[0][0]}`:'No matching releases';
     $('story').title='';
     return;
   }
-  const [y,title,copy]=milestone;
+  const [y,title,copy]=story;
   $('story').innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#star"/></svg><span><time>${y}</time> <strong>${title}</strong><span class="extra"> · ${copy}</span></span>`;
   $('story').title=`Open ${title}`;
 }
@@ -458,11 +636,12 @@ function bindTime() {
     const button=e.target.closest('button');
     if (button) jump(+button.dataset.year);
   };
-  $('previous').onclick=()=>jump((events.findLast(([y])=>y<through)||events.at(-1))[0]);
-  $('next').onclick=()=>jump((events.find(([y])=>y>through)||events[0])[0]);
-  $('story').onclick=()=>open({game:games.find(g=>g.title===milestone[1])});
+  $('previous').onclick=()=>jump((events.findLast(([y])=>y<range.valueAsNumber)||events.at(-1))[0]);
+  $('next').onclick=()=>jump((events.find(([y])=>y>range.valueAsNumber)||events[0])[0]);
+  $('story').onclick=()=>open({game:page.items?.[page.step] || games.find(g=>g.title===milestone[1])});
   range.oninput=()=>jump(Number(range.value));
   $('run').onclick=()=>{
+    if (page.step!=null) jump(page.items[page.step].year);
     if(timer) return pause();
     if (!events.length) return;
     const years=$('flags').classList.contains('filtered') ? events.map(e=>e[0]) : Array.from({length:30},(_,i)=>1970+i);
@@ -481,29 +660,47 @@ function bindTime() {
   };
 }
 async function load(file) {
-  const response=await fetch(`${file}.json`);
+  const response=await fetch(asset(`${file}.json`));
   if(!response.ok) throw new Error(`${file}: ${response.status}`);
   return response.json();
 }
 async function init() {
   const climate=new Image();
-  climate.src='data/climate.png';
-  const [,earth,rivers,images,authorship,...catalogs]=await Promise.all([
-    climate.decode(),
+  climate.src=asset('data/climate.png');
+  const [,workplaces,checks,tours,photos,earth,rivers,images,authorship,...catalogs]=await Promise.all([
+    climate.decode(),load('data/workplaces'),load('data/checks'),load('data/scenes'),load('data/portraits'),
     ...['data/earth','data/rivers','images/index','data/authorship','data/america','data/review','data/japan','data/europe','data/world','data/atari','data/commodore','data/apple','data/sixteen','data/micros','data/regions'].map(load)
   ]);
+  scenes=tours;
+  portraits=photos;
+  const documented=new Set(workplaces);
   games=catalogs.flatMap(catalog=>catalog.filter(mapped)).sort((a,b)=>a.year-b.year || a.title.localeCompare(b.title));
   games.forEach((g,id)=>{
     g.id=id;
     g.image=images[g.title];
+    if (g.image?.[0]) g.image[0]=asset(g.image[0]);
+    else if (g.image) {
+      g.artSource=g.image[1];
+      g.image=null;
+    }
     Object.assign(g,authorship[g.title]);
+    g.documented=documented.has(g.title);
+    g.check=checks[g.title];
     g.key=normalize(g.title);
     g.systems=systems(g.platform);
     g.credits??=[];
     g.people=[{person:g.person,role:g.role},...g.credits];
+    for (const name of new Set(g.people.map(c=>c.person))) {
+      if (!creators.has(name)) creators.set(name,[]);
+      creators.get(name).push(g);
+    }
     g.routes=g.credits.filter(c=>mapped(c) && place(c)!==place(g));
     g.search=[g.key,...g.people.flatMap(c=>[c.person,c.role,c.city,c.country]),g.studio,g.platform,...g.systems,String(g.year),g.city,g.country,g.model,g.criterion].filter(Boolean).map(normalize).join(' ');
   });
+  const picks=games.filter(g=>g.pick);
+  if (picks.length!==30 || picks.some((g,i)=>g.year!==1970+i || !canLaunch(g))) {
+    throw new Error('Each year needs one input-tested browser edition.');
+  }
   for (const [year,title] of milestones) {
     const game=games.find(g=>g.year===year && g.title===title);
     if (!game) throw new Error(`Unmatched milestone: ${title}`);
@@ -513,7 +710,9 @@ async function init() {
   atlas=createMap({earth,rivers,climate},select,explore,updateViewport,showImage);
   bindIndex();
   bindTime();
-  time(through);
+  bindGuide();
+  bindSharing();
+  restoreLink();
 }
 init().catch(error=>{
   console.error(error);

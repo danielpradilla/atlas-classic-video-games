@@ -59,7 +59,7 @@
     "ageSource": "https://en.wikipedia.org/wiki/Allan_Alcorn",
     "team": "At least 2 prototype contributors: game engineering and cabinet construction",
     "teamSource": "https://www.ataricompendium.com/archives/interviews/al_alcorn/interview_al_alcorn.html",
-    "pick": "2+ on prototype · HTML5 edition",
+    "pick": "2+ on prototype · Browser remake",
     "model": "Small team",
     "criterion": "Influence"
   },
@@ -140,7 +140,6 @@
     "ageSource": "https://en.wikipedia.org/wiki/Steve_Wozniak",
     "team": "At least 4 designers and prototype developers",
     "teamSource": "https://en.wikipedia.org/wiki/Breakout_(video_game)",
-    "pick": "4+ on prototype · HTML5 edition",
     "model": "Small team",
     "criterion": "Design",
     "credits": [
@@ -166,6 +165,7 @@
     "age": "39–40",
     "ageSource": "https://en.wikipedia.org/wiki/Will_Crowther",
     "team": "1 original 1976 creator; later expanded by another programmer",
+    "pick": "1 original author · Expanded text port",
     "teamSource": "https://en.wikipedia.org/wiki/Colossal_Cave_Adventure",
     "model": "Individual",
     "criterion": "Authorship",
@@ -222,7 +222,7 @@
     "ageSource": "https://en.wikipedia.org/wiki/Tomohiro_Nishikado",
     "team": "1 principal developer for programming, graphics and sound; wider hardware support uncertain",
     "teamSource": "https://shmuplations.com/nishikado/",
-    "pick": "1 lead developer · Arcade",
+    "pick": "1 lead developer · Browser port",
     "model": "Individual",
     "criterion": "Technology",
     "credits": [
@@ -245,7 +245,7 @@
     "ageSource": "https://en.wikipedia.org/wiki/Ed_Logg",
     "team": "At least 4 contributors, including hardware engineering",
     "teamSource": "https://en.wikipedia.org/wiki/Asteroids_(video_game)",
-    "pick": "4+ contributors · HTML5 edition",
+    "pick": "4+ contributors · Browser remake",
     "model": "Small team",
     "criterion": "Design",
     "credits": [
@@ -389,7 +389,6 @@
     "ageSource": "https://en.wikipedia.org/wiki/Dona_Bailey",
     "team": "2 designers and developers",
     "teamSource": "https://en.wikipedia.org/wiki/Centipede_(video_game)",
-    "pick": "2 designers · HTML5 edition",
     "model": "Partnership",
     "criterion": "Design",
     "credits": [
@@ -410,6 +409,7 @@
     "criterion": "Design"
   },
   "Donkey Kong": {
+    "pick": "4+ contributors · Arcade",
     "age": "28–29",
     "ageSource": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
     "team": "At least 4 arcade developers, including Nintendo design and audio staff and Ikegami programming",
@@ -1624,9 +1624,9 @@
   "Prince of Persia": {
     "age": "25",
     "ageSource": "https://en.wikipedia.org/wiki/Jordan_Mechner",
-    "team": "At least 2: Jordan Mechner made the game and his father Francis wrote the music.",
-    "teamSource": "https://www.pixelatedarcade.com/games/prince-of-persia",
-    "pick": "2+ contributors · DOS demo",
+    "team": "At least 5: Jordan Mechner designed and programmed the game. His father Francis wrote the music. David Mechner, Tina LaDeau and Brian Eheler performed movements for the animation.",
+    "teamSource": "https://www.jordanmechner.com/en/library/#pop",
+    "pick": "5+ contributors · DOS demo",
     "model": "Individual",
     "criterion": "Authorship",
     "credits": [
@@ -1634,6 +1634,27 @@
         "person": "Francis Mechner",
         "role": "Composer",
         "source": "https://www.pixelatedarcade.com/games/prince-of-persia"
+      },
+      {
+        "person": "David Mechner",
+        "role": "Animation reference for the prince",
+        "documented": true,
+        "city": "Chappaqua",
+        "country": "United States",
+        "lat": 41.1595,
+        "lon": -73.7649,
+        "basis": "Jordan filmed his 15-year-old brother running and jumping in their high school parking lot in October 1985.",
+        "source": "https://www.jordanmechner.com/en/library/#pop"
+      },
+      {
+        "person": "Tina LaDeau",
+        "role": "Animation reference for the final embrace",
+        "source": "https://www.jordanmechner.com/en/library/#pop"
+      },
+      {
+        "person": "Brian Eheler",
+        "role": "Product manager and animation reference for the final embrace",
+        "source": "https://www.jordanmechner.com/en/library/#pop"
       }
     ]
   },
@@ -1893,6 +1914,7 @@
     ]
   },
   "Street Fighter II": {
+    "pick": "10+ contributors · Arcade",
     "age": "23",
     "ageSource": "https://en.wikipedia.org/wiki/Akira_Nishitani",
     "team": "At least 10 named developers in design, programming, art and music",
@@ -1973,7 +1995,6 @@
     "ageSource": "https://fr.wikipedia.org/wiki/%C3%89ric_Chahi",
     "team": "2 principal Amiga creators: Éric Chahi and composer Jean-François Freitas",
     "teamSource": "https://code198x.com/vault/games/another-world",
-    "pick": "2 main creators · DOS demo",
     "model": "Partnership",
     "criterion": "Authorship",
     "credits": [
@@ -2378,7 +2399,6 @@
     "ageSource": "https://en.wikipedia.org/wiki/Doug_Church",
     "team": "At least 4 contributors in direction, writing, programming and interface design",
     "teamSource": "https://en.wikipedia.org/wiki/System_Shock",
-    "pick": "4+ contributors · DOS demo",
     "model": "Small team",
     "criterion": "Design",
     "credits": [
@@ -2393,6 +2413,7 @@
     ]
   },
   "Marathon": {
+    "pick": "7 contributors · Macintosh demo",
     "age": "22–23",
     "ageSource": "https://en.wikipedia.org/wiki/Jason_Jones_(programmer)",
     "team": "7 credited programmers, artists, story and scenario creators",
@@ -2668,7 +2689,6 @@
     "ageSource": "https://en.wikipedia.org/wiki/Michel_Ancel",
     "team": "Project grew to 100 people across creative and technical teams",
     "teamSource": "https://en.wikipedia.org/wiki/Rayman_(video_game)",
-    "pick": "Up to 100 people · DOS demo",
     "model": "Studio",
     "criterion": "Art & sound",
     "credits": [
@@ -2832,6 +2852,9 @@
     "criterion": "Regional"
   },
   "Flight of the Amazon Queen": {
+    "pick": "3 core developers · DOS demo",
+    "age": "About 27–28",
+    "ageSource": "https://www.classicdosgames.com/interviews/johnpassfield.html",
     "team": "3 core developers, including the PC port programmer; additional music and voice contributors",
     "teamSource": "https://www.gamedeveloper.com/design/making-of-flight-of-the-amazon-queen-a-20th-anniversary-retrospective",
     "model": "Small team",
@@ -3314,7 +3337,6 @@
     "ageSource": "https://en.wikipedia.org/wiki/Tim_Cain",
     "team": "30 development team members in 1996",
     "teamSource": "https://en.wikipedia.org/wiki/Fallout_(video_game)",
-    "pick": "30 on staff in 1996 · Windows demo",
     "model": "Studio",
     "criterion": "Design",
     "credits": [
@@ -3349,6 +3371,7 @@
     ]
   },
   "Grand Theft Auto": {
+    "pick": "10+ contributors · DOS teaser demo",
     "age": "32",
     "ageSource": "https://en.wikipedia.org/wiki/David_Jones_(video_game_developer)",
     "team": "At least 10 credited design, programming, art, writing and music contributors",
@@ -3575,7 +3598,6 @@
     "ageSource": "https://en.wikipedia.org/wiki/Chris_Metzen",
     "team": "About 20 developers at the concept stage",
     "teamSource": "https://news.blizzard.com/en-us/article/21509420/evolution-complete-reimagining-classic-starcraft-units-for-starcraft-ii",
-    "pick": "About 20 at concept · Shareware demo",
     "model": "Studio",
     "criterion": "Design",
     "credits": [
@@ -3700,6 +3722,7 @@
     ]
   },
   "Grim Fandango": {
+    "pick": "Nearly 30 at peak · Windows demo",
     "age": "31",
     "ageSource": "https://en.wikipedia.org/wiki/Tim_Schafer",
     "team": "Nearly 30 full-time team members at peak",
