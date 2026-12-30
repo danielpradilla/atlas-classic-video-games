@@ -17,8 +17,8 @@ export function townCanvas(site) {
   if (towns.has(site)) return towns.get(site);
   const [name,main,,second,setting]=site;
   const canvas=document.createElement('canvas');
-  canvas.width=120;
-  canvas.height=62;
+  canvas.width=56;
+  canvas.height=66;
   canvas.className='town';
   canvas.setAttribute('aria-hidden','true');
   const ctx=canvas.getContext('2d');
@@ -35,19 +35,19 @@ export function townCanvas(site) {
   const seaside=setting==='coast', dry=setting==='desert', rural=setting==='village';
   const seed=name.charCodeAt(0)+name.length;
   const lawn=dry?'sand':'grass';
-  // Stepped, irregular edges keep the streets embedded in the terrain.
-  for (const [x,y,w,h] of [[19,26,80,5],[11,30,95,6],[5,35,108,7],[2,41,116,6],[8,46,101,6],[16,52,84,4],[32,56,55,3]]) {
-    rect(x,y+3,w,h,dry?'m':'G');
-    rect(x,y+1,w,h,dry?'n':'g');
-    rect(x,y,w,h,lawn);
+  for (let y=0;y<26;y+=2) {
+    const inset=Math.round(Math.abs(y-13)*.72);
+    rect(inset,39+y,56-inset*2,2,dry?'m':'G');
+    rect(inset,37+y,56-inset*2,2,lawn);
   }
   function tree(x,y) {
     rect(x-2,y,7,1,'g'); rect(x,y-4,2,4,'m');
     rect(x-2,y-7,6,5,'G');rect(x-1,y-9,4,8,'G');
     rect(x-2,y-6,5,3,'g');rect(x-1,y-8,3,4,'g');rect(x-1,y-7,2,2,'lime');
   }
+  for (let x=5;x<53;x+=6) tree(x,41+x%3);
   if (setting==='hills') {
-    for (const [x,h] of [[45,14],[57,22],[72,16],[85,10]]) {
+    for (const [x,h] of [[14,14],[26,22],[39,16]]) {
       for (let i=0;i<h;i++) {
         rect(x-i,30-h+i,2*i+1,1,'s');
         rect(x-i,30-h+i,i+1,1,'h');
@@ -69,31 +69,29 @@ export function townCanvas(site) {
       rect(x+w-4,y-4,2,4,'m');
     }
   }
-  for(let i=0;i<14;i++) tree(15+i*7,33+(i*seed%5));
   if (!rural && setting!=='hills') {
-    for (const x of [18,26,41,49,66,74,89,97]) building(x,34,8,(setting==='metro'?14:7)+(seed*x+x*3)%11,'b');
+    const heights=setting==='metro'||seaside ? [18,21,24,27,19] : [11,14,16,19,12];
+    heights.forEach((h,i)=>building(6+i*9,37,8,h,'b'));
   }
-  for (let i=0;i<8;i++) {
-    rect(9+i,42+i,102-i*2,1,i===0||i===7?'w':'h');
-    rect(54-i,28+i*4,11+i*2,4,'sand');
-  }
-  rect(18,37,77,5,'sand');rect(18,41,77,1,'m');
-  building(9,41,10,9,'r');building(99,41,10,12,'t');
-  sprite(main,34,40);
-  sprite(second,86,40);
-  tree(5,44);tree(20,43);tree(48,43);tree(73,42);tree(97,42);tree(113,44);
-  if(seaside) {
-    rect(18,49,85,5,'water');rect(32,54,55,4,'water');
-    for(let i=0;i<8;i++)rect(22+i*10,50+i%3,6,1,'c');
-    sprite(['....k....','...wk....','..wwkc...','.wwwkcc..','....k....','RrrrrrrrR','.kkkkkkk.'],83,55);
+  sprite(main,20,38);
+  building(3,49,8,rural?12:17,'r');
+  building(44,44,8,rural?10:16,'t');
+  building(12,49,9,11,'b');
+  sprite(second,36,50);
+  building(19,54,10,11,'r');
+  building(7,53,9,8,'t');
+  tree(2,51);tree(52,51);tree(10,54);tree(46,50);
+  if (seaside) {
+    rect(6,54,44,6,'water');rect(11,60,34,3,'water');rect(15,63,26,2,'water');
+    for(let x=9;x<46;x+=9) rect(x,56+x%4,5,1,'c');
+    sprite(['....k....','...wk....','..wwkc...','.wwwkcc..','....k....','RrrrrrrrR','.kkkkkkk.'],36,62);
   } else {
-    building(21,54,10,8,'t');building(84,55,11,8,'r');tree(16,54);tree(100,53);
+    rect(4,55,48,4,'h');rect(5,59,46,1,'k');
+    for(let x=7;x<=48;x+=7) rect(x,57,3,1,'w');
+    rect(30,55,7,3,'r');rect(32,54,4,1,'R');
+    rect(31,58,1,1,'k');rect(35,58,1,1,'k');
   }
-  for(const [x,y,color] of [[38,45,'r'],[75,48,'f']]) {
-    rect(x,y-2,7,3,'k');rect(x+1,y-3,4,2,'b');rect(x,y-1,7,2,color);
-    rect(x+1,y+1,1,1,'k');rect(x+5,y+1,1,1,'k');rect(x+1,y-3,2,1,'c');
-  }
-  tree(34,56);tree(42,57);tree(71,57);
+  tree(7,59);tree(49,59);tree(17,62);tree(40,62);
   towns.set(site,canvas);
   return canvas;
 }

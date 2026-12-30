@@ -86,7 +86,8 @@ canvas{image-rendering:pixelated}
 .marker:is(:hover,:focus-visible,.current,.preview) .pin.approx{filter:hue-rotate(210deg) drop-shadow(2px 2px 0 white) drop-shadow(-2px -2px 0 white) drop-shadow(2px 3px 0 var(--ink))}
 .marker b{position:absolute;top:calc(50% + var(--size)/2 + 2px);font-size:12px;line-height:1.15;white-space:nowrap;pointer-events:none;text-shadow:1px 1px var(--card),1px -1px var(--card),-1px 1px var(--card),-1px -1px var(--card),0 0 4px var(--card);color:var(--ink)}
 .marker:has(.pin) b{top:calc(50% + 17px)}
-.town{position:absolute;top:50%;left:50%;transform:translate(-50%,-64%);height:auto;pointer-events:none;z-index:-1}
+.town{position:absolute;top:50%;left:50%;transform:translate(-50%,-64%);width:var(--town-width);height:auto;z-index:-1}
+.marker:has(.town) span,.marker.current:has(.town):before{translate:calc(var(--town-width)*.4) calc(var(--town-width)*.17);pointer-events:auto}
 .marker:has(.town) b{font-size:15px;text-align:center;max-width:min(310px,80vw);white-space:normal;width:max-content}
 .marker:is(:hover,:focus-visible,.current,.preview){z-index:3}
 .marker:is(:hover,:focus-visible,.current,.preview) span{scale:1.15;filter:drop-shadow(2px 2px 0 white) drop-shadow(-2px -2px 0 white) drop-shadow(2px 3px 0 var(--ink))}

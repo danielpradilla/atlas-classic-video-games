@@ -191,9 +191,9 @@ export function createMap(geography, select, explore, onBounds, showImage) {
       group.u=u;
       group.v=group.games.length===1 ? v-14 : v;
     }
-    const scale=Math.min(3,w/134,(h-22)/78,1.5+zoom/12);
+    const scale=Math.min(3,w/72,(h-22)/84,1.5+zoom/12);
     if (!paths.length && zoom>=7 && scale>=.85) {
-      const halfWidth=60*scale, halfHeight=32*scale;
+      const halfWidth=28*scale+10, halfHeight=34*scale;
       const distance=g=>Math.hypot(g.u-w/2,g.v-h/2);
       for (const group of [...groups].sort((a,b)=>distance(a)-distance(b))) {
         const {u,v,games:list}=group;
@@ -275,10 +275,10 @@ export function createMap(geography, select, explore, onBounds, showImage) {
       markers.append(marker);
       if (towns.includes(group)) {
         const site=townFor(game), art=townCanvas(site);
-        art.style.width=`${Math.round(120*scale)}px`;
+        marker.style.setProperty('--town-width',`${Math.round(art.width*scale)}px`);
         const caption=document.createElement('b');
         caption.textContent=game.city;
-        caption.style.top=`calc(50% + ${Math.ceil(23*scale)}px)`;
+        caption.style.top=`calc(50% + ${Math.ceil(25*scale)}px)`;
         marker.prepend(art);
         marker.append(caption);
         continue;
