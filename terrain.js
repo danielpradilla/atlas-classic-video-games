@@ -40,11 +40,16 @@ export function terrain(canvas, {earth,climate,rivers}) {
     for (const p of arc) borders.lineTo(...p);
   });
   const ctx = canvas.getContext('2d', {willReadFrequently:true});
+  let field,edge;
   return ({w, h, x, y, sx, sy, zoom}) => {
     const px = w < 600 ? 2 : 3;
     const width = Math.ceil(w/px), height = Math.ceil(h/px);
-    canvas.width = width;
-    canvas.height = height;
+    if (!field || canvas.width!==width || canvas.height!==height) {
+      canvas.width=width;
+      canvas.height=height;
+      field=new Uint8Array(width*height);
+      edge=new Uint8Array(width*height);
+    } else ctx.clearRect(0,0,width,height);
     const dx = sx*width/w, dy = sy*height/h;
     const ox = width/2-x*dx, oy = height/2+y*dy;
     ctx.save();
@@ -62,9 +67,7 @@ export function terrain(canvas, {earth,climate,rivers}) {
     const image = ctx.getImageData(0,0,width,height);
     const pixels = new Uint32Array(image.data.buffer);
     // Distance from the shore in map pixels, for stepped shallows and sand.
-    const field = new Uint8Array(pixels.length);
     for (let i=0; i<pixels.length; i++) field[i] = pixels[i] >>> 24 >= 110 ? 1 : 0;
-    const edge = new Uint8Array(pixels.length);
     for (let i=0; i<field.length; i++) {
       const a = i%width ? (field[i-1] === field[i] ? edge[i-1]+1 : 1) : 10;
       const b = i>=width ? (field[i-width] === field[i] ? edge[i-width]+1 : 1) : 10;
@@ -74,17 +77,20 @@ export function terrain(canvas, {earth,climate,rivers}) {
       const a = (i+1)%width ? (field[i+1] === field[i] ? edge[i+1]+1 : 1) : 10;
       const b = i+width<field.length ? (field[i+width] === field[i] ? edge[i+width]+1 : 1) : 10;
       const d = edge[i] = Math.min(edge[i],a,b);
+      if (!field[i] && (d<=3 || d>=9)) {
+        pixels[i]=d===1 ? sea[0] : d===2 ? sea[1] : d===3 ? sea[2] : sea[4];
+        continue;
+      }
       const u = i%width, v = Math.floor(i/width);
       const lon = (u-ox)/dx, lat = (oy-v)/dy;
       const n = Math.sin(lon*.45 + Math.sin(lat*.6)) + Math.cos(lat*.52 + Math.sin(lon*.31));
-      const r = hash(Math.floor(lon*dx), Math.floor(lat*dy));
       if (!field[i]) {
-        pixels[i] = d === 1 ? sea[0] : d < 3 ? sea[1] : d < 5+n*.45 ? sea[2] : d < 7+n*.8 ? sea[3] : sea[4];
+        pixels[i] = d < 5+n*.45 ? sea[2] : d < 7+n*.8 ? sea[3] : sea[4];
         continue;
       }
       // Partially covered shore pixels can round one ID out of range after alpha blending.
       const zone = climates[Math.min(30,Math.max(1,image.data[i*4]))];
-      const shade = n+r*.65;
+      const shade = n+hash(Math.floor(lon*dx),Math.floor(lat*dy))*.65;
       pixels[i] = zone.colors[d===1 ? 0 : d===2 ? 1 : shade<-.65 ? 2 : shade>1.4 ? 4 : 3];
     }
     drawRivers(rivers,pixels,field,width,height,ox,oy,dx/1000,dy/1000,zoom);

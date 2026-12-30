@@ -230,7 +230,7 @@ function renderPanel() {
   }
 }
 function explore() {
-  pause();
+  if (timer) pause();
   if (page.live) return;
   viewport();
   displayYear(through);

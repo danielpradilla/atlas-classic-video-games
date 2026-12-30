@@ -39,7 +39,9 @@ function clusters(games, sx, sy, gap) {
 }
 
 export function createMap(geography, select, explore, onBounds, showImage) {
-  const paint = terrain(map.querySelector('canvas'), geography);
+  const canvas=map.querySelector('canvas');
+  const paint=terrain(canvas,geography);
+  let settling;
   const hover = matchMedia('(any-hover: hover)');
   let hideHint;
   hint.onpointerenter = () => clearTimeout(hideHint);
@@ -142,9 +144,18 @@ export function createMap(geography, select, explore, onBounds, showImage) {
     view.x = clamp(view.x,-xmax,xmax);
     view.y = clamp(view.y,world.y-ymax,world.y+ymax);
     const {x,y} = view;
-    if (!lastCamera || ['x','y','w','h','zoom'].some(k => lastCamera[k]!==view[k])) {
-      paint(view);
-      lastCamera = {...view};
+    // Reproject the last raster while it still covers the screen. Pins stay at native size.
+    const ratio=zoom/lastCamera?.zoom;
+    const tx=(lastCamera?.x-x)*sx, ty=(y-lastCamera?.y)*sy;
+    if (settling && ratio>1 && ratio<=4 && w===lastCamera.w && h===lastCamera.h &&
+        Math.abs(tx)<=w*(ratio-1)/2+.01 && Math.abs(ty)<=h*(ratio-1)/2+.01) {
+      canvas.style.transform=`translate(${tx}px,${ty}px) scale(${ratio})`;
+    } else {
+      canvas.style.transform='';
+      if (!lastCamera || ['x','y','w','h','zoom'].some(k => lastCamera[k]!==view[k])) {
+        paint(view);
+        lastCamera = {...view};
+      }
     }
     byId('zoom-in').disabled = zoom>=maxZoom;
     byId('zoom-out').disabled = zoom<=1;
@@ -172,7 +183,7 @@ export function createMap(geography, select, explore, onBounds, showImage) {
       groups = null;
     }
     groups ??= clusters(inView, sx, sy, small ? 44 : 56);
-    onBounds(inView);
+    if (!settling) onBounds(inView);
     const markers = document.createDocumentFragment(), occupied = [], candidates = [];
     const towns=[];
     for (const group of groups) {
@@ -304,9 +315,13 @@ export function createMap(geography, select, explore, onBounds, showImage) {
     const next = clamp(view.zoom*factor,1,maxZoom);
     if (next===view.zoom) return;
     explore();
-    view.x += u*(1-view.zoom/next)/view.sx;
-    view.y -= v*(1-view.zoom/next)/view.sy;
-    view.zoom = next;
+    // Several trackpad events can arrive before the next animation frame.
+    const shift=1/view.zoom-1/next;
+    view.x+=u*shift*368/view.w;
+    view.y-=v*shift/Math.min(view.h/154,view.w/368*1.93);
+    view.zoom=next;
+    clearTimeout(settling);
+    settling=setTimeout(()=>{settling=null;queue();},85);
     queue();
   }
   function restore({x,y,zoom}) { Object.assign(view,{x,y,zoom:clamp(zoom,1,maxZoom)}); queue(); }
@@ -333,7 +348,7 @@ export function createMap(geography, select, explore, onBounds, showImage) {
   }
   map.addEventListener('wheel',e => {
     e.preventDefault();
-    zoomAt(Math.exp(-clamp(e.deltaY*(e.deltaMode?16:1),-200,200)*.004), ...local(e.clientX,e.clientY));
+    zoomAt(Math.exp(-clamp(e.deltaY*(e.deltaMode?16:1),-200,200)*.006), ...local(e.clientX,e.clientY));
   },{passive:false});
   map.ondblclick = e => { if(!e.target.closest('button')) zoomAt(2,...local(e.clientX,e.clientY)); };
   const pointers = new Map();
