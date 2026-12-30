@@ -456,4 +456,18 @@ body:has(#viewer[open]){overflow:hidden}
   #play-filter{gap:6px}
   #play-filter button{font-size:11px}
 }
+#panel-toggle{display:none}
+@media(max-width:620px) and (orientation:portrait){
+  #panel-toggle{display:flex;flex:1;justify-content:flex-start;gap:6px;font-size:13px}
+  #panel-toggle .icon{transform:rotate(-90deg)}
+  #panel-toggle[aria-expanded=true] .icon{transform:rotate(90deg)}
+  #view-count{font:700 15px Pixel,monospace;color:var(--blue)}
+  #panel:has(#panel-toggle:not([hidden])) #context{display:none}
+  #panel:has(#panel-toggle:not([hidden])[aria-expanded=false]){
+    height:auto;
+    flex:none;
+    #content{display:none}
+    .panel-head{border-bottom:0}
+  }
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

@@ -220,6 +220,8 @@ function renderPanel() {
   }
   $('context').textContent=page.caption || (selected ? 'Game file' : 'Game index');
   $('back').hidden=page.live===true;
+  $('panel-toggle').hidden=!page.live;
+  if (page.live) $('view-count').textContent=page.items.length;
   content.innerHTML=page.step!=null ? tourStop(page) : selected ? detail(selected) : listing(page);
   content.scrollTop=page.scroll||0;
   const inIndex=!selected && !page.group && !page.area && !page.live;
@@ -463,6 +465,9 @@ function bindSharing() {
 }
 function bindIndex() {
   $('browse').onclick=browse;
+  $('panel-toggle').onclick=({currentTarget:button})=>{
+    button.setAttribute('aria-expanded',button.getAttribute('aria-expanded')!=='true');
+  };
   const exploreTools=bindExplore(games,applyFilters);
   $('filter-button').onclick=()=>{pause();exploreTools.filters({...filters,play:playMode() || filters.play});};
   $('coverage-button').onclick=()=>{pause();exploreTools.coverage(filters.decade);};
